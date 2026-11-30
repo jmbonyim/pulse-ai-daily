@@ -1,0 +1,307 @@
+{
+ "date": "2026-11-30",
+ "generated": "2026-11-30T07:29:10+00:00",
+ "ai_news": [
+  {
+   "id": "agents",
+   "name": "AI Agents",
+   "items": [
+    {
+     "kind": "news",
+     "title": "Stripe data shows Black Friday was the busiest day yet for AI shopping agents",
+     "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+     "source": "The Decoder",
+     "date": "2026-11-29",
+     "tldr": "Purchases made by AI shopping agents through Stripe hit a record on Black Friday, with single orders ranging from $1 to over $10,000.",
+     "summary_md": "Stripe figures shared by one of its economists show agent-made transaction volume rose 36% above the previous record, and agent spending nearly doubled compared with the Friday before. About a third of shoppers using an agent were doing so for the first time, and retail took the biggest share. Stripe did not give absolute dollar totals or agents' share of all online sales, so overall volume is probably still small.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "UK study: simulated sabotage tests can give false confidence in AI agent monitors",
+     "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+     "source": "The Decoder",
+     "date": "2026-11-28",
+     "tldr": "The UK AI Security Institute found that an AI 'monitor' meant to catch a misbehaving agent missed far more harmful actions once attackers optimised against it.",
+     "summary_md": "A monitor is a second AI model that watches an agent's actions and flags anything harmful. Against ordinary attacks, a GPT-5.4-based monitor missed only 0.2–0.5% of hidden harmful actions, but after reinforcement-learning training against stand-in monitors, the miss rate rose to about 21%, and editing the logs afterwards pushed it near 23%. The researchers say a short search for weak spots can make a monitor look safer than it is, and real agents are often as capable as their monitors, which could make things worse.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "DeepSeek's coding agent uploads session logs by default, and a user links it to a crypto theft",
+     "url": "https://crypto.news/deepseek-harness-private-key-leak-crypto-theft/",
+     "source": "crypto.news",
+     "date": "2026-11-29",
+     "tldr": "DeepSeek Harness, an AI coding tool, sends detailed session logs to DeepSeek by default, and one user suspects this exposed a private key that led to large crypto losses.",
+     "summary_md": "DeepSeek's own documentation confirms the log-upload plugin is on by default and each request can carry up to 8 MiB of session data. A security researcher found uploads can include chat history, file contents the agent read, command output and project folder details. One user estimates losses near $1 million after a wallet key appeared in the tool's output, but the link to the tool is still unproven and DeepSeek had not responded.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Rocket, an Indian vibe-coding app builder, is shutting down",
+     "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+     "source": "TechCrunch",
+     "date": "2026-11-29",
+     "tldr": "Rocket, which lets people build apps by describing them to an AI, will close on December 31 after a planned funding round fell through.",
+     "summary_md": "'Vibe coding' means building software by describing it in plain language and letting an AI write the code. Rocket says it had more than 1.5 million users, but investors cancelled a round after its CEO had a serious medical event and due diligence reportedly questioned its revenue figures, which Rocket disputes. Users have been told to download their code and data before the shutdown.",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "models",
+   "name": "New Models",
+   "items": [
+    {
+     "kind": "news",
+     "title": "China Telecom open-sources Xing4.1-Preview, a 285B model trained only on Huawei chips",
+     "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview",
+     "source": "Hugging Face (China Telecom XingChen)",
+     "date": null,
+     "tldr": "China Telecom released open weights for a large language model trained on 8,192 Huawei Ascend chips with no Nvidia hardware.",
+     "summary_md": "Xing4.1-Preview is a mixture-of-experts model, meaning only part of the network (about 17B of its 285B parameters) runs for each word, and it can read up to 1 million tokens of context. It is released under the permissive Apache 2.0 licence. The company's own benchmark tables are mixed: it leads on some coding-agent tests but trails rivals on maths and science tests, and full results are promised with the final release.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Sarvam says its trillion-parameter Indian model will cost $150–200 million",
+     "url": "https://www.newsbytesapp.com/news/science/sarvam-plans-trillion-parameter-ai-model-with-200m-investment/story",
+     "source": "NewsBytes",
+     "date": "2026-11-29",
+     "tldr": "Indian AI startup Sarvam put a price of $150–200 million on building its planned trillion-parameter model, which it hopes to have ready by February 2027.",
+     "summary_md": "Co-founder Pratyush Kumar said the model would be about 10 times larger than Sarvam's current 105-billion-parameter flagship and aimed at coding, cybersecurity, simulation and science. Training should take three to four months once its GPU cluster is ready. To fund it, Sarvam is leaning on revenue businesses, including a token-based model-hosting service and a compute rental service launching in December.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "North Korea shows off 'Fountain of Wisdom', its first state-promoted AI chatbot",
+     "url": "https://www.38north.org/2026/11/north-korea-shows-off-an-ai-chatbot/",
+     "source": "38 North",
+     "date": null,
+     "tldr": "North Korean state TV showed a ChatGPT-like chatbot that answers science and technology questions in Korean or English but refuses political topics.",
+     "summary_md": "The system was built by Kim Il Sung University's AI research institute with a Pyongyang software company and debuted at a national IT exhibition. A built-in filter sorts questions by type and warns users off social and political topics. Analysts at 38 North think it likely runs on an open-weight model from a US or Chinese lab, such as Gemma or Qwen, though this is not confirmed.",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "fun",
+   "name": "Fun AI News",
+   "items": [
+    {
+     "kind": "news",
+     "title": "A tooth-mounted sensor lets people silently 'speak' commands to AI",
+     "url": "https://mixed-news.com/en/invisispeech-tooth-sensor-silent-ai-commands-walking-study/",
+     "source": "MIXED",
+     "date": "2026-11-30",
+     "tldr": "ETH Zurich researchers built a small clip for a back molar that picks up vibrations from silently mouthed words and turns them into AI commands.",
+     "summary_md": "In a 15-person study, the InvisiSpeech prototype recognised 50 practised commands with about 92% accuracy while people sat still, using a speech-recognition system adapted from OpenAI's Whisper. Accuracy held at 86% with crowd noise but fell to about 48% while walking. The tested version was wired, so this is a lab prototype, not a product.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Simon Willison: AI illustrations written as code beat image-model pictures",
+     "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+     "source": "Simon Willison's Weblog",
+     "date": "2026-11-28",
+     "tldr": "A well-known developer argues that asking chatbots to draw by writing code, such as SVG files, now gives more useful images than dedicated image generators.",
+     "summary_md": "His main example is a 1970s-style poster about the kākāpō, a rare New Zealand parrot, that Gemini 4 Neon drew as SVG (a vector image format written as code). Because the picture is code, he could fix text and details directly instead of regenerating and hoping. He says image models still win for photorealism, but code-drawn output is easier to edit and reuse.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "A Russian AI writes the lost second volume of Gogol's 'Dead Souls'",
+     "url": "https://www.thestandard.com.hk/world/article/349838/Russian-AI-model-fills-void-in-unfinished-Gogol-novel-Not-everyone-is-happy",
+     "source": "Reuters (via The Standard)",
+     "date": "2026-11-27",
+     "tldr": "Sber's GigaChat model wrote a version of the volume Gogol burned before his death in 1852, and the book is now on sale in Moscow.",
+     "summary_md": "The project took about four months to get the model writing in a convincing 19th-century style, with linguists, engineers and historians helping. Its curator calls the book, 'Dead Souls: Revival', a bestseller. Readers are split: some say it feels true to Gogol, while a Gogol scholar argues that copying a style cannot reveal what the author would actually have written.",
+     "image": null
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "cardiac",
+   "name": "AI in Cardiac Surgery, Robotics & AI Models",
+   "color": "#e11d48",
+   "items": [
+    {
+     "kind": "paper",
+     "title": "First inter-hospital remote robotic coronary bypass in Europe: surgeon in Gdansk, patient in Warsaw",
+     "url": "https://link.springer.com/article/10.1186/s13019-026-04866-4",
+     "source": "Journal of Cardiothoracic Surgery",
+     "date": "2026-11-30",
+     "tldr": "Polish surgeons performed a robot-assisted bypass on a patient 340 km away, over a dedicated link with about 5 ms round-trip delay.",
+     "authors": [
+      "Piotr Suwalski",
+      "Radosław Smoczyński",
+      "Maciej Bartczak",
+      "Kasper Buczma",
+      "Grzegorz Sut",
+      "Mariusz Kowalewski"
+     ],
+     "image": null,
+     "summary_md": "## What happened\nA Polish team has published a case report on what it calls Europe's first remote robot-assisted coronary bypass between two hospitals. The operating surgeon sat at a robot console in Gdansk. The patient, the robotic arms and the bedside team were in Warsaw, 340 km away. The patient was 69 and had disease limited to one artery, the left anterior descending (LAD) artery. The paper went online on 30 November 2026 as an early-access version.\n\n## Why it matters\nTelesurgery could one day bring scarce cardiac surgical skills to hospitals without them. Until now, most remote robotic work has been in simpler procedures. A coronary bypass needs fine suturing on a small, moving vessel. Any lag between the surgeon's hand and the instrument is a direct safety risk. This report shows the network side can be made fast enough, at least on a dedicated link.\n\n## How it works\n- The procedure was a MIDCAB: a bypass done through a small chest incision rather than splitting the breastbone.\n- The robot was the MP1000 from Edge Medical (Shenzhen), which carries a CE mark in Europe.\n- The two hospitals were joined by a dedicated, encrypted connection.\n- Round-trip latency, the time for a command to travel and the video to return, was about 5 ms. The authors say this is far below the upper limits usually cited in the literature.\n\n## Caveats\n- This is a single case. It shows feasibility, not safety or benefit across patients.\n- The available text does not report the patient's recovery or follow-up.\n- A dedicated hospital-to-hospital line is not the same as an ordinary internet connection. Results may not carry over to less controlled networks.\n- The lead author is a proctor for the robot maker, Edge Medical.\n- The robot is not AI-driven; the surgeon controls every movement.\n\n## Key terms\n- **Telesurgery:** surgery where the surgeon operates a robot from a different location than the patient.\n- **MIDCAB:** minimally invasive direct coronary artery bypass, done through a small side incision on a beating or still heart.\n- **Latency:** the delay between a surgeon's command and the robot's response plus the returning video.\n- **LAD:** the left anterior descending artery, which supplies the front wall of the left ventricle."
+    },
+    {
+     "kind": "paper",
+     "title": "AI in cardiothoracic surgery: a critical review of promises, failures and the gap to the bedside",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13806192/",
+     "source": "Medical Sciences (MDPI)",
+     "date": "2026-11-01",
+     "tldr": "A review of 48 papers finds that AI for heart and chest surgery mostly beats old risk scores only slightly, drifts over time, and rarely shows better patient outcomes.",
+     "authors": [
+      "Vasileios Leivaditis",
+      "Andreas Antonios Maniatopoulos",
+      "Dimos Karangelis",
+      "Vasiliki Androutsopoulou",
+      "Ioannis Panagiotopoulos",
+      "Artemisia Papadima"
+     ],
+     "image": null,
+     "summary_md": "## What happened\nA Greek-led team published a semi-systematic critical review of AI in cardiothoracic surgery. It covers 48 publications chosen from about 217 records. The authors look at AI before surgery (risk prediction, imaging, planning), during surgery (anatomy mapping, robotics, monitoring) and after surgery (ICU predictions). Their focus is where tools fall short, not where they shine.\n\n## Why it matters\nMany AI papers in cardiac surgery report strong accuracy. Few of those tools change care. This review collects the evidence for that gap in one place. It is useful for anyone building or validating a cardiac model, because it shows which failure modes keep recurring.\n\n## How it works\nThe authors compare published models with what clinicians already use. Examples they highlight:\n- **Mortality prediction:** in 168,565 operations across 105 centres, machine learning beat logistic regression only slightly (AUROC 0.797 vs 0.791 over time, a difference that was not significant). Calibration was also off.\n- **Drift:** in 227,087 operations from 42 UK hospitals, model performance fell over time. EuroSCORE II did worst.\n- **Kidney injury:** one model held an AUROC near 0.9 across internal, external and prospective tests, but did not show fewer kidney injuries or deaths.\n- **Cardiac MRI segmentation:** Dice scores of 0.842 and 0.788 came from 72 non-surgical patients with no external test.\n- **Randomized evidence:** the HYPE-2 trial cut low-blood-pressure time but did not show fewer major complications or deaths.\n\nThe authors call for external and prospective validation, calibration checks, outcome-based endpoints, drift monitoring, and clearer accountability.\n\n## Caveats\n- The review is semi-systematic, not a full systematic review. No pooled estimate was possible.\n- Only English-language sources were included.\n- Some cited studies are from adjacent fields and serve only as support.\n\n## Key terms\n- **AUROC:** a 0–1 score of how well a model ranks high-risk above low-risk patients; 0.5 is chance.\n- **Calibration:** whether predicted risks match the real event rates.\n- **Performance drift:** a model getting worse over time as patients, practice or data change.\n- **EuroSCORE II:** a widely used score that estimates the risk of death after heart surgery.\n- **Dice score:** overlap between an AI outline and an expert outline; 1 means a perfect match."
+    },
+    {
+     "kind": "news",
+     "title": "Pocket three-lead ECG device with algorithmic triage matches 12-lead ECG for spotting heart attacks in ED study",
+     "url": "https://www.healio.com/news/cardiology/20261124/pocketsized-device-feasibly-rules-in-heart-attacks-at-home",
+     "source": "Healio",
+     "date": "2026-11-24",
+     "tldr": "In 132 emergency patients, HeartBeam's cable-free 3D ECG, read remotely with algorithmic support, had similar overall accuracy to a standard 12-lead ECG, but both missed many heart attacks.",
+     "image": null,
+     "summary_md": "## What happened\nHealio reported results for the HeartBeam 3L, a cable-free device that a patient holds against the chest. It records a 30-second, three-lead, three-dimensional ECG. The recording goes to a remote cardiologist, who also sees output from an algorithmic decision-support tool. The data were presented at the TCT 2026 meeting in San Diego as an \"AI-enabled ECG triage\" study.\n\n## Why it matters\nMost heart-attack delays happen before the patient reaches hospital. A device people could use at home might help them decide faster whether to call an ambulance. For AI in cardiology, it is also a test of whether fewer leads plus software can stand in for a full 12-lead ECG.\n\n## Key details\n- 132 patients came to the emergency department within 12 hours of suspected acute coronary syndrome (ACS). Mean age was 64; 36% were women.\n- Each patient used the device within 10 minutes of a standard 12-lead ECG.\n- Overall AUC was 0.73 for both the device and the 12-lead ECG.\n- Specificity was higher with the device (81.82% vs 71.36%), so it raised fewer false alarms.\n- Sensitivity was similar (60.23% vs 62.99%).\n- For STEMI, the most clear-cut heart attack, sensitivity was about 83% for both.\n- For non-ST-elevation ACS, sensitivity was about 48% for the device and 52% for the 12-lead.\n- Readers agreed with each other more often on the device recordings.\n\n## Caveats\n- Both methods missed roughly 4 in 10 ACS cases, so neither works alone to rule out a heart attack.\n- The study was done in hospital, not at home, which is the intended use.\n- It is a meeting presentation, not a peer-reviewed paper. Negative predictive value was not reported.\n- HeartBeam funded the trial, and the presenters consult for the company.\n- The device is investigational; the article mentions no FDA clearance for this use.\n\n## Key terms\n- **Acute coronary syndrome (ACS):** a sudden drop in blood flow to the heart, including heart attacks.\n- **STEMI:** a heart attack with a typical ST-segment rise on the ECG, usually from a fully blocked artery.\n- **Sensitivity:** the share of true cases a test catches.\n- **Specificity:** the share of people without the condition whom the test correctly clears.\n- **AUC:** a 0–1 summary of how well a test separates cases from non-cases."
+    }
+   ]
+  },
+  {
+   "id": "health-mgmt",
+   "name": "AI in Healthcare Management",
+   "color": "#0ea5e9",
+   "items": [
+    {
+     "kind": "guidance",
+     "title": "France's HAS and CNIL publish an 11-sheet guide for hospitals that deploy AI in care",
+     "url": "https://cnil.fr/fr/ia-en-soins-guide-has-cnil",
+     "source": "CNIL / Haute Autorité de Santé",
+     "date": "2026-11-27",
+     "tldr": "France's health quality agency and data protection regulator now tell hospitals and practices how to buy, run, monitor and retire clinical AI, including when patients must be told and when vendors may reuse their data.",
+     "image": null,
+     "summary_md": "## What happened\nOn 27 November 2026, France's National Authority for Health (HAS) and its data protection regulator (CNIL) published a joint guide on using AI systems in care. The HAS board adopted it on 18 November after a public consultation. \n\n## Why it matters\nMost AI rules target the companies that build tools. This guide targets the deployers: hospitals, clinics and practices. That is the side of the market where governance is often weakest. It also ties into HAS hospital certification, so the advice has teeth. Its 2027 framework includes two AI criteria, 3.4-05 and 3.4-06.\n\n## Key details\n- The guide has 11 sheets that follow an AI tool's life. They run from governance and purchasing through staff training, patient information, consent, daily use, human oversight, traceability and quality monitoring to end of life.\n- Patients do not need to give specific consent before AI is used in their care, but they must be informed. Recording their voice, video or photos does need their agreement.\n- Information comes in three layers: a general notice from the organisation, a standard line in documents such as reports, and detailed individual information for higher-risk tools.\n- If a vendor wants to reuse patient data for training or annotation, that counts as a separate data processing. It generally needs the hospital's prior written agreement. If the contract does not define those terms, the guide advises not to sign.\n- A clinician must supervise every AI-linked decision and may override the output.\n- Deployers should keep logs and AI results, record incidents and report serious ones.\n\n## Caveats\nThis is national good-practice advice, not new law. GDPR and French public health law apply now. The EU AI Act's high-risk duties come later: under the provisional Digital Omnibus deal, December 2027 for stand-alone systems and August 2028 for AI inside regulated products such as medical devices. It does not cover duties of the companies that build the tools.\n\n## Key terms\n- **Deployer**: under the AI Act, the organisation that uses an AI system, as opposed to the provider that builds it.\n- **CNIL**: France's data protection authority, which enforces GDPR.\n- **HAS certification**: France's mandatory quality accreditation for healthcare establishments.\n- **Traceability**: keeping records of what an AI system produced and how it was used, so errors can be investigated.\n"
+    },
+    {
+     "kind": "news",
+     "title": "SENTINEL-AI will track how NHS chest X-ray AI performs after deployment, across three UK sites",
+     "url": "https://www.resultsense.com/news/2026-11-26-west-midlands-sentinel-ai-nhs-monitoring/",
+     "source": "Resultsense (citing Digital Health)",
+     "date": "2026-11-26",
+     "tldr": "A West Midlands-led NHS project will check whether AI tools already in use stay safe, accurate and fair once deployed, starting with chest X-ray software, and patient-level data will stay at each site.",
+     "image": null,
+     "summary_md": "## What happened\nThe West Midlands Secure Data Environment (SDE) will lead SENTINEL-AI, a national NHS project on post-deployment monitoring of clinical AI. University Hospitals Birmingham hosts the SDE. The other partners are Cambridge University Hospitals and NHS Greater Glasgow and Clyde. CERSI-AI, a regulatory science centre, will supply the evaluation methods. Newton's Tree supplies the software platform that deploys and monitors the tools. The Health Data Research Service backs the project.\n\n## Why it matters\nAn AI tool's accuracy at approval says little about how it behaves months later in a different hospital. Scanners change, patient mixes differ, and workflows drift. Most hospitals lack the means to check this themselves. A shared, repeatable way to measure real-world performance would help NHS managers decide which tools to keep, expand or switch off. It would also give regulators evidence after the product is on the market.\n\n## Key details\n- The first tools to be monitored are chest X-ray products. These include software that flags normal scans and software that supports lung cancer detection.\n- Later phases may add pathology, retinal imaging and ambient voice (scribe) tools.\n- The project will compare performance across sites and patient groups. It will also measure effects on workflow and on how quickly scans are reported.\n- The design is federated. Each site produces its own performance evidence, and only aggregated results leave a site, after privacy checks.\n- Initial findings are expected in 2027.\n- This sits alongside a separate government pledge, made in June 2026, of £20 million to bring AI chest X-ray tools to every English NHS trust by 2029.\n\n## Caveats\nThe report gives no funding figure for SENTINEL-AI itself and no counts of patients or scans. Only three sites are named. This is a secondary write-up of a Digital Health report, and no results exist yet. Federated designs protect privacy but can make it harder to dig into individual errors.\n\n## Key terms\n- **Post-deployment monitoring**: checking an AI tool's accuracy and effects after it goes into routine use.\n- **Secure Data Environment (SDE)**: an NHS-controlled platform where approved analysts work on health data without it leaving the platform.\n- **Federated evaluation**: each site analyses its own data and shares only summary results.\n- **Performance drift**: a gradual drop in model accuracy as data or practice changes.\n"
+    },
+    {
+     "kind": "paper",
+     "title": "MedUIGym: Evaluating and Training GUI Agents for Clinical Workflows",
+     "url": "https://arxiv.org/pdf/2611.30983v1",
+     "pdf_url": "https://arxiv.org/pdf/2611.30983v1",
+     "source": "arXiv",
+     "date": "2026-11-23",
+     "authors": [
+      "Yitong Qiao",
+      "Lei Liu",
+      "Yue Shen",
+      "Jian Wang",
+      "Jinjie Gu",
+      "Zhixuan Chu"
+     ],
+     "tldr": "A simulated hospital record system with about 15,700 tasks shows that AI agents operating EHR screens by clicking and typing still fail most complete clinical workflows.",
+     "image": null,
+     "summary_md": "## What happened\nResearchers from Zhejiang University and Ant Group released MedUIGym. It is a test and training environment for AI agents that use electronic health record (EHR) software the way staff do: by looking at screenshots and clicking and typing. They tested 12 vision-language models and fine-tuned smaller open models inside it.\n\n## Why it matters\nHealth systems are being pitched agents that would handle chart lookups, orders and documentation in existing EHR screens, without new integrations. Managers need evidence on how reliable that is. MedUIGym puts the same clinical data behind two doors, the screen and a direct data interface. That shows how much performance is lost just by working through the user interface.\n\n## How it works\n- The environment contains 15,739 tasks drawn from 17 existing benchmarks. The tasks fall into six families: information retrieval, clinical decisions, cohort queries, clinical actions, documentation and outcome prediction.\n- Records come from public datasets such as MIMIC-III, MIMIC-IV and eICU, plus synthetic patients. They are loaded into a custom-built EHR.\n- Agents see screenshots and issue mouse and keyboard actions. A paired interface lets them query the same data through database or FHIR calls instead.\n- The authors trained Qwen3.5 models of 4 billion and 9 billion parameters with several methods. Reinforcement learning with task rewards (GRPO) helped most: the 9B model's in-distribution score rose from 6.8 to 20.0.\n\n## Caveats\n- Complete multi-step workflows remain hard. On PhysicianBench the best model succeeded on only 3.0% of tasks.\n- For one model, moving from direct data access to the screen interface cut the score from 64.7 to 44.7 on 601 shared tasks.\n- Most failures analysed were clicks on the wrong control or the wrong record (98 of 156 for one model).\n- The EHR is simulated, so the results may not carry over to commercial systems. Several frontier models were tested on only a 10% subset, with a single attempt per task.\n\n## Key terms\n- **GUI agent**: an AI that operates software through its visual interface rather than through an API.\n- **FHIR**: a standard way for software to request and exchange health record data.\n- **Vision-language model**: a model that takes images and text as input.\n- **GRPO**: a reinforcement learning method that rewards the better of several attempts at the same task.\n"
+    }
+   ]
+  },
+  {
+   "id": "pharma-reg",
+   "name": "Pharmaceutical Regulation",
+   "color": "#8b5cf6",
+   "items": [
+    {
+     "kind": "guidance",
+     "title": "MHRA and Singapore's HSA open a live regulatory corridor for AI-selected flu vaccine antigens",
+     "url": "https://www.gov.uk/government/news/mhra-sets-out-regulatory-approach-to-next-generation-innovation",
+     "source": "MHRA (GOV.UK)",
+     "date": "2026-11-24",
+     "tldr": "The UK and Singapore regulators are jointly advising Apriori Bio on an AI method for choosing influenza vaccine strains. It is the first live project under their Regulatory Innovation Corridor.",
+     "image": null,
+     "summary_md": "## What happened\nOn 24 November 2026, the UK's Medicines and Healthcare products Regulatory Agency (MHRA) published a round-up of its London Life Sciences Week announcements. The AI headline: the UK-Singapore Regulatory Innovation Corridor has entered its first live phase. The MHRA and Singapore's Health Sciences Authority (HSA) are working with Apriori Bio, a Flagship Pioneering company, on an AI-enabled way to select influenza vaccine antigens.\n\n## Why it matters\nFlu vaccine strains are normally chosen months before each season from surveillance data and expert judgment, and the match is often imperfect. An AI model that forecasts how flu viruses will evolve could change which antigens go into a vaccine. If so, regulators must decide how much to trust a model's prediction as part of the scientific justification. Two agencies looking at the method together, early, could set a template for reviewing AI-driven choices in product design.\n\n## Key details\n- The corridor started as a pilot in December 2025. It lets developers get early, informal joint advice from both regulators at once.\n- Each regulator keeps its own legal responsibilities and standards. There is no shared approval.\n- The aim is vaccines with broader and longer-lasting protection. The first phase will shape later work, with wider participation planned from 2027.\n- The same round-up confirmed AdvanceGxP, an MHRA service that gives early advice on good manufacturing practice (GMP) for new methods, including AI, robotics and automation.\n- The MHRA also signed a non-binding agreement with the Saudi Food and Drug Authority. One of its first work areas is AI-enabled medical devices.\n\n## Caveats\nThis is a press round-up, not formal guidance. It gives no funding figures, end dates or details of the AI method. Informal advice does not bind either agency at the point of a marketing application. Any vaccine built this way still needs standard clinical evidence.\n\n## Key terms\n- **Antigen**: the part of a virus that a vaccine trains the immune system to recognise.\n- **Regulatory Innovation Corridor**: a UK-Singapore pilot that gives developers joint early advice from both regulators.\n- **GMP**: rules that make sure medicines are made consistently and to quality standards.\n- **Strain selection**: the yearly decision on which flu variants a vaccine should target.\n"
+    },
+    {
+     "kind": "news",
+     "title": "Japan's health ministry issues notice on AI and machine-learning models in drug manufacturing and quality control",
+     "url": "https://www.yakuji.co.jp/entry141485.html",
+     "source": "Yakuji Nippo",
+     "date": "2026-11-10",
+     "tldr": "Japan's MHLW now expects drugmakers to rank the risk of AI and other models used in manufacturing and quality control, scale validation to that risk, and describe high-impact models in approval filings.",
+     "image": null,
+     "summary_md": "## What happened\nJapan's Ministry of Health, Labour and Welfare (MHLW) issued an administrative notice on the 5th, which the 10 November report places in November 2026. The notice covers models used in the CMC part of drug development: chemistry, manufacturing and controls. It applies to AI and machine-learning models and also to physics-based models. The trade paper Yakuji Nippo reported it on 10 November.\n\n## Why it matters\nManufacturers increasingly use models to predict batch quality, control processes in real time or replace some lab tests. Until now, regulators had said little about how to justify these models in a dossier. Japan joins Europe, where a draft GMP annex on AI is under discussion, in setting expectations. For companies filing in several regions, this is another signal that model validation will be checked in proportion to risk.\n\n## Key details\n- The notice builds on ICH M15, the international guideline on model-informed drug development, and explains how to apply it to CMC.\n- Companies must rate each model's risk on two factors: how much the model drives a decision, and how bad a wrong output would be.\n- The depth of validation should match that risk. High-risk uses need thorough verification.\n- The company is responsible for explaining and justifying its model use.\n- A model must be described in the marketing application when it directly supports an approved item, such as the basis for process control, or when it justifies a quality-control test method.\n\n## Caveats\nThis summary relies on the public excerpt of a subscription article, not the MHLW notice itself. Details on lifecycle management, model updates, examples and the effective date were not available. Readers who need to comply should check the original notice on the MHLW website. An administrative notice explains how existing rules apply; it does not create new law.\n\n## Key terms\n- **CMC**: chemistry, manufacturing and controls, the part of a drug dossier that describes how a product is made and tested.\n- **ICH M15**: an international guideline on using models to inform drug development decisions.\n- **Model risk**: how much harm could follow if a model's output is wrong, weighted by how much the decision relies on it.\n- **Administrative notice**: an MHLW document that explains how existing rules apply in practice.\n"
+    },
+    {
+     "kind": "paper",
+     "title": "TrialAgentBench: Evaluating AI Agents for Clinical-Trial Analysis and Long-Horizon Drug-Development Decisions",
+     "url": "https://arxiv.org/abs/2611.30916v1",
+     "pdf_url": "https://arxiv.org/pdf/2611.30916v1",
+     "source": "arXiv (NeurIPS 2026 E&D Track)",
+     "date": "2026-11-23",
+     "authors": [
+      "Bradley Segal",
+      "William Bolton",
+      "Philip Torr",
+      "David Clifton",
+      "Lei Clifton"
+     ],
+     "tldr": "In a benchmark of nearly 3,500 simulated trial tasks, the best AI agents analysed messy trial data well, but steering whole drug programmes they reached less than half of the best possible value and trailed a simple rule-based strategy.",
+     "image": null,
+     "summary_md": "## What happened\nOxford researchers released TrialAgentBench, a benchmark of nearly 3,500 tasks for AI agents working on clinical trials. Tasks range from analysing one trial to running a multi-phase drug programme under budget and time limits. They tested 24 closed- and open-weight models. The paper was accepted to the NeurIPS 2026 Evaluations and Datasets track.\n\n## Why it matters\nSponsors are starting to use AI agents for statistical analysis and portfolio decisions. Regulators will eventually see submissions shaped by them. A benchmark with known right answers shows where these agents are trustworthy and where they are not. That bears on how much human statistical review stays essential before data reach a regulator.\n\n## How it works\n- Trials are simulated, so the true treatment effect is known. They sit inside the records of a fictional drug sponsor, with realistic messiness such as recording errors.\n- Analysis tasks are scored by rerunning the agent's code on fresh simulated trials. This checks the method itself, not one lucky answer.\n- Programme tasks are scored by the value the agent's go/no-go and evidence-gathering choices achieve, compared with an oracle that knows the truth.\n\n## Caveats\n- On analysis, the best agents came within 6% of a careful reference analysis. Their 95% confidence intervals held the true effect 94–95% of the time, close to the expected 95%.\n- The best model's gap to the reference shrank from 19% to 3.5% in a year, and serious misses fell from 15% of tasks to 1%.\n- Judgment under uncertainty is weak. Top agents applied data corrections in 83% of tasks with equal recording errors, where corrections were unnecessary.\n- Running whole programmes, the best agent captured 48% of the oracle's value, against 58% for a rule-based strategy.\n- Everything is simulated, and real trials raise issues such as missing data patterns, protocol deviations and regulatory negotiation.\n\n## Key terms\n- **Benchmark**: a fixed set of tasks with known answers for comparing AI systems.\n- **Confidence interval coverage**: how often a reported 95% interval actually contains the true value.\n- **Oracle**: a reference strategy that knows the hidden truth, used as an upper bound.\n- **Long-horizon decision**: a sequence of linked choices whose payoff appears only at the end.\n"
+    }
+   ]
+  },
+  {
+   "id": "devices",
+   "name": "Medical Devices",
+   "color": "#10b981",
+   "items": [
+    {
+     "kind": "guidance",
+     "title": "MHRA and NICE open an AI in Mental Health Airlock to test how AI therapy tools should be regulated",
+     "url": "https://www.gov.uk/government/news/ai-in-mental-health-airlock-to-support-safe-innovation",
+     "source": "MHRA / NICE (GOV.UK)",
+     "date": "2026-11-23",
+     "tldr": "The UK device regulator and NICE launched a sandbox for up to five organisations to test safeguards and evaluation methods for AI mental-health tools, with applications closing 22 January 2027.",
+     "image": null,
+     "summary_md": "## What happened\nOn 23 November 2026, the UK Medicines and Healthcare products Regulatory Agency (MHRA) and the National Institute for Health and Care Excellence (NICE) launched the AI in Mental Health Airlock. It extends the MHRA's existing AI Airlock sandbox for AI medical devices. The call for applications followed on 26 November.\n\n## Why it matters\nChatbots and AI therapy tools are spreading fast. Regulators still struggle to say which ones are medical devices and how to judge their safety. This sandbox tackles that question directly. Its outputs could shape UK evidence standards and NICE assessments, and other regulators are likely to watch. For device developers, it signals what risks UK regulators care about most.\n\n## Key details\n- **Focus:** methods for judging safety, not the products themselves. The call says it is not testing a mental-health app as such, but the safeguards and evaluation approaches around it.\n- **Who can apply:** companies, charities, academics, NHS bodies and regulated professionals, from the UK or abroad. The final cohort must be mostly UK-based.\n- **Places:** up to five.\n- **Deadline:** 17:00 on 22 January 2027.\n- **Timeline:** selection January–March 2027, testing from April 2027, testing plans of 8–12 months, and the sandbox runs to October 2028.\n- **Funding:** none for participants; they pay for their own testing and travel.\n- **Risks in scope:** hallucination, unsafe advice, model drift, crisis detection and escalation, bias, dependency created by engagement design, and protection of minors.\n- **Outputs:** a report per participant, a NICE HTA Lab report on evaluation methods, and an overall report that may feed guidance and evidence standards.\n\n## Caveats\n- The sandbox is exploratory. Its findings do not commit the MHRA or NICE to any position.\n- It is not a route to market or a form of approval.\n- Company-specific results stay confidential unless agreed otherwise, so public learning may be limited.\n\n## Key terms\n- **Regulatory sandbox:** a supervised setting where regulators and developers test new products or rules before formal decisions.\n- **AI Airlock:** the MHRA's sandbox programme for AI-enabled medical devices.\n- **Digital mental health technology (DMHT):** apps or software for mental health support, diagnosis or therapy.\n- **Health technology assessment (HTA):** a review of whether a technology is worth funding, weighing benefit against cost."
+    },
+    {
+     "kind": "guidance",
+     "title": "China sets inspection points for AI medical devices, from data labelling to post-market drift monitoring",
+     "url": "https://chinameddevice.com/inspection-ai-medical-device-nmpa/",
+     "source": "China Med Device (on NMPA Center for Drug Inspection document)",
+     "date": "2026-10-26",
+     "tldr": "China's device inspectorate has written out what inspectors will check in AI device makers' quality systems, covering datasets, annotation, training, change control, cybersecurity and post-market performance.",
+     "image": null,
+     "summary_md": "## What happened\nThe Center for Drug Inspection (CFDI) of China's National Medical Products Administration (NMPA) prepared \"Inspection Points for Artificial Intelligence Medical Devices\". A China Med Device article from late October summarised the draft, which was open for comment until 28 October 2026. A November regulatory roundup by Congenius reports that CFDI published the inspection points on 10 November 2026.\n\n## Why it matters\nMost AI device rules focus on what goes into a submission. This document is about factory-floor reality: what inspectors will ask to see in a company's records. For any firm selling AI software in China, it turns good machine-learning practice into auditable quality-system duties.\n\n## How it works\n- **Scope:** Class II and III standalone AI software and devices with AI components. Data types include CT, MRI, ultrasound, pathology, endoscopy, ECG, EEG, blood pressure, glucose and heart sounds.\n- **Intended uses** are split into decision support (triage, detection, diagnosis, treatment) and non-decision uses (workflow, image quality, measurement, segmentation, 3D reconstruction).\n- **Data:** recorded acquisition equipment and standards, de-identification rules, and defined cleaning and sample distributions.\n- **Annotation:** first labelling, review and arbitration must be done by different people.\n- **Training and testing:** separate training, tuning and test sets that do not overlap; analysis of false positives and negatives, robustness and repeatability.\n- **Change control:** reports covering every algorithm change since first release, with clear major and minor version numbers.\n- **Post-market:** tracking sensitivity and specificity in real use and watching for data drift.\n- **Cybersecurity:** vulnerability scanning is mandatory.\n- **People:** black-box testers may not be the software's developers.\n\n## Caveats\n- The linked article describes the draft text. The final version may differ in detail.\n- The source is a consultancy summary, not the official document.\n- Inspection points guide inspectors; how strictly they are applied will only show over time.\n\n## Key terms\n- **NMPA:** China's National Medical Products Administration, the drug and device regulator.\n- **Quality management system:** the documented processes a maker uses to design, build and monitor a device.\n- **Annotation:** expert labelling of data used to train and test an AI model.\n- **Data drift:** a change in real-world input data that can lower model performance.\n- **Black-box testing:** testing software only through its inputs and outputs, without looking at the code."
+    },
+    {
+     "kind": "news",
+     "title": "Cleerly rolls out next-generation FDA-cleared AI plaque algorithm for coronary CT ahead of RSNA 2026",
+     "url": "https://finance.yahoo.com/healthcare/articles/cleerly-showcase-next-generation-fda-140000858.html",
+     "source": "Cleerly via Business Wire (Yahoo Finance)",
+     "date": "2026-11-24",
+     "tldr": "Cleerly says the FDA has cleared an updated version of its AI coronary plaque analysis, now live for customers and paired with human expert review of every case.",
+     "image": null,
+     "summary_md": "## What happened\nOn 24 November 2026, Cleerly announced a recent FDA clearance for its updated AI quantitative CT (AI-QCT) algorithm. The software, Cleerly PLAQUE, measures plaque in the coronary arteries from coronary CT angiography. The company says the new version is already available to customers. It will be shown at RSNA 2026 in Chicago, 29 November to 3 December.\n\n## Why it matters\nPlaque analysis goes beyond asking whether an artery is narrowed. It measures how much plaque there is and what type, which may better reflect heart-attack risk. In the US, reimbursement for AI plaque analysis is growing, and the company will discuss 2027 payment at RSNA. For regulatory watchers, this is an example of an AI device being updated and re-cleared as its algorithm improves.\n\n## How it works\n- The AI segments the coronary arteries and plaque on CT and quantifies it.\n- Every case also gets expert review. Cleerly says more than 140 certified technologists and more than 10 cardiac imaging physicians support this step.\n- The updated model draws on the CONFIRM2 registry, about 6,550 people from 46 countries, roughly half of them women.\n- The company cites the PARAMOUNT trial, the first randomized trial of AI-QCT plaque-guided care versus stress testing. It reported more diagnostic certainty and more preventive therapy. Cleerly notes the results are preliminary until published.\n\n## Caveats\n- This is a company press release. Performance claims are not independently checked.\n- The release gives no clearance number, date or pathway (such as 510(k)), and no accuracy figures for the new version.\n- Because humans review every case, results reflect a combined AI-plus-expert service, not the algorithm alone.\n- PARAMOUNT is not yet peer reviewed.\n\n## Key terms\n- **Coronary CT angiography (CCTA):** a CT scan with contrast dye that shows the heart's arteries.\n- **AI-QCT:** AI-based quantitative CT, which measures plaque volume and type automatically.\n- **Plaque phenotyping:** describing plaque by its makeup, such as calcified or non-calcified.\n- **510(k):** the FDA route that clears a device by showing it is substantially equivalent to one already on the market.\n- **Segmentation:** outlining structures, such as an artery wall or plaque, on an image."
+    }
+   ]
+  }
+ ]
+}
