@@ -1,6 +1,6 @@
 {
- "date": "2026-12-01",
- "generated": "2026-12-01T07:29:35+00:00",
+ "date": "2026-12-02",
+ "generated": "2026-12-02T02:34:30-05:00",
  "ai_news": [
   {
    "id": "agents",
@@ -8,32 +8,42 @@
    "items": [
     {
      "kind": "news",
-     "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
-     "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-     "source": "TechCrunch",
-     "date": "2026-11-30",
-     "tldr": "AWS added documents, spreadsheets and slides to its Quick workspace, where AI agents edit files next to people.",
-     "summary_md": "AWS Quick, Amazon's workplace AI suite, now has three office apps: Quick Docs, Quick Sheets and Quick Slides. Inside them, AI agents get their own visible cursor. They can make tracked changes, leave comments and answer feedback, and they suggest edits when new information appears, such as a colleague's comment or a customer email. Quick Docs opens as a preview in December, Sheets and Slides follow in January 2027, and Quick starts at $20 per user per month.",
+     "title": "AWS previews Greenlight, which uses math to block AI agents from breaking company rules",
+     "url": "https://www.geekwire.com/2026/with-greenlight-aws-is-using-math-to-keep-ai-agents-from-going-rogue/",
+     "source": "GeekWire",
+     "date": "2026-12-01",
+     "tldr": "AWS's new Greenlight service writes rules for what an AI agent may do, proves whether any chain of actions could get around them, and blocks the ones that would.",
+     "summary_md": "Announced at re:Invent, Greenlight reads an agent's tools, documentation and past runs, then proposes rules that a person checks and approves. It uses automated reasoning (logic-based proof) to test whether any sequence of actions could slip past a rule, and enforces the rules from outside the agent through AWS's open-source Strands Box sandbox. It works with coding agents such as Claude Code, Codex and Kiro and is in preview, with no pricing given. The catch: the proof only covers the rules a company writes down, which may not capture everything it meant.",
      "image": null
     },
     {
      "kind": "news",
-     "title": "At re:Invent, AWS accelerates agentic coding with mathematical bug-hunting tools and self-learning agents",
-     "url": "https://siliconangle.com/2026/11/30/at-reinvent-aws-accelerates-agentic-coding-with-mathematical-bug-hunting-tools-and-self-learning-agents/",
-     "source": "SiliconANGLE",
-     "date": "2026-11-30",
-     "tldr": "AWS showed Project C2, which pairs AI with math proofs to find bugs, and Kiro Crews, where teams of coding agents share what they learn.",
-     "summary_md": "Project C2 has a language model read code and its documentation to work out what the code is meant to do. It then uses formal proof tools such as the Lean theorem prover (software that checks math step by step) to look for cases where the code breaks, and it writes a real test to confirm each bug. AWS ran it on 22 popular open-source projects. One find was a bug in a payment-system database that could have caused duplicate charges. Kiro Crews lets a team's coding agents work together, and each correction a developer gives becomes a reusable \"skill\" for the whole group. Project C2 is in early access.",
+     "title": "Cursor becomes Grok Build, with a rebuilt window for running hundreds of agents at once",
+     "url": "https://thenextweb.com/news/grok-build-cursor-rename-spacexsi-agents-window",
+     "source": "The Next Web",
+     "date": "2026-12-01",
+     "tldr": "SpaceXSI renamed the Cursor coding app Grok Build and rewrote its Agents Window from scratch so it can run dozens to hundreds of coding agents in parallel.",
+     "summary_md": "The Cursor desktop app, bought by SpaceX for $60 billion in August, is now the Grok Build desktop app. The new Agents Window no longer runs on VS Code internals; the company claims it responds about three times faster and uses less memory, and it is in open beta. Agents can now use desktop apps and keep working over SSH after a laptop is closed. OpenAI's models are not on the supported list, and users who tag @Cursor in Slack, GitHub, Linear or Jira must switch to @Build from December 7.",
      "image": null
     },
     {
      "kind": "news",
-     "title": "Reflection AI releases Beam safety benchmark and safeguards, pitches NIST on open-weight standards",
-     "url": "https://siliconangle.com/2026/11/30/reflection-ai-releases-beam-safety-benchmark-and-safeguards-pitches-nist-on-open-weight-standards/",
-     "source": "SiliconANGLE",
-     "date": "2026-11-30",
-     "tldr": "Reflection AI open-sourced a small probe that watches a model's internal signals in real time to catch AI agents being used for cyberattacks.",
-     "summary_md": "Reflection's Project Iris adds three free safety tools for its open-weight model Beam. Open-weight means anyone can download and run the model. The Cyber Probe has only 350,000 parameters and reads the model's internal activity while it runs. In company tests, it caught 93.1% of harmful agent sessions, wrongly flagged 0.56% of normal coding sessions, and slowed output by only 0.8%. Reflection also asked NIST, the US standards agency, to write voluntary safety standards for open-weight models.",
+     "title": "Ai2 releases DR Tulu 2, a small open research agent trained in simulated web search",
+     "url": "https://allenai.org/blog/dr-tulu2",
+     "source": "Ai2 (Allen Institute for AI)",
+     "date": "2026-12-01",
+     "tldr": "Ai2's fully open 4-billion-parameter research agent nearly matches a 397-billion-parameter model on research benchmarks, and was trained on fake search engines for a fraction of the cost.",
+     "summary_md": "DR Tulu 2 starts from Qwen3.5-4B and was trained with reinforcement learning inside simulated search environments built by a new framework called DR-Anything, instead of the live web. Search fees during training fell from $4,548 on the live web to $17.52 in simulation. Ai2 reports a new best among open research agents on 9 of 10 benchmarks, averaging 49.3 versus 50.2 for the far larger Qwen3.5-397B. Weights, code and the simulated environments are released on Hugging Face and GitHub.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "New benchmark: AI models can steer a simulated humanoid robot, but almost never get the dishes in",
+     "url": "https://www.therundown.ai/news/ai-models-robot-control-test",
+     "source": "The Rundown AI",
+     "date": "2026-12-01",
+     "tldr": "Artificial Analysis tested leading models as controllers for a simulated Unitree G1 humanoid: they navigate well but struggle badly with grasping and carrying.",
+     "summary_md": "In AA-Robotics-Sim v0.1, each model got ten household and industrial tasks, five practice runs per task and 100 scored episodes. OpenAI's GPT-6.2 Astra led with 71.0 points and finished 61 of 100 episodes; Claude Fable 5.2 scored 57.5. Across all models only six dishes reached the dishwasher rack in 100 tries, and no laundry made it into a washer. A separate controller handled balance, so the test measures planning and manipulation, not walking.",
      "image": null
     }
    ]
@@ -44,32 +54,32 @@
    "items": [
     {
      "kind": "news",
-     "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-     "url": "https://allenai.org/blog/olmicro",
-     "source": "Ai2",
-     "date": "2026-11-30",
-     "tldr": "Ai2 released five small, fully open language models (275M to 2.7B parameters) that use far less memory on long inputs.",
-     "summary_md": "Olmicro is a \"hybrid\" design. About 80% of its layers are a cheaper recurrent type (Gated DeltaNet), and 20% are standard attention layers. With 65,536 tokens of input, the 2.7B model needs about 1.55 GiB of working memory. An all-attention model of the same size would need about 7.5 GiB. It scores about the same as SmolLM3 3B on Ai2's benchmark suite while training on less than half the data. Ai2 also released the training data, code and 1,707 snapshots saved during training, so researchers can study how small models learn.",
+     "title": "Amazon releases Ergo, its first open-weight model, at 1.1 trillion parameters",
+     "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+     "source": "TechCrunch",
+     "date": "2026-12-01",
+     "tldr": "Amazon's Ergo is a downloadable 1.1-trillion-parameter model aimed at coding and agent work, pitched to companies that don't want their prompts flowing to rival model makers.",
+     "summary_md": "Ergo runs on Amazon Bedrock on Trainium3 chips at over 400 output tokens per second, or about 2,200 in a pricier \"turbo mode,\" and can also be self-hosted with SGLang or vLLM. Amazon frames it as protecting enterprise \"context exhaust\": the prompts and data companies send to model providers. TechCrunch notes self-hosting may be hard at first because Ergo is tuned for Amazon's own hardware. No standard benchmark scores were given in the launch coverage.",
      "image": null
     },
     {
      "kind": "news",
-     "title": "StepFun Releases Step 5 and Reports Higher Scores With Fewer Tokens",
-     "url": "https://www.unite.ai/stepfun-releases-step-5-and-reports-higher-scores-with-fewer-tokens/",
-     "source": "Unite.AI",
-     "date": "2026-11-30",
-     "tldr": "Chinese lab StepFun launched Step 5, which scores higher than its preview version while using about half as many output tokens per task.",
-     "summary_md": "Step 5 reads text, images and video. It can take up to 1 million tokens of input, roughly several books' worth of text. On the Artificial Analysis Intelligence Index, a combined score across many tests, it rose from 29 to 40, and on the Terminal-Bench 4.1 coding-agent test it rose from 33.8% to 44.4%. It uses 53% fewer output tokens per task, which cuts the average API cost per task by 36%. Prices stay at $1 per million input tokens and $2.70 per million output tokens.",
+     "title": "Nvidia previews Nemotron 4 open models, with the first one due in early 2027",
+     "url": "https://siliconangle.com/2026/12/01/nvidia-previews-new-nemotron-reasoning-decision-models/",
+     "source": "SiliconANGLE",
+     "date": "2026-12-01",
+     "tldr": "At GTC Washington, Nvidia announced a Nemotron 4 family (Super, Ultra, Lightning) for long-running agent work, plus a small decision model and a 5-billion-parameter RNA model available now.",
+     "summary_md": "Nemotron 4 Super, first in line for early 2027, is claimed to deliver up to 5x higher throughput on coding, math and multilingual tests, though Nvidia gave no baseline. All three models use a new architecture meant to keep agents fast as context grows. Nemotron 3.5 Decision, launching mid-December, handles narrow choices and hands unfamiliar prompts to a bigger model or a person. CodonFM 5B, a research model for RNA said to help find cancer drivers, is available now.",
      "image": null
     },
     {
      "kind": "news",
-     "title": "Mistral releases Clipstral open multimodal embedding model",
-     "url": "https://www.testingcatalog.com/mistral-releases-clipstral-open-multimodal-embedding-model/",
-     "source": "TestingCatalog",
-     "date": "2026-11-30",
-     "tldr": "Mistral released Clipstral, a free 1.24-billion-parameter model that lets you search images and video with text queries.",
-     "summary_md": "Clipstral is an embedding model. It turns images, video clips and text in many languages into lists of numbers (vectors), so similar content ends up close together and can be found by search. Mistral reports 80.2% top-1 accuracy on image retrieval and the best multilingual score among open models up to 4B parameters. The weights are under the Apache 2.0 license and run on a single H100 or H200 GPU, so companies can keep their data on their own servers.",
+     "title": "Google DeepMind releases CellGemma, an open model that predicts how human cells respond to drugs",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+     "source": "Google DeepMind blog",
+     "date": "2026-12-01",
+     "tldr": "CellGemma, built on Gemma 4 and trained on 564 million cell states, predicts gene-activity changes after drugs or gene edits, and some of its picks held up in the lab.",
+     "summary_md": "The model treats each of nearly 20,000 human genes as a single token and is small enough to run on one workstation GPU. It was the only model in the study to beat a simple population average on all 32 benchmark tests. In thyroid cancer cells, drugs it ranked highly raised levels of the GPNMB protein, which let GPNMB-targeted CAR T cells kill tumour cells they otherwise missed. Weights are on Hugging Face under Apache 2.0.",
      "image": null
     }
    ]
@@ -80,22 +90,22 @@
    "items": [
     {
      "kind": "news",
-     "title": "OpenAI's latest model cracked a historical mystery. That's a warning for the future.",
-     "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-     "source": "TechCrunch",
+     "title": "Borderlands 3 players helped an AI link two gut bacteria to inflammatory bowel disease",
+     "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+     "source": "UC San Diego Today",
      "date": "2026-11-30",
-     "tldr": "In about 20 minutes, an early version of OpenAI's newest model named the likely artist of an anonymous 1808 sketchbook of the Great Lakes.",
-     "summary_md": "Historian Mark Humphries gave the model the puzzle, and it pointed to an obscure French noble, the Vicomte de Chabot. The key clue was a footnote in a 2014 PhD thesis that cited Chabot's little-known digitized journals. Humphries then found a diary entry in which Chabot describes painting one of the sketches. Humphries says the result excites and frightens him a little. He still thinks interpreting history is human work.",
+     "tldr": "Puzzles solved inside a video game trained an AI that spotted two gut bacteria tied to IBD.",
+     "summary_md": "Borderlands Science, a mini-game inside Borderlands 3, asks players to line up blocks that are really microbial DNA sequences. Researchers at UC San Diego and McGill trained an AI on the work of about 20,000 players, then used it on microbiome data. IBD was linked to levels of *Alistipes* and the recently named *Pseudoruminococcus*. More than six million people have played since 2020.",
      "image": null
     },
     {
      "kind": "news",
-     "title": "Check Out This Delightful Fantasy Robot (That Also Does Real Work)",
-     "url": "https://www.forbes.com/sites/johnkoetsier/2026/11/30/check-out-this-delightful-fantasy-robot-that-also-does-real-work/",
-     "source": "Forbes",
-     "date": "2026-11-30",
-     "tldr": "Startup Verne Robotics showed Ardan, a rounded pink-and-yellow warehouse robot with wheels and no face, designed to look friendly instead of human.",
-     "summary_md": "Ardan rolls on wheels and lifts, sorts and packs items of up to 8 lb. Workers teach it new jobs by showing it how, using handheld grippers fitted with cameras. It was pretrained on more than 1.7 million demonstrations, and a remote operator steps in when it gets stuck. Leasing costs under $8 an hour, and first fleets are planned for 2027.",
+     "title": "Atari Homebrew Awards called off after a flood of AI-assisted retro games",
+     "url": "https://kotaku.com/atari-homebrew-awards-canceled-over-torrent-of-ai-games-i-saw-no-path-forward-2001000096",
+     "source": "Kotaku",
+     "date": "2026-11-24",
+     "tldr": "The organiser of an awards show for new games on 1970s and 80s Atari hardware cancelled this year's edition because it could no longer tell AI-made entries apart.",
+     "summary_md": "ZeroPage Homebrew said some developers were releasing several AI-assisted Atari games a week, and there was no reliable way to check how much AI went into the code, art or music. It would have been the awards' ninth year. The stream will keep playing community games, and the forum announcement drew hundreds of comments. It's a small window into how cheap code generation is changing even the most niche hobbies.",
      "image": null
     }
    ]
@@ -108,51 +118,39 @@
    "color": "#e11d48",
    "items": [
     {
-     "kind": "paper",
-     "title": "Predicting the unpredictable from cardiac CT by forecasting cardiovascular events through AI",
-     "url": "https://www.nature.com/articles/s43856-026-02017-3",
-     "source": "Communications Medicine",
+     "kind": "news",
+     "title": "Heartflow starts two randomized trials of AI plaque analysis in people without heart symptoms",
+     "url": "https://www.globenewswire.com/news-release/2026/12/01/3412855/0/en/heartflow-begins-enrollment-in-high-risk-asymptomatic-randomized-controlled-trials-appoints-preventive-cardiology-leader-ron-blankstein-m-d-as-chief-scientific-officer.html",
+     "source": "GlobeNewswire (Heartflow press release)",
      "date": "2026-12-01",
-     "authors": [
-      "Vibha Gupta",
-      "Fredrik E. Fossan",
-      "Henrik P. Lind",
-      "Jesper O. Kragballe",
-      "Jonathan N. Dahl",
-      "Ida M. Bøhme"
-     ],
-     "pdf_url": "https://www.nature.com/articles/s43856-026-02017-3.pdf",
-     "image": null,
-     "tldr": "A new open-access review maps how AI is turning heart CT scans from pictures of anatomy into tools that forecast heart attacks, and lists what still blocks clinical use.",
-     "summary_md": "## What happened\nA team led from Aarhus University in Denmark published a review in *Communications Medicine* on 1 December 2026. It covers the full AI pipeline for cardiac CT: getting and cleaning data, segmenting the heart and coronary arteries, measuring plaque and fat, and predicting future events.\n\n## Why it matters\nCoronary CT angiography (CCTA) is now a first-line test for chest pain. The authors argue its real value is shifting from \"is there a narrowing?\" to \"how likely is a heart attack?\" They pull the evidence together in one place. For example, in the SCOT-HEART trial, using CCTA cut coronary death or non-fatal heart attack at 5 years from 3.9% to 2.3%. In the CONFIRM2 registry, AI plaque analysis nudged event prediction (AUC 0.81 vs 0.79). In the DECIDE registry, AI plaque reports changed management in 51.3% of 972 patients.\n\n## How it works\nThe review walks through four layers. First, image reconstruction (noise and motion cleanup). Second, segmentation, mostly U-Net-style networks, of coronary arteries and heart chambers. Third, imaging biomarkers: plaque volume and type, fat around the arteries, and CT-derived blood-flow estimates. Fourth, risk models that turn these into forecasts. A key technical point: coronary arteries fill only about 0.16% of the voxels in a CCTA scan. So a high Dice score (overlap metric) can hide clinically important misses in small distal vessels. The authors urge topology and surface-distance metrics alongside Dice.\n\n## Caveats\nThis is a review, not new data. Only about 19% of published chamber-segmentation models were tested on outside data. Plaque numbers vary between software vendors and repeat poorly. ImageCAS, the main open coronary dataset, has no outcome follow-up. Gains from fat-around-artery measures were inconsistent across settings. The authors say proof that AI-guided CT improves patient outcomes is still missing, and call for TRIPOD+AI and CONSORT-AI reporting, external and fairness testing, and prospective trials.\n\n## Key terms\n- **CCTA:** a CT scan with contrast dye that images the coronary arteries.\n- **Segmentation:** outlining a structure (artery, chamber) voxel by voxel on a scan.\n- **Dice score:** a 0–1 measure of how well an AI outline overlaps the expert outline.\n- **Pericoronary adipose tissue (PCAT):** fat around the coronary arteries; its CT density can signal inflammation.\n- **External validation:** testing a model on data from hospitals or scanners it never saw in training."
-    },
-    {
-     "kind": "paper",
-     "title": "AI-Enabled Echocardiography Identifies Prominent Epicardial Adipose Tissue Associated With an Adverse Cardiometabolic Profile",
-     "url": "https://www.medrxiv.org/content/10.64898/2026.07.22.26358690v2",
-     "source": "medRxiv (Yale; covered in a 29 Nov 2026 cardiovascular-AI roundup as a JACC paper)",
-     "date": "2026-10-09",
-     "authors": [
-      "Arya Aminorroaya",
-      "Andreas Coppi",
-      "Robert L. McNamara",
-      "Joao A.C. Lima",
-      "Harlan M. Krumholz",
-      "Charalambos Antoniades"
-     ],
-     "image": null,
-     "tldr": "A Yale deep-learning model reads routine heart ultrasound videos to flag excess fat around the heart, a CT-level measure that tracks metabolic risk better than body mass index.",
-     "summary_md": "## What happened\nYale researchers built PanAdipo, an AI model that spots prominent epicardial fat (fat sitting directly on the heart) on standard echocardiograms. The revised preprint, updated after peer review, adds a CT reference standard in 5,167 patients. The work was also presented at AHA 2026 and was listed as a *JACC* paper in a 29 November cardiovascular-AI roundup.\n\n## Why it matters\nEpicardial fat is linked to heart, kidney and metabolic disease. Measuring it usually needs CT or MRI. Echo is cheap, radiation-free and already done millions of times a year. If routine echo videos can carry this signal, every echo becomes a free metabolic-risk screen. BMI is a poor stand-in: the model's score tracked CT fat volume far more closely (correlation 0.76) than BMI did (0.41).\n\n## How it works\nThe team trained a video-based deep learning model on 1,114,441 echo videos from 28,797 studies at Yale-New Haven (2016–2022). Labels came from reader reports flagging prominent epicardial fat (2.3% of studies). The model works on any standard view. It was tested on five cohorts, including an emergency-department point-of-care ultrasound set (10,957), the public MIMIC-IV set (4,549) and the MESA community study (2,740). It found report-flagged fat with AUROC 0.86 (0.93 when two views were combined). Against CT it picked out high fat with AUROC 0.91–0.95. On its own it explained 53% of the variation in CT fat volume, versus 23% for age, sex and BMI together. Higher scores went with more insulin resistance in MESA and a 31% higher rate of new fatty liver disease per standard deviation.\n\n## Caveats\nTraining labels came from free-text reports, not measurements. The design is retrospective. The authors toned down claims of independent risk prediction in the revision. No trial yet shows that acting on the score helps patients.\n\n## Key terms\n- **Epicardial adipose tissue (EAT):** fat between the heart muscle and its outer sac, in direct contact with the coronary arteries.\n- **Echocardiogram (TTE):** an ultrasound video of the heart taken through the chest wall.\n- **AUROC:** a 0.5–1 score for how well a test separates two groups; 1 is perfect.\n- **HOMA-IR:** a blood-test index of insulin resistance.\n- **MASLD:** fatty liver disease linked to metabolic problems."
+     "tldr": "Heartflow enrolled the first patients in two trials testing whether showing doctors AI plaque results from coronary CT changes cholesterol treatment in symptom-free, higher-risk adults.",
+     "summary_md": "## What happened\nHeartflow announced on 1 December 2026 that the first patients have joined two company-sponsored randomized trials. It also named Ron Blankstein, director of cardiac CT at Brigham and Women's Hospital, as chief scientific officer from March 2027.\n\n## Why it matters\nAI plaque analysis on coronary CT angiography (CCTA) has mostly been studied in people with chest pain. These trials move it into prevention: people with no symptoms whose risk is uncertain. If doctors act on plaque data, the tool could shift who gets statins and other lipid drugs. The company sizes this group at about 17.4 million US patients.\n\n## Key details\n- **REWRITE-CAD** (NCT07834372): 350 patients who had a heart attack or stent 1–5 years ago. Primary endpoint: starting or stepping up lipid-lowering therapy at 90 days.\n- **REFINE-CAC** (NCT07853716): 500 adults with a calcium score of 1–299, or calcium seen by chance on chest CT. Primary endpoint: any change in lipid therapy at 90 days, including stopping or lowering it.\n- In both, everyone gets CCTA; half the doctors see the Heartflow Plaque Analysis report and half provide usual care.\n- Shared secondary endpoint: change in non-calcified (soft) plaque over 18 months.\n- Primary results are expected in Q4 2028. A third trial, sponsored by Amgen, is planned for early 2027.\n\n## Caveats\nThis is a company press release. The primary endpoints measure doctor behaviour (prescribing), not heart attacks or deaths. The release cites a 34% drop in major events from the DECIDE registry, but that is observational, company-reported and was presented at AHA 2026 rather than peer reviewed. Heartflow is paying for the trials it hopes will expand its market.\n\n## Key terms\n- **CCTA**: a CT scan with contrast dye that shows the coronary arteries in 3D.\n- **Non-calcified plaque**: soft fatty buildup in artery walls; thought to be more likely to rupture than hard calcium.\n- **Calcium score**: a number from a simple CT that measures hard calcium in the coronaries.\n- **Lipid-lowering therapy**: drugs such as statins that reduce LDL cholesterol.\n- **Primary endpoint**: the main result a trial is designed and powered to measure.",
+     "image": null
     },
     {
      "kind": "news",
-     "title": "Having older AI-estimated heart age than actual age is linked with cardiovascular/dementia-related death",
-     "url": "https://www.eurekalert.org/news-releases/1151685",
-     "source": "European Society of Cardiology via EurekAlert!",
-     "date": "2026-11-13",
+     "title": "NICE backs Caristo's CaRi-Heart AI, which reads artery inflammation from routine heart CT, for NHS use",
+     "url": "https://www.prnewswire.com/news-releases/caristo-wins-nice-backing-to-uncover-hidden-heart-risk-across-the-uk-302954608.html",
+     "source": "PR Newswire (Caristo Diagnostics press release)",
+     "date": "2026-12-01",
+     "tldr": "England's health technology assessor recommended routine NHS use of an AI tool that measures inflammation in the fat around coronary arteries when a heart CT shows no major narrowing.",
+     "summary_md": "## What happened\nCaristo Diagnostics, an Oxford spin-out, said on 1 December 2026 that NICE (the National Institute for Health and Care Excellence) has recommended its CaRi-Heart software. The guidance is listed as HTG788.\n\n## Why it matters\nMany people with chest pain get a CT coronary angiogram that shows no serious blockage, and they are often reassured and sent home. Yet some still go on to have heart attacks. CaRi-Heart looks for a different warning sign: inflammation in the artery wall, seen indirectly in the fat next to it. A NICE recommendation is a key step toward routine NHS funding.\n\n## Key details\n- The tool outputs an **FAI-Score** for coronary inflammation and a 10-year risk of cardiac death.\n- **Routine NHS use**: adults assessed for coronary disease whose scan shows no major narrowing.\n- **Research-only use**: for people with major narrowing, NICE supports NHS-funded use for three years while more evidence is gathered.\n- Evidence cited: the ORFAN analysis of 19,110 patients (JAMA Cardiology, November 2026). Among people with no visible plaque, very high inflammation carried more than ten times the risk of cardiac death of low inflammation.\n- In an NHS pilot of over 2,000 patients at five trusts, doctors changed treatment advice for more than half of patients after seeing results.\n- NICE judged it likely cost-effective in the routine-use group. Caristo also cites a recent FDA authorization.\n\n## Caveats\nAll figures come from the company's release. Changing treatment advice is a process measure, not proof of fewer heart attacks. Relative risk (10x) can sound large when the absolute risk in low-plaque patients is small. Price was not disclosed.\n\n## Key terms\n- **NICE**: the body that advises the NHS in England on which treatments and technologies are worth paying for.\n- **Pericoronary fat**: the fat layer wrapped around the coronary arteries.\n- **FAI (fat attenuation index)**: a CT measure of how that fat's density shifts when the artery next to it is inflamed.\n- **CT coronary angiogram (CTCA)**: the UK term for CCTA, a contrast CT of the heart arteries.\n- **Cost-effective**: gives enough health benefit for its price by NICE's thresholds.",
+     "image": null
+    },
+    {
+     "kind": "paper",
+     "title": "AI-assisted coronary CT reading by emergency physicians for intermediate-risk chest pain: protocol for a randomised trial",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13812887",
+     "source": "BMJ Open",
+     "date": "2026-11-26",
+     "tldr": "A Korean trial is randomising chest-pain patients so emergency doctors read their coronary CT either with or without AI help, to see if AI lets them rule out serious blockages more safely.",
+     "summary_md": "## What happened\nResearchers at Severance Hospital in Seoul published the protocol for a randomised controlled trial (NCT07235657) in BMJ Open on 26 November 2026. It tests whether an AI stenosis-detection tool helps emergency physicians, not radiologists, read coronary CT angiography (CCTA).\n\n## Why it matters\nAt night and on weekends, emergency doctors often must decide on CCTA results before a specialist reads them. A wrong \"all clear\" can send home a patient with a dangerous narrowing. If AI lifts the reliability of an emergency doctor's negative read, it could speed safe discharge and ease crowding.\n\n## How it works\n- Adults with acute chest pain, a HEART score of 4–6 (intermediate risk) and a CCTA order are randomised 1:1 before the scan.\n- The AI group's readers see results from Angiomics (Phantomics), a YOLOv4-based tool with Class II approval in Korea. Its earlier external test reported per-artery sensitivity 92.7%, specificity 89.9% and NPV 98.5%.\n- The control group reads unaided.\n- Reference standard: consensus of two blinded cardiovascular radiologists.\n- Primary outcome: difference in per-patient negative predictive value for ≥50% stenosis.\n- Target size is 620 patients, raised from 552 after an interim look found fewer negative scans (64.9%) than expected. 443 were enrolled by 31 October 2026, read by nine emergency physicians.\n\n## Caveats\nThis is a protocol, so there are no results yet. It is a single centre with an open-label design, so readers know when AI is present. The sample assumes the AI arm reaches 100% NPV, which is ambitious. Results may not transfer to other AI tools or health systems.\n\n## Key terms\n- **Stenosis**: narrowing of an artery; ≥50% is usually called significant.\n- **Negative predictive value (NPV)**: of all scans called normal, the share that truly are normal.\n- **HEART score**: a 0–10 bedside score for chest-pain risk based on history, ECG, age, risk factors and troponin.\n- **YOLOv4**: a fast object-detection neural network originally built for everyday photos.\n- **Open-label**: participants and staff know which group a patient is in.",
      "image": null,
-     "tldr": "A Mayo Clinic AI that estimates 'heart age' from ultrasound videos found that hearts looking five years older than their owners carried about 60% higher 20-year risk of heart- or dementia-related death.",
-     "summary_md": "## What happened\nAt the ESC Digital & AI Summit 2026, a Mayo Clinic team (presenter Jeffrey G. Malins) applied an existing deep learning age model to echocardiogram clips. They looked at 568 adults aged 50 or older scanned in 2002–2004 and followed them for 20 years.\n\n## Why it matters\nA single number like \"your heart looks 7 years older than you\" is easy for patients and clinicians to grasp. The model reuses echo clips that are already collected, so it adds no test or cost. It may capture ageing of the heart muscle that standard measures such as ejection fraction miss.\n\n## Key details\n- The \"cardiac age gap\" is AI-predicted age minus real age.\n- Each extra 5 years of gap went with 61% higher 20-year risk of cardiovascular or dementia-related death, after adjusting for age and sex (hazard ratio 1.61; 95% CI 1.24–2.07).\n- Adding body mass index and ejection fraction to the model weakened the link but kept it significant (HR 1.46; 95% CI 1.13–1.90).\n- Cardiovascular and dementia deaths were pooled into one outcome.\n\n## Caveats\nThis is a conference result, with no journal paper or DOI named. The cohort is small and from one community. The release does not give the number of deaths. Pooling two causes of death means the study cannot tell which one drives the link. The authors say prospective studies must show whether the score helps find high-risk people or track treatment.\n\n## Key terms\n- **Echocardiography:** ultrasound imaging of the beating heart.\n- **Cardiac age gap:** how much older (or younger) the AI thinks the heart looks than the person's real age.\n- **Hazard ratio (HR):** how much faster an event happens in one group versus another; 1.61 means 61% higher risk.\n- **Ejection fraction:** the share of blood the left ventricle pumps out with each beat."
+     "authors": [
+      "Arom Choi",
+      "Young Joo Suh",
+      "Ji Hoon Kim"
+     ]
     }
    ]
   },
@@ -162,43 +160,45 @@
    "color": "#0ea5e9",
    "items": [
     {
+     "kind": "news",
+     "title": "Scripps pilot of Epic's ambient AI for bedside nurses cuts charting time by 31%",
+     "url": "https://beckershospitalreview.com/healthcare-information-technology/ai/scripps-nurse-ambient-ai-pilot-cuts-charting-time-31",
+     "source": "Becker's Hospital Review",
+     "date": "2026-12-01",
+     "tldr": "A small Scripps Health pilot found that letting nurses speak their observations, which AI then files into the record, cut documentation time by about a third.",
+     "summary_md": "## What happened\nScripps Health in San Diego reported early results from a pilot of \"Chart with Art,\" Epic's ambient AI tool for nursing, at Scripps Green Hospital in La Jolla. The pilot started in August 2026 and is ongoing.\n\n## Why it matters\nMost ambient AI so far has targeted doctors' visit notes. Nurses chart far more often, in short bursts throughout a shift, often in structured flowsheets rather than narrative notes. Cutting that load could free time at the bedside and ease burnout, a major driver of nurse turnover.\n\n## Key details\n- Participants: eight nurses and three nursing assistants.\n- The tool listens during bedside care and files the spoken information into the electronic health record (EHR) in real time.\n- Reported results: a 31% drop in time spent documenting, more than 1,400 recordings and more than 18,000 computer clicks avoided.\n- Separately, Scripps finished rolling out another Epic AI tool to all five of its hospitals in late June 2026. It drafts end-of-shift care-plan summaries from existing EHR data, which nurses review before handoff.\n\n## Caveats\nEleven staff at one hospital is a very small sample. There is no control group, so some of the gain may come from enthusiasm or learning effects. The figures come from the health system itself. Accuracy of what the AI files, patient consent to recording, and effects on care quality were not reported.\n\n## Key terms\n- **Ambient AI**: software that listens to a conversation or care activity and drafts documentation automatically.\n- **EHR**: electronic health record, the hospital's digital patient chart.\n- **Flowsheet**: a structured grid in the EHR where nurses log vital signs, assessments and tasks.\n- **Pilot**: a small, early trial run of a tool before wider rollout.",
+     "image": null
+    },
+    {
      "kind": "paper",
-     "title": "Validation of Computer Vision in the Operating Room for Ambient Documentation (Stanford, JAMA Surgery)",
-     "url": "https://www.hcinnovationgroup.com/analytics-ai/article/55421211/stanford-study-finds-ambient-ai-can-automate-operating-room-documentation",
-     "source": "JAMA Surgery (reported by Healthcare Innovation)",
-     "date": "2026-11-24",
-     "tldr": "Stanford tested ceiling cameras that log when patients enter and leave the operating room, and found the automatic times were at least as accurate as nurses' manual entries across 7,636 cases.",
-     "summary_md": "## What happened\nStanford Medicine researchers published a research letter in *JAMA Surgery* (online November 18) on a camera-based system that records operating room (OR) events by itself. The system comes from Aimbient, formerly Surgical Safety Technologies. Healthcare Innovation reported the results on November 24. The team compared the system's automatic timestamps for patient entry and exit with timestamps that staff typed into the electronic health record (EHR). Human-reviewed video served as the reference.\n\n## Why it matters\nOR minutes drive scheduling, staffing and billing. If the times are wrong, the next case starts late and utilization reports mislead managers. Nurses already spend about two of every 12 shift hours on documentation, per the article. Automatic timestamps could return some of that time and give planners cleaner data.\n\n## How it works\nTwo cameras in each OR feed a computer vision model, which is software that recognizes objects and events in video. The model detects when a patient arrives and leaves, and the system writes the time to the EHR. Across 7,636 surgical cases in several specialties over three months, the automatic times were noninferior to manual ones. Manual entries lagged the real events by about 5 to 6 minutes on average. Manual accuracy also fell during overnight shifts and transplant cases, while the automated system varied less across specialties. Stanford's rules for the cameras: faces are blurred, audio is distorted, and video cannot be used to discipline staff.\n\n## Caveats\nThis was one academic center, so other hospitals need to check the results. The full paper is paywalled, so the numbers here come from press coverage. The article's own quotes cite both a 5 to 6 minute and an \"eight-minute\" delay without explaining the gap. A company release described the study period differently, which adds some uncertainty. The study measured timestamp accuracy only. It did not test whether OR throughput or costs improved. Continuous video in workplaces also raises staff trust and privacy questions.\n\n## Key terms\n- **Computer vision:** AI that interprets images or video, here to spot people entering or leaving a room.\n- **Noninferior:** a statistical finding that a new method is not meaningfully worse than the current one.\n- **Timestamp:** the recorded clock time of an event, such as \"patient in room.\"\n- **OR utilization:** how much of the scheduled operating room time is actually used for surgery.\n- **De-identification:** removing or masking details, like faces, that could identify a person.",
+     "title": "Longitudinal effects of ambient AI scribe use on documentation burden and productivity in primary care",
+     "url": "https://academic.oup.com/jamia/article-abstract/33/12/2207/8935411?redirectedFrom=fulltext",
+     "source": "Journal of the American Medical Informatics Association (JAMIA)",
+     "date": "2026-10-18",
+     "tldr": "Across 220 primary care clinicians, AI scribe benefits grew over five months: note-writing time fell 16% and after-hours \"pajama time\" fell 19% by day 150.",
+     "summary_md": "## What happened\nA team from Washington University in St. Louis and BJC HealthCare tracked 220 clinicians in 36 primary care clinics before and after they started using an ambient AI scribe. The study is in JAMIA's December 2026 issue (online 18 October).\n\n## Why it matters\nMany scribe studies look at the first few weeks. Health-system leaders need to know whether gains last, grow or fade, and whether they show up in revenue. This study follows the same clinicians for 150 days on each side of adoption, across more than 314,000 patient visits.\n\n## How it works\nIt is an interrupted time-series design: each clinician's first scribe use is \"day 0,\" and trends before and after are compared using EHR audit-log data. Results are reported as incidence rate ratios (IRRs).\n- Note-writing time: 7% lower on day 0, 16% lower by day 150 (IRR 0.84).\n- Pajama time (5:30 pm–7 am): no early change, 19% lower by day 150 (IRR 0.81).\n- Time outside scheduled hours: 13% lower by day 150.\n- Work RVUs (billing-weighted productivity): up 2% by day 150.\n- Notes closed within 24 hours: up 5% at first, no lasting difference.\n- Note length: unchanged.\n\n## Caveats\nThere is no randomised control group, so other changes over the same period could explain part of the effect. Clinicians chose to adopt, and early adopters may differ from others. It is one health system. A 2% rise in RVUs is modest and does not show whether patients got better care.\n\n## Key terms\n- **Interrupted time series**: a design that compares the trend in an outcome before and after a change.\n- **Pajama time**: EHR work done in the evening or night outside clinic hours.\n- **Work RVU**: a standard US unit that weights each billed service by physician effort; used to measure productivity.\n- **Incidence rate ratio (IRR)**: after/before rate; 0.84 means a 16% decrease.\n- **Audit log**: the EHR's automatic record of every click and minute a user spends.",
      "image": null,
      "authors": [
-      "Chloe K. Nobuhara",
-      "Yann Sakref",
-      "Joseph D. Forrester",
-      "Serena Yeung-Levy",
-      "Michael A. Pfeffer",
-      "Mary T. Hawn"
-     ],
-     "pdf_url": "https://jamanetwork.com/journals/jamasurgery/articlepdf/2856949/jamasurgery_nobuhara_2026_ld_260027_1794937279.22602.pdf"
+      "R J Waken",
+      "Sunny S Lou",
+      "Mackenzie Hofford",
+      "Elise Eiden",
+      "Carrie Burk",
+      "Seunghwan Kim"
+     ]
     },
     {
-     "kind": "news",
-     "title": "Survey: 72% of health systems still handle prior authorization entirely by hand despite AI push",
-     "url": "https://www.medicaleconomics.com/view/prior-authorizations-remain-manual-at-most-health-systems-despite-widespread-ai-use",
-     "source": "Medical Economics",
-     "date": "2026-11-27",
-     "tldr": "A CHIME and Innovaccer survey of 73 provider leaders finds AI does only about 4% of routine back-office work on its own, and trust in its accuracy is the main brake.",
-     "summary_md": "## What happened\nMedical Economics reported on \"Healthcare AI in 2030,\" a report released November 16 by Innovaccer with CHIME, the association of health care IT executives. Researchers surveyed 73 senior leaders at provider organizations between August and October. Of these, 22 had moved to broad AI use and 51 were still piloting.\n\n## Why it matters\nHospitals are spending heavily on AI for billing, coding and scheduling. This survey suggests the work itself has barely shifted. If AI is not doing the tasks, the promised savings in revenue cycle and staffing have not arrived yet. It also shows where leaders plan to spend next.\n\n## Key details\n- 72% said prior authorization, the insurer pre-approval step, is done fully by hand.\n- Across six administrative tasks, AI completes only about 4% of the work on its own.\n- Fully manual shares: care coordination 70%, claims and denials 69%, scheduling 58%, coding 48%.\n- Clinical notes are further along: 57% are drafted by AI and approved by a human, and 32% are fully manual.\n- The top barrier was doubt about accuracy (32%), ahead of cost (22%).\n- Experienced adopters were more worried about unclear return on investment (59%) than others (49%).\n- Planned spending for the next year leans toward clinical operations (33%) and revenue cycle (32%).\n- On the most common path, respondents expect AI to finish about 38% of routine admin work by 2030. The report calls this an illustration, not a forecast.\n- A separate Doximity survey cited in the article found 75% of physicians hit a factual AI error in the past year, and only 28% said their organization has clear AI policies.\n\n## Caveats\nThe sample is small, and some subgroups are tiny. Innovaccer sells AI tools for these same tasks, so it has a stake in the story. The figures are self-reported by leaders, not measured from workflow data.\n\n## Key terms\n- **Revenue cycle:** the steps from scheduling and registration to coding, billing and collecting payment.\n- **Prior authorization:** an insurer's approval required before certain tests, drugs or procedures.\n- **Claim denial:** an insurer's refusal to pay a submitted bill, often fixable with rework.\n- **Medical coding:** turning notes into standard billing codes.\n- **Return on investment (ROI):** the financial gain from a tool compared with what it cost.",
-     "image": null
-    },
-    {
-     "kind": "news",
-     "title": "The 'AI zone' and other key topics from HLTH 2026",
-     "url": "https://www.advisory.com/daily-briefing/2026/11/30/hlth-2026-oi-ec",
-     "source": "Advisory Board",
-     "date": "2026-11-30",
-     "tldr": "At the HLTH 2026 conference, the AI debate shifted from what tools can do to whether health systems can afford and scale them, with a few concrete operational wins.",
-     "summary_md": "## What happened\nAdvisory Board summarized the HLTH 2026 conference, the largest US health innovation meeting. AI dominated again, but the question had changed. Speakers focused less on capability and more on whether tools can scale. The briefing draws on reporting from Modern Healthcare, Fierce Healthcare and Healthcare Dive.\n\n## Why it matters\nFor hospital leaders, the bottleneck is now integration and cost, not the AI model. Health system examples show where AI is paying off today: call centers, documentation and operations data. These are useful benchmarks for anyone planning a deployment.\n\n## Key details\n- **UC San Diego Health:** AI-based patient verification and appointment handling saved one minute per call. That adds up to about 630 staff hours a week.\n- **Cedars-Sinai:** an ambient AI scribe, which listens to the visit and drafts the note, saved clinicians documentation time.\n- **Providence:** its chief operating officer described reorganizing data by service line. The goal is to use AI to answer data requests faster and to cut length of stay and care variation.\n- **Rural hospitals:** Viz.ai is working with the National Rural Health Association to help small hospitals that lack IT staff decide whether to adopt AI.\n- **Spending:** Menlo Ventures put health care AI spending at $3.7 billion so far this year, more than double 2025. Providers spent mostly on administrative tools like scribes and billing.\n- **Barriers:** in a Google Cloud survey of over 250 executives, almost 60% reported trouble moving from pilot to live use. 40% paused projects over unpredictable costs, and over 80% said cost blocks switching vendors.\n\n## Caveats\nThe results come from conference talks and vendor surveys, not peer-reviewed studies. The briefing does not give methods or baselines for the UC San Diego or Cedars-Sinai results. The headline mentions an \"AI zone\" that the text never describes. Advisory Board is owned by Optum, which also sells AI and consulting services.\n\n## Key terms\n- **HLTH:** a large annual US conference on health care innovation.\n- **Ambient AI scribe:** software that records a clinic visit and drafts the clinical note for review.\n- **Length of stay:** the number of days a patient spends in the hospital per admission.\n- **Pilot to production:** moving a tool from a small trial into everyday use across the organization.\n- **Service line:** a group of related clinical services, such as cardiology, managed as one unit.",
-     "image": null
+     "kind": "paper",
+     "title": "Productivity paradox of the AI-augmented inbox (JAMA Network Open commentary)",
+     "url": "https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2856034",
+     "source": "JAMA Network Open",
+     "date": "2026-10-30",
+     "tldr": "A UCSF informatician explains why AI-drafted replies to patient messages made overall reply times slower at Columbia, and what health systems should change.",
+     "summary_md": "## What happened\nA Jay Holmgren of UCSF wrote an invited commentary on a Columbia University Irving Medical Center study of Epic's AI draft-reply tool for patient portal messages. The underlying study covered about 1 million replies from 1,542 clinicians.\n\n## Why it matters\nInbox messages are one of the biggest sources of after-hours work for doctors. Health systems bought AI drafting expecting time savings. The Columbia data suggest the opposite on net, and the commentary explains why. That matters for any AI tool being \"bolted on\" to existing workflows.\n\n## Key details\n- After adoption, turnaround time across all messages rose 8.64%.\n- When a draft was actually used, turnaround fell 29.48%, but this is an upper bound because clinicians pick the easy messages for drafts.\n- Drafts were used for only about 5% of messages after adoption.\n- After-hours effects disappeared when the workday was defined 2 hours wider.\n- The author's main point is a \"productivity J-curve\": as with early electricity in factories, gains come only after work is redesigned. Every draft still needs reading, even if discarded.\n- Ambient scribes fit existing workflows better, because the conversation already happens.\n- He urges staggered rollouts and pre-set outcomes (EHR time, wellbeing) so each deployment becomes an experiment.\n\n## Caveats\nThis is an opinion piece on one observational study at one centre with one vendor's tool. Turnaround time is a patient-facing measure; it does not directly measure clinician burden. Newer, better-tuned drafting tools could perform differently.\n\n## Key terms\n- **Patient portal**: the website or app where patients message their care team.\n- **J-curve**: a pattern where performance dips before it improves after a new technology arrives.\n- **Selection bias**: when the cases chosen for a treatment differ systematically from those not chosen.\n- **Invited commentary**: an expert's view published alongside a research paper.",
+     "image": null,
+     "authors": [
+      "A Jay Holmgren"
+     ]
     }
    ]
   },
@@ -209,41 +209,41 @@
    "items": [
     {
      "kind": "guidance",
-     "title": "EMA sets out how the EU medicines network governs its own AI: risk checks, guardrails and a policy framework due by end of 2026",
-     "url": "https://www.ema.europa.eu/en/about-us/how-we-work/data-regulation-big-data-other-sources/artificial-intelligence/artificial-intelligence-governance-policies",
-     "source": "European Medicines Agency (EMA)",
-     "date": "2026-11-11",
-     "tldr": "A new EMA page explains who oversees AI across the EU medicines network, how each AI tool is risk-assessed before use, and promises an AI policy framework by the end of 2026 to steer a move to human-supervised, AI-enabled work by 2030.",
-     "summary_md": "## What happened\nOn 11 November 2026 EMA published a page on AI governance and policies for the European medicines regulatory network. It names the bodies that steer AI work, describes how AI tools are vetted, and sets two dates: an EMA AI policy framework by end of 2026, and a full move to AI-enabled work under human supervision by 2030.\n\n## Why it matters\nCompanies are asked to justify every AI model they put in a dossier. This page shows the rules the regulator applies to its own AI, which may one day read those dossiers. The 2030 target signals that AI will sit inside routine assessment work, not only in pilots.\n\n## Key details\n- **Workplan:** AI work follows the Network Data Steering Group (NDSG) workplan for 2025-2028, run jointly by EMA and the Heads of Medicines Agencies (HMA).\n- **AI coordination group:** gives strategic direction to EMA's AI activities.\n- **AI System Risk Management Group:** a multidisciplinary subgroup that writes the processes for safe use in line with the EU AI Act. Each assessment is tied to one use case and looks at the system, its model, its data and its users.\n- **Priority checks:** data protection impact assessments, information security, ethical risk, legal compliance, and whether the tool is necessary and proportionate.\n- **Guardrails:** real-time technical controls on each prompt that limit what a tool can accept, produce or do.\n- EMA states it does not deploy an AI tool without this assessment.\n- **Policy framework:** in preparation, to steer the full transition to AI-enabled work under human supervision by 2030; publication expected by end of 2026.\n\n## Caveats\nThis is a web page, not a guideline or legal text. It creates no duty for companies. It gives no numbers on tools assessed, tools rejected, or error rates. The policy framework is a promise; its content is not yet public.\n\n## Key terms\n- **EU AI Act:** the 2024 EU law (Regulation 2024/1689) that sets risk-based rules for AI systems.\n- **Guardrail:** an automatic control that blocks certain inputs or outputs of an AI tool.\n- **Data protection impact assessment:** a formal check of privacy risks before personal data are processed.\n- **Network Data Steering Group (NDSG):** the joint EMA-HMA body that plans data and AI work across EU regulators.\n- **Use-case risk assessment:** judging risk for one specific task, not for the AI tool in general.",
-     "image": null
-    },
-    {
-     "kind": "news",
-     "title": "South Korea's MFDS to issue review standards for AI-developed drugs by December 2026",
-     "url": "https://news.jkn.co.kr/editions/english/post/1044494",
-     "source": "JKN (English edition)",
-     "date": "2026-10-23",
-     "tldr": "Korea's drug regulator said it will publish guidelines this month on how it reviews drugs developed with AI, filling a gap where companies did not know what AI-related data to submit.",
-     "summary_md": "## What happened\nKorea's Ministry of Food and Drug Safety (MFDS) announced that it will issue approval and review guidelines for drugs developed with AI by December 2026. The plan was presented at a meeting of the Presidential Committee on Regulatory Rationalization on 23 October 2026, alongside other deregulation measures.\n\n## Why it matters\nToday MFDS reviews the safety and efficacy data from animal and human studies. It has no criteria for judging AI used along the way, such as in molecule design or trial planning. Companies therefore cannot tell what evidence about their AI they should prepare. A written standard turns that guesswork into a checklist. The deadline falls this month, so the document may appear soon.\n\n## Key details\n- The guidelines will follow international trends, including the ten basic principles in the joint FDA-EMA guidance issued in January 2026.\n- The government estimates AI could cut new drug development cost, now 1-2 trillion won per drug, by up to 50%. This is a projection, not a measured result.\n- Same package: drugs made before approval may be sold if they meet good manufacturing practice (GMP), complete process validation and match the final approved specifications. Before, they had to be destroyed.\n- Other measures: support for contract manufacturers that export, bioequivalence data waivers for some water-soluble injectables, and lighter data needs for minor dosage-form changes of over-the-counter drugs (savings up to 300 million won and 12 months).\n\n## Caveats\nThe guideline is not yet published. The article does not say whether it will be binding or which legal basis it will use. The 50% cost-saving figure is a government estimate. The source is a news report, not an MFDS document.\n\n## Key terms\n- **MFDS:** South Korea's national regulator for food, drugs and medical devices.\n- **Review standard:** the criteria regulators use to judge whether submitted evidence is adequate.\n- **GMP (good manufacturing practice):** rules that make sure medicines are made consistently and to quality standards.\n- **Process validation:** proof that a manufacturing process reliably produces product that meets its specifications.\n- **FDA-EMA guiding principles:** ten joint principles from January 2026 on good AI practice in drug development.",
+     "title": "EMA consults on a data quality framework for adverse drug reaction reports",
+     "url": "https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/draft-data-quality-framework-dqf-eu-medicines-regulation-application-collection-management-submission-adverse-drug-reaction-reports_en.pdf",
+     "source": "European Medicines Agency",
+     "date": "2026-10-19",
+     "tldr": "EMA's draft sets out how to judge and improve the quality of side-effect reports sent to EudraVigilance; comments close 14 December 2026.",
+     "summary_md": "## What happened\nThe European Medicines Agency published a draft chapter of its Data Quality Framework (EMA/87692/2025) that applies to adverse drug reaction (ADR) reports. Public consultation runs from 19 October to 14 December 2026.\n\n## Why it matters\nAny AI used in pharmacovigilance, from case intake to signal detection, is only as good as the reports it is fed. This draft is the EU's yardstick for that input data. Marketing authorisation holders, sponsors and national agencies who plan to automate case processing will be measured against it.\n\n## Key details\n- Covers ADR reports from every source: spontaneous reports, trials, registries, patient support programmes, literature and patient reports, for human and veterinary medicines.\n- Five quality dimensions: reliability (accuracy, duplicates, causality), extensiveness (underreporting and missing fields), coherence (format and coding consistency), timeliness and relevance.\n- In 2025, EudraVigilance received 2,002,916 valid ADR reports from over 2,000 senders. Only 59% included both time-to-onset and outcome.\n- Only about 5–10% of spontaneous adverse reactions are estimated to be reported at all.\n- It recommends automated checks at data entry, routine duplicate detection and a \"four-eye\" human review where practical. EMA notes its own automated outputs still need manual validation.\n- It says it is \"descriptive, not prescriptive\" and adds no new legal requirements.\n\n## Caveats\nThe draft does not give specific rules for AI; it mentions automation, not machine learning models. It is still open for comment and may change. Being non-binding, uptake depends on agencies and companies choosing to use it.\n\n## Key terms\n- **Pharmacovigilance**: monitoring the safety of medicines after they reach patients.\n- **EudraVigilance**: the EU database for suspected side-effect reports.\n- **ADR**: adverse drug reaction, a harmful effect suspected to be caused by a medicine.\n- **Signal detection**: statistical search for new or changing safety problems in report data.\n- **Marketing authorisation holder (MAH)**: the company legally responsible for a medicine on the market.",
      "image": null
     },
     {
      "kind": "paper",
-     "title": "Relationship extraction for adverse drug events in clinical notes using large language models: a retrospective cross-sectional study",
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13695126",
-     "source": "eBioMedicine",
-     "date": "2026-10-17",
-     "tldr": "GPT-4o found which drug caused which side effect in clinical notes better than a smaller model, but its best F1 score was only 0.52 and it often mistook old allergies or treatment reasons for new drug harms.",
-     "summary_md": "## What happened\nA team led from a large New England academic medical center tested generative large language models (LLMs) on a core pharmacovigilance task. The models had to link each adverse drug event (ADE) in a clinical note to the drug that caused it. The study appeared in eBioMedicine on 17 October 2026.\n\n## Why it matters\nMany drug harms are written only in free-text notes and never reach a formal safety report. Tools that read notes could feed post-marketing surveillance. Regulators and companies need honest numbers on how well such tools work before they rely on them.\n\n## How it works\n- **Data:** 2,555 outpatient notes (Oct 2018 to Dec 2019) from the center, split by patient into 1,507 training and 1,048 test notes, plus 505 hospital discharge summaries from the public 2018 n2c2 ADE dataset.\n- **Models:** GPT-4o, GPT-4o-mini and Llama 3.2-3B (prompted and fine-tuned with LoRA). A fine-tuned ClinicalBERT served as a baseline.\n- Each note was cut to a 225-character window around the annotated drug or event.\n- Two clinical pharmacists, blinded to the model, reviewed outputs (agreement kappa 0.851).\n- **Results:** ADEs were common: 42.9% of local test notes and 76.7% of n2c2 test notes had at least one. GPT-4o beat GPT-4o-mini, with F1 of 0.524 versus 0.381. GPT-4o's precision was 0.413, so most of its flagged pairs were wrong. Llama models mostly failed to produce the required output format and were dropped.\n\n## Caveats\nOne health system only. The public n2c2 notes may have been in the models' training data. Feeding pre-cut text windows skips the retrieval step a real tool would need, so real performance may be lower. Frequent errors: calling pre-existing allergies new ADEs and confusing the reason for a drug with its side effect. The authors say the models are not ready for autonomous use.\n\n## Key terms\n- **Adverse drug event (ADE):** harm to a patient linked to a medicine.\n- **Pharmacovigilance:** monitoring medicines for safety problems after approval.\n- **F1 score:** a 0-1 measure that balances missed cases (recall) against false alarms (precision).\n- **LoRA:** a cheap way to fine-tune a large model by training a small set of added weights.\n- **n2c2:** a public challenge dataset of annotated clinical notes used to benchmark text-mining tools.",
+     "title": "Did the model forecast it, or already know it? Evaluating LLMs for novel drug-target prioritisation",
+     "url": "https://arxiv.org/abs/2611.34247",
+     "source": "arXiv",
+     "date": "2026-11-26",
+     "tldr": "Using a time-stamped knowledge graph, researchers show open LLMs pick future drug targets only about as well as simply counting past trials, and that apparent wins often come from leaked answers.",
+     "summary_md": "## What happened\nFive researchers posted a preprint on 26 November 2026 that tests whether language models can forecast which drug targets will enter their first clinical trial for a disease, after the model's training cutoff.\n\n## Why it matters\nDrug developers and investors increasingly use LLMs to rank targets. Regulators asked to trust AI in drug development need evidence that the model is predicting, not remembering. This paper offers a leak-free way to test that, and finds that many impressive results are hindsight.\n\n## How it works\n- Each target–disease pair becomes a dated event: its first trial. The benchmark has 1,373 queries (2021–2026) with ten time-matched decoys per true target.\n- Six open models (Llama 3.1 8B/70B, Qwen 3 8B/32B, Gemma 2 9B/27B) answer yes/no; ranking uses the probability of \"Yes.\"\n- Four access conditions: names only; descriptions; paths from a knowledge graph frozen at the prior year; and paths from today's graph.\n- Baseline: count of the target's past trials in that therapeutic area (AUROC 0.754).\n- With descriptions only, models scored about the same as the baseline (AUROC ~0.73–0.77), with little drop after cutoff.\n- The frozen graph added little. Today's graph pushed AUROC to ~0.91–0.94, because its paths usually contain the very trial being predicted.\n\n## Caveats\nOnly open models up to 70B were tested, with no step-by-step reasoning; frontier models may differ. Several training cutoffs are approximate. The 2026 test set is small (33 queries). Not yet peer reviewed.\n\n## Key terms\n- **Drug-target prioritisation**: ranking proteins or genes most likely to yield an effective drug for a disease.\n- **Knowledge graph**: a network of linked biomedical facts (genes, drugs, diseases).\n- **Data leakage**: when the answer is hidden in the model's inputs or training data.\n- **AUROC**: how well a score separates true cases from decoys; 0.5 is chance, 1.0 is perfect.\n- **Training cutoff**: the last date of data a model learned from.",
      "image": null,
      "authors": [
-      "Joseph M. Plasek",
-      "Yiming Li",
-      "Mary G. Amato",
-      "Dinah Foer",
-      "Diane L. Seger",
-      "Shayma Alzaidi"
-     ]
+      "Pui Chung Siu",
+      "Yuan Liang",
+      "Claudia Cabrera",
+      "Mani Mudaliar",
+      "Arkaitz Zubiaga"
+     ],
+     "pdf_url": "https://arxiv.org/pdf/2611.34247"
+    },
+    {
+     "kind": "news",
+     "title": "PharmTech panel: drugmakers are not ready for the EU's draft GMP Annex 22 on AI",
+     "url": "https://www.pharmtech.com/view/ai-pulse-check-annex-22-readiness-ai-disclosure-and-deal-hype",
+     "source": "Pharmaceutical Technology",
+     "date": "2026-11-27",
+     "tldr": "Pharmaceutical Technology's AI round-up says the EU's draft AI annex for manufacturing would allow only fixed, predictable models in critical GMP uses, and most companies are not ready.",
+     "summary_md": "## What happened\nPharmaceutical Technology published an \"AI Pulse Check\" panel discussion on 27 November 2026 covering three threads: readiness for Annex 22, disclosure of AI in regulatory submissions, and hype in AI-biology deals.\n\n## Why it matters\nAnnex 22 would be the first GMP text written specifically for AI. It would decide which AI tools may influence batch release, in-process control and other quality-critical steps in drug manufacturing. Submission-disclosure rules decide what sponsors must tell agencies about AI used to build their evidence.\n\n## Key details\n- The European Commission and PIC/S opened consultation on a draft Annex 22 in July 2025. No final adoption has been reported.\n- The draft limits critical GMP uses to static, deterministic models, and keeps generative AI and LLMs out of them.\n- A linked PharmTech piece (19 November) says most manufacturers are not yet ready, and that static models will likely stay central.\n- On disclosure, Scotland's SMC issued a position statement in October 2026, following NICE. Linked coverage says regulators want the model, version and prompt disclosed.\n- A linked headline reports a 12% yield gain from machine learning, with a warning that AI batch decisions need Annex 22-ready validation.\n\n## Caveats\nThe page is a discussion summary; much of the panel text was not available, and several numbers come from linked articles rather than primary studies. Annex 22 remains a draft and could change before adoption.\n\n## Key terms\n- **GMP**: Good Manufacturing Practice, the legal quality rules for making medicines.\n- **Annex 22**: a proposed new annex to the EU GMP guide dedicated to AI.\n- **PIC/S**: the Pharmaceutical Inspection Co-operation Scheme, a network of GMP inspectorates.\n- **Static, deterministic model**: an AI model that does not change after deployment and gives the same output for the same input.\n- **Batch release**: the formal sign-off that a manufactured lot meets specifications.",
+     "image": null
     }
    ]
   },
@@ -254,39 +254,32 @@
    "items": [
     {
      "kind": "news",
-     "title": "Qure.ai Adds Two FDA Clearances, Making Its Platform the Industry's Most Comprehensive AI for Chest Care",
-     "url": "https://www.prnewswire.com/news-releases/qureai-adds-two-fda-clearances-making-its-platform-the-industrys-most-comprehensive-ai-for-chest-care-302952766.html",
-     "source": "PR Newswire (Qure.ai press release)",
-     "date": "2026-11-30",
-     "tldr": "Qure.ai won FDA 510(k) clearance for two chest CT tools: one that finds and sizes lung nodules, and one that scores coronary calcium, including on routine chest CTs ordered for other reasons.",
-     "summary_md": "## What happened\nQure.ai announced two FDA 510(k) clearances on November 30, timed to the RSNA radiology meeting in Chicago. One tool, qCT Lung, finds and describes lung nodules on chest CT. The other, qCT CAC, measures calcium in the heart's arteries. The company says it now holds more than 40 FDA-cleared findings across its products.\n\n## Why it matters\nMillions of chest CTs are done each year for reasons unrelated to the heart. Coronary calcium is often visible on them but rarely scored. A cleared tool that scores calcium on these routine scans could flag people at higher heart risk without extra imaging or radiation. On the lung side, the company cites more than 1.6 million lung nodules found in the US each year, and says up to half never get the follow-up that guidelines recommend.\n\n## How it works\n- **qCT Lung** is cleared to both detect and help characterise nodules (CADe/CADx), covering 10 findings in one read. It targets nodules 4 to 30 mm wide. It reports volume and diameter and describes texture, spiculation (spiky edges, a cancer warning sign) and calcification.\n- **qCT CAC** works on dedicated heart scans and on routine chest CTs. It gives an overall calcium score, sorts the patient into one of four risk groups, and shows calcium in each main coronary artery.\n- Both tools have Medicare outpatient billing codes: CPT 0721T and 0722T for nodule analysis and HCPCS G0680 for calcium analysis. That matters because payment often decides whether hospitals use AI at all.\n- Qure.ai says the tools run in more than 20 US health systems across 250+ sites. A separate product, qTrack, handles follow-up scheduling.\n\n## Caveats\nThis is a company press release. It gives no accuracy figures, such as sensitivity (how many true cases it catches) or agreement with manual calcium scoring. It does not define the four risk-group cutoffs or list the 10 lung findings. Calcium scores from non-gated chest CT (scans not timed to the heartbeat) can differ from dedicated cardiac scans, and the release does not address this. Check the FDA 510(k) summaries for the testing data once posted.\n\n## Key terms\n- **510(k) clearance:** FDA route that lets a device reach market by showing it is substantially equivalent to one already sold.\n- **CADe/CADx:** Computer-aided detection (finding a lesion) and computer-aided diagnosis (helping describe or classify it).\n- **Coronary artery calcium (CAC) score:** A number for how much calcium sits in the heart's arteries; higher scores mean higher heart-attack risk.\n- **Non-gated CT:** A CT scan not synchronised to the heartbeat, so heart images are blurrier than on a dedicated cardiac scan.\n- **HCPCS/CPT code:** Billing codes that let hospitals get paid by Medicare for a service.",
+     "title": "FDA's approach to generative AI in radiology remains an 'open question', officials say at RSNA",
+     "url": "https://www.statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna/",
+     "source": "STAT",
+     "date": "2026-12-01",
+     "tldr": "At RSNA in Chicago, FDA device officials faced radiologists and investors asking how report-drafting AI built on large vision-language models will be regulated, and gave no clear answer.",
+     "summary_md": "## What happened\nSTAT reported on a session at the Radiological Society of North America (RSNA) meeting where three FDA officials, including Julie Sullivan, director of CDRH's Division of Radiological Imaging and Radiation Therapy Devices, discussed generative AI.\n\n## Why it matters\nRadiology dominates AI devices: of the 1,614 AI and machine-learning devices on FDA's list as of November, 76% support radiology. Most were moderate-risk tools cleared through 510(k). Report-drafting tools built on large vision-language models do something different: they write the clinical narrative. How FDA classifies them will shape what radiologists can buy and how they work.\n\n## Key details\n- Sullivan said most AI devices so far have been moderate-risk and cleared via 510(k).\n- Generative AI is \"shifting that paradigm,\" especially automated report drafting.\n- The visible portion of the article does not set out a firm FDA position; the headline calls it an open question.\n- Context: FDA ran a public comment on generative-AI devices this autumn (over 500 submissions) and has said it plans guidance.\n\n## Caveats\nMost of the STAT article is behind a paywall, so specific FDA statements beyond the opening could not be checked here. Panel remarks are not policy. Companies are already pursuing these products, including through the Breakthrough program, before rules are settled.\n\n## Key terms\n- **510(k)**: FDA clearance pathway showing a device is substantially equivalent to one already on the market.\n- **CDRH**: FDA's Center for Devices and Radiological Health.\n- **Vision-language model**: AI that takes images and text together and can write text about images.\n- **Generative AI**: models that produce new content (text, images) rather than just a score or label.\n- **RSNA**: the largest annual radiology conference, held in Chicago.",
      "image": null
     },
     {
      "kind": "news",
-     "title": "Harrison.ai Receives FDA Breakthrough Device Designation for Foundation Model Based Draft Radiology Reporting",
-     "url": "https://www.businesswire.com/news/home/20261127647640/en/Harrison.ai-Receives-FDA-Breakthrough-Device-Designation-for-Foundation-Model-Based-Draft-Radiology-Reporting",
-     "source": "Business Wire (Harrison.ai press release)",
-     "date": "2026-11-27",
-     "tldr": "The FDA gave Breakthrough Device status to Harrison.ai's software that drafts full radiology reports from images and patient history, an early step toward a cleared generative AI reporting tool.",
-     "summary_md": "## What happened\nHarrison.ai said the FDA granted Breakthrough Device Designation to its software that writes draft radiology reports. The tool is built on the company's radiology foundation models. It is still investigational: it is not cleared or approved, and the designation is not a marketing authorisation.\n\n## Why it matters\nMost cleared radiology AI flags one finding, such as a bleed or a nodule. A system that drafts the whole report is a much broader claim. It is closer to the generative AI devices the FDA has been asking the public about this autumn. A Breakthrough designation means FDA staff will work more closely with the company on evidence. It does not guarantee success. The company's own count, from FDA data to June 30, 2026, says only 16% of Breakthrough devices have ever reached the market.\n\n## Key details\n- **Inputs:** The current image, relevant prior images, the patient's clinical history and earlier reports.\n- **Human role:** A radiologist reviews, edits and signs every report.\n- **Speed:** In a pilot reader study shown at RSNA 2026, seeing a draft cut reporting time by 49% (95% CI 43% to 54%) versus reading without help.\n- **Misses caught:** In internal tests across 14 ACR \"actionable\" findings, on average 63% of abnormalities an unaided radiologist missed appeared in the draft.\n- **Track record:** The company already holds 510(k) clearance for two of its four Breakthrough-designated devices. Its products have processed over 16 million studies with no reported serious incidents. The draft-report tool is not part of that record.\n- The release does not state the exact Breakthrough indication or imaging type. It says the speed and detection numbers cover more than the designated use.\n\n## Caveats\nThe performance figures come from the company and a pilot study, not a peer-reviewed trial. The pilot was funded by Frontier Radiology, a teleradiology group that uses Harrison.ai software, although the release says neither company shaped the design or analysis. Faster reporting could also mean less careful checking of AI text (automation bias). Real-world error rates for generated reports are unknown.\n\n## Key terms\n- **Breakthrough Device Designation:** FDA program giving faster, more interactive review to devices that may treat or diagnose serious conditions better than current options.\n- **Foundation model:** A large AI model trained on huge, broad data that can be adapted to many tasks.\n- **Draft reporting:** AI writes a first version of the report; the radiologist edits and signs it.\n- **Automation bias:** The tendency to accept a machine's output without enough checking.\n- **95% CI (confidence interval):** The range where the true value likely falls, given the study's sample.",
+     "title": "Spectral AI launches a US outcomes study of its De Novo-authorized burn-wound AI",
+     "url": "https://www.globenewswire.com/news-release/2026/12/01/3412898/0/en/spectral-ai-to-commence-u-s-triage-and-treatment-outcomes-study-of-deepview-ai-system.html",
+     "source": "GlobeNewswire (Spectral AI press release)",
+     "date": "2026-12-01",
+     "tldr": "Spectral AI will test whether its DeepView imaging AI, which predicts which parts of a burn won't heal in 21 days, speeds treatment decisions and shortens hospital stays at up to 12 US burn centres.",
+     "summary_md": "## What happened\nSpectral AI (Dallas) said on 1 December 2026 that its Triage and Treatment Outcomes (TNT) study will start the week of 14 December. The first site is the University Medical Center New Orleans Burn Center.\n\n## Why it matters\nMost AI devices reach market on accuracy data alone and are rarely tested for effects on patient outcomes. This is a post-authorization study aimed at real-world benefit: faster decisions and shorter stays. Burn care also lacks specialists in many regions, so an objective healing prediction could help triage.\n\n## How it works\nDeepView combines multispectral imaging (pictures taken at several light wavelengths) with a proprietary AI model trained on over 340 billion pixels of burn images. It captures an image in 0.2 seconds and, in about 20–25 seconds, flags areas \"unlikely to heal within 21 days\" that may need surgery such as grafting. The company says FDA granted De Novo classification in May 2026; it has UKCA marking since February 2024.\n\n## Caveats\nThis is a company announcement. Enrolment size and the precise primary endpoint were not given. The release calls the device both \"FDA-cleared\" and De Novo-classified, which are different pathways. Completion is not expected until early 2028. Development is funded under a BARDA contract, with amounts not stated.\n\n## Key terms\n- **De Novo**: FDA pathway for new low-to-moderate-risk devices with no existing equivalent; creates a new device type.\n- **Multispectral imaging**: capturing images at several wavelengths to see tissue properties invisible to the eye.\n- **BARDA**: US agency that funds medical countermeasures for emergencies, including mass-casualty burns.\n- **Post-market study**: research done after a device is authorized to measure real-world performance.\n- **UKCA**: the UK's product conformity mark that replaced CE marking in Great Britain.",
      "image": null
     },
     {
-     "kind": "paper",
-     "title": "Use and Public Reporting of Predetermined Change Control Plans for AI-Enabled Medical Devices",
-     "url": "https://jamanetwork.com/journals/jama-health-forum/fullarticle/2849173",
-     "source": "JAMA Health Forum",
-     "date": "2026-05-22",
-     "tldr": "Only 43 of 794 AI devices the FDA authorised in 2023-2025 (5.4%) came with a pre-approved plan for future algorithm updates, and cardiovascular devices were overrepresented among them.",
-     "summary_md": "## What happened\nResearchers from Washington University in St Louis, Harvard and other centres counted how often AI device makers use Predetermined Change Control Plans (PCCPs). They also checked how much of each plan is made public. They looked at all 794 AI-enabled devices the FDA authorised from 2023 through 2025. The study is a research letter published in May 2026.\n\n## Why it matters\nAI models need updates: new scanners, new patient groups, retraining. Without a PCCP, many changes need a fresh FDA submission. A PCCP lets the FDA approve the update rules in advance. If PCCPs are rare, regulators and hospitals have less insight into how deployed models will change. For cardiovascular AI, the share using PCCPs is notably higher, so the topic is directly relevant to heart-imaging tools.\n\n## How it works\nThe team pulled device data from FDA public databases. They noted review pathway, specialty, review time, manufacturer experience and whether a PCCP was authorised. They then read each public summary for the four PCCP parts: a list of planned changes, the testing protocol, a plan to tell users, and an impact assessment.\n\nKey results:\n- 43 devices (5.4%) had a PCCP. The first appeared in mid-2023, with a modest rise in 2025.\n- Cardiovascular devices made up 20.9% of PCCP devices versus 7.1% of others. Radiology made up 58.1% versus 78.4%.\n- Nearly all PCCP devices (97.7%) went through 510(k). Review time did not differ (median 150 vs 145 days).\n- Public summaries listed planned changes for 90.7% of PCCP devices and testing protocols for 83.7%. Impact assessments appeared for only 32.6%.\n- Most user-notification plans relied on labelling updates (69.8%).\n\n## Caveats\nPublic summaries are much shorter than the full FDA submissions, so some details may exist but not be published. The study could not judge whether PCCPs improved safety or sped up updates. It covers only US devices. It is several months old, but it remains one of the few hard counts of PCCP uptake.\n\n## Key terms\n- **Predetermined Change Control Plan (PCCP):** A plan, approved with the device, that spells out which future model changes are allowed and how they will be tested.\n- **AI-enabled device:** A medical device whose function relies on machine learning or other AI.\n- **510(k):** FDA route that clears a device by comparison with a similar device already on the market.\n- **Impact assessment:** The part of a PCCP that weighs benefits and risks of each planned change.\n- **Research letter:** A short peer-reviewed report with limited methods and results.",
-     "authors": [
-      "Patryk A. Dabek",
-      "Florence T. Bourgeois",
-      "Ariel D. Stern",
-      "Yi Zhu",
-      "Alexander O. Everhart"
-     ],
+     "kind": "news",
+     "title": "Primaa's Cleo Skin dermatopathology AI gets FDA Breakthrough Device Designation",
+     "url": "https://clpmag.com/disease-states/cancer/melanoma/fda-breakthrough-designation-cleo-skin-ai-dermatopathology/",
+     "source": "Clinical Lab Products",
+     "date": "2026-11-06",
+     "tldr": "An AI that flags melanoma and other skin cancers on digitized biopsy slides won FDA Breakthrough status after a French study showed it raised pathologists' melanoma sensitivity.",
+     "summary_md": "## What happened\nFrench company Primaa announced that FDA granted Breakthrough Device Designation to Cleo Skin, an AI tool for pathologists who diagnose skin cancer from whole-slide images. It already holds CE certification under the EU IVDR since March 2026.\n\n## Why it matters\nMelanoma misses on biopsy are costly, and junior pathologists are less sensitive than experts. Breakthrough status gives Primaa priority interaction with FDA before it files for US marketing. It also shows FDA's willingness to fast-track assistive AI in digital pathology, a field with few cleared tools compared with radiology.\n\n## How it works\nThe software runs inside a lab's image management system. It highlights regions suspicious for melanoma, suggests classes (basal cell carcinoma, squamous cell carcinoma, nevus) and proposes measurements such as margins, Breslow thickness and mitotic hot spots. A pathologist makes the final call.\n- **SkinPerf2026** (France): 16 pathologists at 11 sites read 313 slides. Melanoma sensitivity rose from 83.8% to 88.6% overall, and from 79.7% to 88.2% for juniors. Median time to find mitoses fell 24%.\n- **US exploratory study**: 7 pathologists, 75 slides; analysis time fell 20%.\n\n## Caveats\nBreakthrough designation is not marketing authorization. The studies are small reader studies, with specificity (false alarms) not reported in the article. Results come from the company. The exact designation date was not stated.\n\n## Key terms\n- **Breakthrough Device Designation**: FDA program giving faster, more interactive review for devices that may better treat or diagnose serious disease.\n- **Whole-slide image**: a high-resolution scan of an entire glass pathology slide.\n- **Breslow thickness**: depth of a melanoma in millimetres, a key prognostic measure.\n- **IVDR**: the EU In Vitro Diagnostic Regulation, covering lab and pathology diagnostics.\n- **Sensitivity**: the share of true cancers the reader correctly detects.",
      "image": null
     }
    ]
