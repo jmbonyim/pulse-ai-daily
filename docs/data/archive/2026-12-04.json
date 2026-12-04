@@ -1,0 +1,326 @@
+{
+ "date": "2026-12-04",
+ "generated": "2026-12-04T07:25:23+00:00",
+ "ai_news": [
+  {
+   "id": "agents",
+   "name": "AI Agents",
+   "items": [
+    {
+     "kind": "news",
+     "title": "Salesforce gives AI agents their own logins and a shared company memory",
+     "url": "https://www.destinationcrm.com/Articles/ReadArticle.aspx?ArticleID=177766",
+     "source": "destinationCRM",
+     "date": "2026-12-03",
+     "tldr": "Salesforce announced Agent Identity and Agent Memory so business AI agents act with their own scoped permissions and share what they learn.",
+     "summary_md": "At its World Tour New York event, Salesforce introduced Agent Identity, which gives each AI agent its own account plus limits on what it can see and do for a given employee. Agent Memory, built on its Data 360 platform, keeps a shared, governed store of facts and lessons that agents add to as they work, plus a knowledge graph (a map of how pieces of data relate). Salesforce also deepened its OpenAI tie-up, including a Salesforce plugin for ChatGPT and OpenAI's always-on \"dots\" agents working with live Salesforce data. No release dates or prices were given.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "UK AI Security Institute: GPT-6.2 Astra beat its hardest simulated hacking test in all 12 runs",
+     "url": "https://aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+     "source": "UK AI Security Institute",
+     "date": "2026-12-01",
+     "tldr": "OpenAI's Astra models broke into AISI's toughest simulated company network on every try, a jump the institute says came faster than it predicted.",
+     "summary_md": "A cyber range is a fake corporate network built to test whether an AI agent can plan and chain many hacking steps on its own. GPT-6.2 Astra solved AISI's new \"Zero Energy\" range in all 12 runs, at a median cost of about $168 per solve; GPT-6 Astra solved all 11 runs that finished, while the older GPT-5.6 Sol failed every time. The models ran with safety filters off, and the network had no defenders watching, so this is not proof they could do the same against a real company. AISI calls the results a floor on capability and says new test ranges may now be outgrown soon after they are built.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "OpenAI's Codex coding agent can now drive a browser and desktop in the cloud",
+     "url": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/",
+     "source": "The Decoder",
+     "date": "2026-12-01",
+     "tldr": "Codex Cloud can now open a browser and desktop on an OpenAI virtual machine to build, test and debug apps while you are away.",
+     "summary_md": "Codex is OpenAI's coding agent; \"computer use\" means it operates a screen, mouse and keyboard like a person would. In Codex Cloud, tasks now keep running on a remote virtual machine (a computer simulated in a data centre) after you close your laptop, and you can watch live or try the result through a private preview link. In demos it built and tested a small fighting game and reproduced a customer's bug. Plus, Pro and Business users can use it, though not every cloud task gets browser and desktop access.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Akamai launches Agent Security to find and fence in companies' AI agents",
+     "url": "https://www.akamai.com/newsroom/press-release/akamai-helps-safeguard-enterprise-ai-agents-with-new-agent-security-solution",
+     "source": "Akamai",
+     "date": "2026-12-01",
+     "tldr": "Akamai's new tool lists the AI agents running across a company's clouds and flags ones that have more access than they need.",
+     "summary_md": "As firms build agents on several platforms, security teams often lose track of what exists and what each agent can reach. Akamai Agent Security discovers agents on AWS, Microsoft, Google and Salesforce, plus ones developers built elsewhere, and highlights over-privileged agents. It also aims to spot successful attacks on agents and let teams block them, without installing anything or changing the agents. It goes on sale in the first quarter of 2027.",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "models",
+   "name": "New Models",
+   "items": [
+    {
+     "kind": "news",
+     "title": "Ai2 releases Molmo 3, small open vision models that understand depth and 3D space",
+     "url": "https://allenai.org/blog/molmo3",
+     "source": "Ai2",
+     "date": "2026-12-03",
+     "tldr": "Molmo 3 comes in 4B and 8B sizes with open weights, data and code, and adds depth, distance and 3D object-locating skills.",
+     "summary_md": "Molmo 3 is a vision-language model (it reads images and text together) that can now estimate depth and distances, match points across camera views, and outline objects without a separate tool. On Ai2's own depth test the 4B model scored 83.6% versus 62.0% for Google's Gemini 4 Argon, though Gemini still leads on simple pointing and Meta's SAM 3 on segmentation. Used as the \"brain\" of a robot policy, the 4B model nearly doubled a rival's score on a hard robotics benchmark. Weights, training data and code are all public.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "MiniMax launches M4, a 2.74-trillion-parameter model built to run on Chinese chips",
+     "url": "https://www.geopolitechs.org/p/minimax-m4-chinas-first-trillion",
+     "source": "Geopolitechs",
+     "date": "2026-12-03",
+     "tldr": "Shanghai's MiniMax released M4, a huge mixture-of-experts model with a 1-million-token context that leans less on scarce high-bandwidth memory.",
+     "summary_md": "M4 has 2.74 trillion parameters but uses only 66 billion per word, because it is a mixture-of-experts model (it routes each request to a few specialist sub-networks). It can read about 1 million tokens at once and is designed to offload working memory to SSD drives, easing reliance on HBM, the fast memory chips that US export rules restrict. It roughly ties Qwen 4 Max on the Vals AI overall benchmark but trails top US models on long coding tasks. It is live through MiniMax's API; open weights are promised later.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Upstage releases Solar Mini 4.5, a cheap compact model for coding and office agents",
+     "url": "https://www.upstage.ai/blog/en/solar-mini-4-5",
+     "source": "Upstage",
+     "date": "2026-12-03",
+     "tldr": "Solar Mini 4.5 uses 3B active parameters, costs $0.10 per million input tokens, and Upstage says it led 6 of 7 work benchmarks against similar models.",
+     "summary_md": "The South Korean company's model has 34 billion parameters in total but activates only 3 billion per word, which keeps it fast and cheap. Upstage reports 82.4 on Terminal-Bench 2.1, a test of agents working in a command line, and about 4.9 times the output speed of Qwen3.8-27B on one B200 GPU. It costs $0.10 per million input tokens and $0.40 per million output tokens, with a 90% discount until December 15. It is available through Upstage's API and OpenRouter; self-hosting is by arrangement.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Mistral previews Crashtral, an AI model that simulates car crashes in seconds",
+     "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+     "source": "Mistral AI",
+     "date": "2026-12-03",
+     "tldr": "Mistral's first physics model predicts how a car body deforms in a frontal crash in seconds rather than hours of conventional simulation.",
+     "summary_md": "Engineers normally use finite element analysis, which splits a car into millions of tiny pieces and computes forces on each, taking hours on hundreds of processors. Crashtral, a 1.5-billion-parameter model trained on 40,000 crash simulations across eight vehicles, predicts deformation to millimetre-scale accuracy and beat eight specialist models on displacement and strain. Stellantis is testing it against its own crash data. It is an early preview, with open weights planned for January 2027.",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "fun",
+   "name": "Fun AI News",
+   "items": [
+    {
+     "kind": "news",
+     "title": "A hobbyist made a 2006 PlayStation 3 run a small chatbot at 150 tokens a second",
+     "url": "https://wpnews.pro/news/bare-metal-c-llm-engine-for-a-2006-ps3-150-7-tok-s-137x-llama-cpp",
+     "source": "WPNews",
+     "date": "2026-12-03",
+     "tldr": "A hand-written C engine called cell-llm runs a small language model on the PS3's Cell chip about 137 times faster than llama.cpp on the same console.",
+     "summary_md": "The project runs SmolLM2-135M, a tiny chat model, on Sony's 20-year-old console by spreading the maths across the Cell processor's six helper cores. The author reports a peak of about 150 tokens (word pieces) per second, versus 1.1 per second for a standard llama.cpp build on the same machine. It uses no Python or machine-learning frameworks and compiles on the PS3 itself in about 2.5 seconds. The speed figures are the project's own.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "A ChatGPT-powered humanoid robot went for a walk on Fifth Avenue",
+     "url": "https://www.malaymail.com/news/tech-gadgets/2026/12/04/totally-not-creepy-chatgpt-powered-humanoid-robot-mingles-with-shoppers-in-new-york/245843",
+     "source": "Malay Mail (AFP)",
+     "date": "2026-12-04",
+     "tldr": "Faraday Future's $89,000 \"Futurist\" robot strolled through lunchtime Manhattan, staring at a hot dog cart's prices while crowds filmed it.",
+     "summary_md": "The full-size humanoid, with digital eyes and no mouth, is pitched first as a homework helper for kids and later as a hotel or restaurant host that speaks dozens of languages. On its outing it silently studied a hot dog seller's price list and drew dozens of phone cameras; one passerby said it was \"staring me down.\" The maker says about a dozen units have sold so far.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Blind students in Hereford test AI smart glasses and apps to get around on their own",
+     "url": "https://www.yahoo.com/news/world/articles/ai-helping-blind-students-become-062220974.html",
+     "source": "BBC (via Yahoo News)",
+     "date": "2026-12-02",
+     "tldr": "Students at the Royal National College for the Blind will trial AI glasses, a describe-my-surroundings app and a smart cane, then advise the college what to buy.",
+     "summary_md": "One 18-year-old uses Meta's AI glasses to ask questions by voice without holding a phone, and a 21-year-old uses the Be My Eyes app to read shop signs and find restaurants. The students will lead the trials themselves, including a WeWalk navigation cane, and the college is raising £5,000 to fund them. The headteacher says the tools could open up the world in a new way for people with sight loss; no results are in yet.",
+     "image": null
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "cardiac",
+   "name": "AI in Cardiac Surgery, Robotics & AI Models",
+   "color": "#e11d48",
+   "items": [
+    {
+     "kind": "paper",
+     "title": "EchoRG: an echo AI that predicts 604 findings, then writes a report anchored to them",
+     "url": "https://arxiv.org/abs/2612.04843",
+     "source": "arXiv",
+     "date": "2026-12-03",
+     "tldr": "A new echocardiography model reads a whole heart-ultrasound study, predicts 604 detailed clinical findings and builds its written report on those predictions, beating echo-specific models on most shared findings.",
+     "summary_md": "## What happened\nA team including Julio Chirinos and René Vidal posted EchoRG to arXiv on 3 December 2026. It is a framework that reads a complete echocardiography study (an echo is an ultrasound exam of the heart) and drafts the clinical report.\n\n## Why it matters\nA typical echo study holds 50 to 100 videos and still images taken from different angles and modes. The reader must merge all of them, judge hundreds of possible findings and write a full report. Earlier AI tools either predict a short list of findings or write free text directly from image features. EchoRG tries to make each claim in the report traceable to a specific prediction.\n\n## How it works\n- The model treats each study as a bag of mixed files: videos, stills and different imaging modes.\n- It uses learnable \"anatomical structure tokens\", small learned summaries for each heart structure. A soft prior tells the model which views usually show which structure, so evidence for, say, the mitral valve is pooled across all relevant views.\n- It predicts 604 fine-grained findings, about ten times more than earlier echo models, and conditions report writing on those predictions.\n- On 10,351 in-house studies, it had the best AUROC on 23 of 24 yes/no findings shared with echo-specific models. It also had the lowest error on all 11 shared measurements. General vision-language models scored near chance.\n- On 7,073 external studies from the public MIMIC-IV-Echo dataset, it had the highest mean AUROC on shared findings.\n\n## Caveats\n- This is a preprint and has not been peer reviewed.\n- The abstract reports detection metrics, not clinical outcomes or reader time saved.\n- The main test set comes from the developers' own institution. The external check covers only findings shared with other models.\n- Linking the report to predictions makes errors easier to check, but does not prevent them.\n\n## Key terms\n- **Echocardiography (echo):** ultrasound imaging of the heart's structure and motion.\n- **AUROC:** area under the ROC curve; 0.5 is chance and 1.0 is perfect separation of yes and no cases.\n- **Vision-language model:** an AI model that takes images and text together and can produce text.\n- **Grounded report generation:** writing a report from explicit, checkable intermediate predictions instead of directly from raw images.\n- **MIMIC-IV-Echo:** a public research collection of echo studies linked to hospital records.",
+     "image": null,
+     "authors": [
+      "Yuyan Ge",
+      "Kaleab A. Kinfu",
+      "Benjamin D. Haeffele",
+      "Mateo Sarmiento Bustamante",
+      "Hamed Tavolinejad",
+      "Julio A. Chirinos"
+     ],
+     "pdf_url": "https://arxiv.org/pdf/2612.04843"
+    },
+    {
+     "kind": "paper",
+     "title": "Transformer model reads pre-procedure coronary CT to predict when PCI will need an atherectomy device",
+     "url": "https://academic.oup.com/ehjdh/article/7/9/ztag160/9013394?login=false",
+     "source": "European Heart Journal - Digital Health",
+     "date": "2026-11-05",
+     "tldr": "A Japanese multicentre deep-learning model looked at coronary CT scans taken before stenting and predicted whether operators would need a plaque-drilling atherectomy device, with an external AUC of 0.788 and better accuracy than general cardiologists.",
+     "summary_md": "## What happened\nResearchers led by Rissei Hino and Kenji Sadamatsu trained and externally tested an AI model that predicts, from a coronary CT angiography (CCTA) scan taken before the procedure, whether a calcified artery narrowing will need atherectomy during PCI. PCI (percutaneous coronary intervention) is the catheter procedure that opens a blocked heart artery, usually with a stent. Atherectomy uses a rotating or orbiting burr to grind down hard calcium so the stent can expand.\n\n## Why it matters\nHeavy calcium is a common reason a PCI becomes long, complex or unsuccessful. If the cath-lab team knows ahead of time that atherectomy is likely, it can book the right device, staff and time slot. It adds planning value to a scan many patients already have.\n\n## How it works\n- Data: 498 calcified lesions in 419 patients from a 14-centre Japanese study. Twelve centres (401 lesions) were used for training with four-fold cross-validation. Two separate centres (97 lesions) formed the external test.\n- Each lesion's axial CT slices pass through ConvNeXt-Tiny, an image network pretrained on everyday photos. A transformer then weighs how the slices relate to each other and outputs a probability of atherectomy use.\n- External test AUC was 0.788 with CT alone and 0.805 after adding clinical data such as kidney function and diabetes, a small gain.\n- Accuracy was 0.742 for the model, 0.619 for general cardiologists (significantly lower) and 0.670 for PCI experts (difference not significant).\n\n## Caveats\n- The study is retrospective and the external test is small, so confidence intervals are wide.\n- The model predicts what operators chose, not whether atherectomy was truly needed or improved outcomes.\n- An older manual score (ABCD) scored a numerically higher AUC of 0.867 in the same cohort. The difference was not significant.\n- Only 120 kVp scans were used. Newer calcium-cracking lithotripsy was underrepresented.\n\n## Key terms\n- **CCTA:** a contrast-enhanced CT scan that shows the coronary arteries in 3D.\n- **Atherectomy:** a catheter device that drills or sands away calcified plaque inside an artery.\n- **Transformer:** a neural network that learns how parts of an input, here CT slices, relate to one another.\n- **AUC:** a 0 to 1 score of how well a model separates two groups; 0.5 is chance.\n- **External validation:** testing a model on hospitals it never saw in training.",
+     "image": null,
+     "authors": [
+      "Rissei Hino",
+      "Yasuhiro Nakano",
+      "Ichika Seo",
+      "Kaito Shiku",
+      "Masaaki Okutsu",
+      "Kenji Sadamatsu"
+     ],
+     "pdf_url": "https://academic.oup.com/ehjdh/article-pdf/7/9/ztag160/73131727/ztag160.pdf"
+    },
+    {
+     "kind": "news",
+     "title": "Echo-AI company Ultromics names Allurion co-founder Shantanu Gaur CEO to scale heart-failure detection",
+     "url": "https://www.ultromics.com/press-releases/ultromics-appoints-shantanu-gaur-as-ceo",
+     "source": "Ultromics (company release)",
+     "date": "2026-12-02",
+     "tldr": "Ultromics, maker of the FDA-cleared EchoGo echo-AI platform for heart failure and cardiac amyloidosis, has a new CEO tasked with moving it from 23 hospital sites toward standard of care in US health systems.",
+     "summary_md": "## What happened\nUltromics, an Oxford-born company that sells AI for reading echocardiograms (heart ultrasound scans), announced on 2 December 2026 that Shantanu Gaur, M.D., is its new chief executive. Gaur co-founded Allurion, maker of a swallowable weight-loss balloon, and took it public on the New York Stock Exchange. Co-founder Ross Upton, who led Ultromics until now, becomes chief scientific officer and will run longer-term AI research.\n\n## Why it matters\nMany cardiac-imaging AI tools now hold FDA clearance. The harder step is getting hospitals to use them every day and getting paid for it. Hiring a CEO with commercial scale-up experience shows the company's focus has moved from proving the algorithm works to selling and embedding it. For researchers, this signals where the field is heading: evidence of workflow fit and reimbursement now matters as much as accuracy.\n\n## Key details\n- Product: the EchoGo platform, with modules for HFpEF and cardiac amyloidosis.\n- Regulatory status: six FDA clearances and Medicare reimbursement, according to the company.\n- Use: on the market since 2024, live at 23 hospital sites in US health systems, with more than 600,000 heart scans processed. The page footer shows a lower running count, about 534,500 cases.\n- Evidence: the company cites more than two dozen peer-reviewed studies.\n- Funding: a $55 million Series C co-led by Lightrock, L&G and Allegis Capital.\n- Stated goals: enter new US health systems, grow use at existing sites, and make EchoGo the default AI tool for spotting heart failure.\n\n## Caveats\n- This is a company press release. It reports no new clinical data.\n- Deployment and scan counts are self-reported, and the page gives two different totals.\n- Six FDA clearances and Medicare payment do not by themselves show better patient outcomes.\n\n## Key terms\n- **HFpEF:** heart failure with preserved ejection fraction; the heart pumps a normal share of blood but is stiff and fills poorly, which makes it hard to diagnose.\n- **Cardiac amyloidosis:** a disease in which misfolded proteins build up in the heart wall and stiffen it.\n- **FDA clearance:** US permission to market a device, usually via the 510(k) or De Novo route.\n- **Medicare reimbursement:** payment from the US federal insurer for older adults, which strongly drives hospital adoption.",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "health-mgmt",
+   "name": "AI in Healthcare Management",
+   "color": "#0ea5e9",
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Whose Voice Is the History? Ambient AI Scribes and the Framing of Emergency Department Histories",
+     "url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369324v1",
+     "source": "medRxiv",
+     "date": "2026-12-02",
+     "tldr": "At Stanford's emergency department, AI scribes quietly changed how notes describe what patients said, swapping \"denies chest pain\" for \"reports no chest pain\", and clinicians kept that wording in about 90% of signed notes.",
+     "summary_md": "## What happened\nEmergency physicians from Stanford, Mayo Clinic and the University of Kansas posted a preprint on how ambient AI scribes change the wording of patient histories. They looked at 107,742 emergency department histories written by 122 Stanford clinicians, of which 10,120 had AI input. They then checked the main findings at Mayo Clinic, which uses different scribe products, across 176,946 histories from 150 physicians.\n\n## Why it matters\nA note's wording shapes how the next reader judges the patient. The old habit of writing that a patient \"denies\" a symptom has been criticised for hinting at doubt. The AI scribes mostly dropped it. At Stanford, \"denies\" fell from 48.9% to 15.5% of histories, while \"reports no\" rose from 2.2% to 63.4%. The phrase came from the model, not the patient or doctor: none of the visit transcripts contained it, yet 738 AI drafts did. About 90% of signed notes kept it, which suggests clinicians rarely edit the AI's framing. For health systems, this shows that scribes can change the record in ways nobody chose.\n\n## How it works\nThe team first found phrases that separate AI-assisted from unassisted histories, using notes from February to August 2025. They then tested those phrases on notes from September 2025 to September 2026 with clinician fixed-effects models, which compare each clinician against their own baseline so personal writing style does not skew the result. For 1,033 visits they lined up three versions side by side: the transcript, the raw AI draft and the signed note. At Mayo, \"denies\" fell by 10.2 points, mostly replaced by plain negation such as \"no chest pain\" rather than \"reports no\".\n\n## Caveats\nThis is a preprint and has not been peer reviewed. The main analysis comes from one academic emergency department. The study is observational, so it shows associations, not effects on patient care or outcomes.\n\n## Key terms\n- **Ambient AI scribe**: software that listens to a clinical visit and drafts the note automatically.\n- **History of present illness (HPI)**: the part of a note that tells the story of the patient's current complaint.\n- **Negation framing**: how a note records an absent symptom, for example \"denies\", \"reports no\" or simply \"no\".\n- **Fixed-effects model**: a statistical model that compares each person against themselves to remove stable individual differences.\n- **Preprint**: a paper shared publicly before peer review.",
+     "image": null,
+     "authors": [
+      "Carl M. Preiksaitis",
+      "Austin Schoeffler",
+      "Jacob Morey",
+      "Derick D. Jones",
+      "Laura E. Walker",
+      "Heather A. Heaton"
+     ],
+     "pdf_url": "https://www.medrxiv.org/content/10.64898/2026.11.30.26369324v1.full.pdf"
+    },
+    {
+     "kind": "news",
+     "title": "MCG Health launches AI tool that drafts hospital appeals against medical-necessity denials",
+     "url": "https://www.unite.ai/?p=542870",
+     "source": "Unite.AI",
+     "date": "2026-12-01",
+     "tldr": "MCG Health's new Indicia Appeals software reads a patient's record and drafts a letter contesting an insurer's denial in under five minutes, and an early-adopter hospital reports up to 57% less drafting time.",
+     "summary_md": "## What happened\nMCG Health, whose clinical care guidelines many US insurers use to judge whether hospital care was needed, launched MCG Indicia Appeals. The software drafts the letters hospitals send when an insurer refuses to pay because it decided a stay or service was not medically necessary. A staff member reviews and approves every letter before it goes out.\n\n## Why it matters\nDenied claims are one of the costliest problems in hospital finance, and insurers increasingly use automation to issue them. Hospitals answer with AI of their own, an escalation often called the payer–provider AI arms race. Writing appeals is slow, skilled work, so many valid denials are never contested or miss their deadlines. A tool that drafts appeals quickly could let the same team fight more of them. Because many payers already rely on MCG's guidelines, letters built on those guidelines may speak the payer's own language.\n\n## Key details\n- The tool pulls clinical and administrative data from the electronic health record (EHR) and produces a draft in under five minutes, according to MCG.\n- Each draft cites MCG's current evidence-based care guidelines.\n- An \"appealability\" score flags which denials look worth fighting and helps teams avoid missed deadlines.\n- It currently connects to Epic through HL7 FHIR data feeds and opens inside the patient chart with single sign-on.\n- Stormont Vail Health in Topeka, Kansas, an early user, reported that drafting time fell by up to 57% and appeal volume rose 50%, without extra staff, per MCG.\n\n## Caveats\nThe results come from the vendor and a single early customer. They measure speed and volume, not how many denials were actually overturned or how much money was recovered. Letters generated at scale could also add to the paperwork burden on both sides. Human review remains essential, because an AI-drafted letter can misstate the clinical record.\n\n## Key terms\n- **Medical-necessity denial**: an insurer's refusal to pay because it judges a service was not clinically needed.\n- **Revenue cycle**: the business process from patient registration to final payment of a bill.\n- **Electronic health record (EHR)**: the digital chart that holds a patient's clinical information.\n- **HL7 FHIR**: a common data standard that lets health software exchange records.\n- **Single sign-on**: logging in once to reach several connected systems.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "UW Health and Epic release a free AI 'judge' that grades AI-written patient chart summaries",
+     "url": "https://www.med.wisc.edu/news/uw-researchers-build-ai-judge-to-grade-ai-written-patient-summaries/",
+     "source": "University of Wisconsin School of Medicine and Public Health",
+     "date": "2026-11-25",
+     "tldr": "University of Wisconsin researchers built an open-source tool, now on Epic's public repository, in which a second AI scores AI-generated chart summaries on a nine-item checklist, matching physician reviewers about as well as physicians match each other.",
+     "summary_md": "## What happened\nResearchers at the University of Wisconsin School of Medicine and Public Health and UW Health, working with Epic developers, released a free tool that automatically checks the quality of AI-written patient chart summaries. Many health systems now use AI to summarise a patient's record before a visit. Checking those summaries used to mean a physician comparing each against the full chart, about 10 minutes apiece. The tool is published on Epic's open-source repository, and health systems can use it whether or not they run Epic.\n\n## Why it matters\nHealth systems deploy generative AI faster than they can audit it, and need to monitor quality continuously, not just at go-live. This approach turns a one-off expert review into routine monitoring that could run on every summary. Epic has also built the scorecard into its own AI evaluation tools.\n\n## Key details\n- The scorecard is called PDSQI-9. Its nine items rate accuracy, completeness, organisation, clarity, usefulness to clinicians and freedom from stigmatising language, among others.\n- In a study in the *Journal of the American Medical Informatics Association*, seven physicians answered more than 8,000 scorecard questions on summaries of real records and agreed closely with each other.\n- A follow-up study in *npj Digital Medicine* tested five ways of having a separate large language model apply the scorecard, across several commercial and free models.\n- The best AI judge agreed with physicians about as closely as physicians agreed with one another, and it graded each summary in seconds.\n- UW Health uses it to monitor AI summaries and AI-drafted clinic notes. It flags weak summaries but does not fix them.\n\n## Caveats\nThe announcement gives no exact agreement statistics or model names. It is unclear how well the tool works outside UW Health or on other kinds of notes. An AI judge can share the blind spots of the AI it grades, so periodic human checks are still needed.\n\n## Key terms\n- **LLM-as-a-judge**: using one large language model to score another model's output against set criteria.\n- **Large language model (LLM)**: AI trained on large amounts of text to read and generate language.\n- **PDSQI-9**: a nine-item checklist for rating the quality of AI-written clinical summaries.\n- **Inter-rater agreement**: how consistently different reviewers give the same score to the same item.\n- **Open-source repository**: a public library where code can be freely downloaded and reused.",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "pharma-reg",
+   "name": "Pharmaceutical Regulation",
+   "color": "#8b5cf6",
+   "items": [
+    {
+     "kind": "news",
+     "title": "South Korea's drug regulator switches on Simbi, an AI assistant for drug approval reviews",
+     "url": "https://en.sedaily.com/business/2026/12/02/koreas-drug-agency-deploys-ai-for-drug-approval-reviews",
+     "source": "Seoul Economic Daily",
+     "date": "2026-12-02",
+     "tldr": "Korea's Ministry of Food and Drug Safety has put an AI review assistant into full operation that summarises dossiers and drafts review reports, starting with quality and bioequivalence reviews and expanding to all drug reviews by 2028.",
+     "summary_md": "## What happened\nOn 2 December 2026, South Korea's Ministry of Food and Drug Safety (MFDS) launched Simbi, an AI system that helps staff review drug marketing applications, and put it into full operation.\n\n## Why it matters\nMost regulators talk about AI in reviews as a pilot. Korea has attached a firm rollout schedule and a budget of 22.3 billion won (about US$15.2 million) for 2026 to 2028. For sponsors, the pre-submission checker targets a common cause of delay: the agency asking for missing or corrected data after filing. The ministry says smaller firms without regulatory affairs teams should benefit most.\n\n## Key details\n- **For reviewers:** Simbi summarises and translates approval documents, searches and compares past approvals, and drafts review reports in the format set by the ministry's Good Review Practice rules.\n- **For companies:** a self-verification tool flags format errors, eligibility problems and other mistakes before submission. Users can also search the laws and guidelines that apply.\n- **Over-the-counter drugs:** the system automatically checks whether a product meets the standard manufacturing criteria.\n- **Supply-chain alerts:** when the registration details of an active ingredient change, finished-product makers get an early warning so they can prepare for extra quality review.\n- **Rollout:** 2026 covers quality and bioequivalence reviews of new drugs and generics. 2027 adds safety and efficacy reviews and biologic quality reviews. 2028 brings AI into all areas of drug review.\n- **Oversight:** expert reviewers must examine and judge any AI-drafted report before it is final.\n\n## Caveats\nThe English article is machine-translated from Korean, so some wording may be imprecise. The ministry has not published accuracy figures, error rates or how it validated the drafting function. It is also unclear how sponsors will learn which parts of a review the AI drafted. The minister said information protection will be strengthened, but gave no technical details.\n\n## Key terms\n- **Bioequivalence:** evidence that a generic delivers the same amount of drug into the blood, at the same rate, as the original brand.\n- **Good Review Practice (GRP):** a regulator's internal standards for how scientific reviews are run and documented.\n- **Dossier:** the full package of quality, safety and efficacy data a company submits for approval.\n- **Supplementation request:** a regulator's request for more or corrected data after an application is filed, which pauses the review clock.\n",
+     "image": null
+    },
+    {
+     "kind": "paper",
+     "title": "LEXI: a locally run AI tool that triages generic-drug dossiers by risk for South African and Botswana regulators",
+     "url": "https://uhra.herts.ac.uk/id/eprint/27031/",
+     "source": "Frontiers in Medicine",
+     "date": "2026-05-27",
+     "tldr": "An LLM tool built for SAHPRA sorted 60 unseen generic-medicine dossiers into high- or low-risk with 91.7% agreement with expert assessors and cut triage time from about 16 hours to about 1.5 hours per dossier.",
+     "summary_md": "## What happened\nResearchers working with SAHPRA, South Africa's medicines regulator, built and validated LEXI, an AI tool that performs the first risk-sorting step in reviewing generic-medicine applications. They tested it on 60 dossiers it had never seen: 30 from SAHPRA and 30 from the Botswana Medicines Regulatory Authority (BoMRA).\n\n## Why it matters\nAfrican regulators face long generic-approval backlogs. LEXI shows an AI tool can be built, validated under a pharma software standard, and run inside a regulator's own secure environment. It is one of the few published external validations of an LLM doing real regulatory assessment work.\n\n## How it works\nAssessors normally score 15 critical quality attributes, such as drug solubility, particle size, dosage form and manufacturing complexity, on a 1–5 risk scale. Reliance on trusted prior assessments, such as WHO prequalification, lowers the risk. The study reduced this to a high- or low-risk label per dossier. LEXI runs the 8-billion-parameter Llama 3.1 model locally, so confidential data stays on site. It uses retrieval-augmented generation: it pulls the relevant passages from the dossier and answers from them. Each criterion has its own module, and logs link every decision to its source pages. The team developed it on 210 dossiers and validated it under GAMP 5.\n\nOn the external set, LEXI agreed with two blinded expert assessors on 55 of 60 dossiers (91.7%). It caught 31 of 32 high-risk dossiers (sensitivity 96.9%) and wrongly flagged 4 of 28 low-risk ones. Triage time fell from about 16 hours to about 1.5 hours.\n\n## Caveats\nThe test set was small and came from only two regulators. Fixed-dose combinations were left out of development. Criteria that need arithmetic, such as drug load, stayed weak. Accuracy depended on dossier formatting, and messy file names at BoMRA forced changes to the tool. The code is proprietary, and several authors are affiliated with the developer, which a Gates Foundation grant funded. The study did not test reproducibility, calibration or drift monitoring. The paper was published in May 2026.\n\n## Key terms\n- **Risk-based assessment (RBA):** focusing review effort on the product features most likely to affect patient safety.\n- **Retrieval-augmented generation (RAG):** an LLM answers using passages retrieved from supplied documents rather than memory alone.\n- **GAMP 5:** an industry framework for validating computerised systems used in regulated pharma work.\n- **Sensitivity:** the share of truly high-risk cases the tool correctly flags.\n",
+     "image": null,
+     "authors": [
+      "Lorraine Danks",
+      "Boitumelo Semete-Makokotlela",
+      "Christelna Reynecke",
+      "Seima Dijeng",
+      "Bathusi Kgosietsile",
+      "Japie van Tonder"
+     ],
+     "pdf_url": "https://uhra.herts.ac.uk/id/eprint/27031/1/fmed-13-1811333.pdf"
+    },
+    {
+     "kind": "news",
+     "title": "Montenegro GMP inspector: AI-designed medicines must still pass traditional lab and clinical testing",
+     "url": "https://gxpnews.net/en/2026/12/quality-verification-of-ai-developed-medicines-must-rely-on-traditional-laboratory-evaluation/",
+     "source": "GxP News",
+     "date": "2026-12-01",
+     "tldr": "An inspector at Montenegro's medicines agency says the regulator will judge AI-discovered drugs on the physical product's lab and clinical results, not computer data, while planning to use machine learning for its own inspection planning.",
+     "summary_md": "## What happened\nOn 1 December 2026, GxP News published a piece by Milos Ljuburic, a GMP and GDP inspector at Montenegro's Institute for Medicines and Medical Devices (CInMED). He sets out the agency's view on manufacturing standards, reliance on other regulators, and medicines developed with AI.\n\n## Why it matters\nMost AI-in-drugs guidance comes from large agencies such as the FDA and EMA. This piece shows how a small regulator plans to handle AI-designed products: AI may speed up discovery, but it earns no shortcut at the quality gate. Sponsors filing in smaller markets should expect to justify AI-driven design choices and still produce conventional evidence.\n\n## Key details\n- **Conservative stance on AI-developed drugs:** quality checks before market entry must rest on traditional laboratory and clinical evaluation, not on computer-generated data alone.\n- **Documentation:** applicants must explain why the AI chose particular molecules and show that its training data were reliable and intact.\n- **Approval test:** the finished physical product must meet established chemical, physical and biological standards.\n- **Agency's own AI plans:** over the coming years, CInMED intends to use machine learning to schedule risk-based inspections, speed up reviews of site documents and strengthen data-integrity audits. The author stresses algorithm validation, human oversight and privacy protections.\n- **Reliance:** under Montenegro's medicines law, CInMED accepts valid GMP certificates from European Economic Area states and mutual-recognition partners, so inspectors can focus on targeted visits.\n- **Advanced therapies:** the agency follows EU GMP Part IV for cell and gene therapies.\n\n## Caveats\nThis is an opinion-style article by one inspector, not a formal guideline or legal requirement. It gives no timelines, budgets or numbers for the agency's AI plans. It also does not say what counts as adequate proof of training-data integrity.\n\n## Key terms\n- **GMP (Good Manufacturing Practice):** rules ensuring medicines are consistently made and controlled to quality standards.\n- **GDP (Good Distribution Practice):** the equivalent rules for storing and transporting medicines.\n- **Regulatory reliance:** accepting another trusted regulator's assessment or inspection instead of repeating it.\n- **Data integrity:** assurance that data are complete, accurate and unaltered across their life cycle.\n- **ATMP:** advanced therapy medicinal product, such as a cell or gene therapy.\n",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "devices",
+   "name": "Medical Devices",
+   "color": "#10b981",
+   "items": [
+    {
+     "kind": "news",
+     "title": "FDA hires ECRI to build a public, real-world performance monitor for AI-enabled medical devices",
+     "url": "https://www.prnewswire.com/news-releases/fda-awards-ecri-contract-to-monitor-real-world-performance-of-ai-enabled-medical-devices-302957021.html",
+     "source": "ECRI via PR Newswire",
+     "date": "2026-12-03",
+     "tldr": "The FDA's device centre has contracted the nonprofit safety group ECRI to track how AI devices actually perform in US hospitals for 12 months and to publish the results on open dashboards.",
+     "summary_md": "## What happened\nOn 3 December 2026, ECRI, a US nonprofit that has tested medical devices for more than 60 years, said the FDA's Center for Devices and Radiological Health (CDRH, the branch that regulates devices) has awarded it a contract. ECRI will build a surveillance system for the real-world performance of AI-enabled medical devices and run independent evaluations of selected products.\n\n## Why it matters\nFDA has now authorized more than 1,600 AI-enabled devices, mostly on the strength of premarket studies at a few sites. Once a tool is in use, nobody systematically checks whether it still works across different scanners, patient groups and workflows. This contract is a concrete step from the agency toward lifecycle oversight, which regulators in the UK and EU are also pursuing.\n\n## Key details\n- ECRI will recruit US hospitals into a Clinical AI Advisory Group, including some members of its patient safety organization run with ISMP, its medication-safety affiliate. Recruitment runs through March 2027.\n- It will analyse 12 months of performance data from AI devices in use at those hospitals.\n- Findings will feed a web-based monitoring tool with performance dashboards.\n- ECRI will also test some devices hands-on in its own lab.\n- Both the dashboards and the evaluation reports are meant to be public, for FDA, manufacturers and hospitals.\n\n## Caveats\nThis is ECRI's own press release. It names no specific devices, gives no dollar value, and sets no start or end date beyond the 12-month analysis window. It is not FDA guidance and does not create new legal duties for manufacturers. Data-sharing rules and performance thresholds are still undefined.\n\n## Key terms\n- **CDRH:** the FDA centre that reviews and oversees medical devices, including software.\n- **AI-enabled device:** a medical device whose function relies partly on machine learning or other AI methods.\n- **Real-world performance:** how well a device works in routine clinical use, as opposed to in the studies submitted for clearance.\n- **Post-market surveillance:** monitoring a product's safety and performance after it reaches the market.\n- **Patient safety organization (PSO):** a US-listed body that collects and analyses safety event data from providers under legal confidentiality protections.\n",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "At RSNA, Aidoc, Harrison.ai and Mosaic show early data for AI that drafts whole radiology reports, none yet FDA-authorized",
+     "url": "https://www.medtechdive.com/news/at-rsna-3-companies-highlight-ai-generated-radiology-reports/876287/",
+     "source": "MedTech Dive",
+     "date": "2026-12-03",
+     "tldr": "Three companies presented early accuracy and speed results for software that writes draft radiology reports from images, but FDA has not yet authorized any image-to-text report generator.",
+     "summary_md": "## What happened\nAt the Radiological Society of North America (RSNA) meeting in Chicago, three companies shared data on generative AI that writes a draft radiology report from the images, which a radiologist then edits and signs. MedTech Dive reported on 3 December 2026 that all three products are investigational. FDA has cleared many AI tools that flag findings on images, but none that turn images into a written report.\n\n## Why it matters\nReport drafting moves AI from a narrow \"detect one finding\" task to open-ended text output. That is a much harder fit for the current 510(k) pathway, which relies on showing that a new device is similar to an already cleared one. How FDA handles the first of these submissions will set the template for generative AI across imaging.\n\n## Key details\n- **Harrison.ai**, like Aidoc and Cognita, holds FDA Breakthrough Device Designation for a foundation-model tool that reads images, clinical history and prior reports. A pilot reader study suggested reporting time fell by 49% versus unaided reading.\n- **Aidoc** described preliminary results from its First Read feature. Blinded radiologists reviewed 20,000 cases. Their agreement with reports was about 96% for chest X-ray with the tool versus about 94% without, and 97% versus 94.5% for CT.\n- **Mosaic Clinical Technologies**, part of Radiology Partners, uses vision-language models built by Cognita Imaging under a research protocol aimed at an FDA filing. In a retrospective review of more than 237,000 exams, 91% of AI-drafted chest X-ray reports were error-free, compared with 83% for radiologist-only reports.\n\n## Caveats\nAll figures come from the companies. They are pilot, preliminary or retrospective results, not prospective trials, and the article did not independently check them. A breakthrough designation only gives faster, closer contact with FDA; it is not a clearance.\n\n## Key terms\n- **Generative AI:** models that produce new content, such as text, instead of a single label or score.\n- **Vision-language model:** an AI model that takes images and produces or reasons over text.\n- **Breakthrough Device Designation:** an FDA programme that offers priority review and more agency interaction for promising devices; it does not mean approval.\n- **510(k):** the FDA clearance route based on showing a device is \"substantially equivalent\" to a legally marketed one.\n- **Retrospective analysis:** a study that looks back at existing cases rather than following patients forward.\n",
+     "image": null
+    },
+    {
+     "kind": "paper",
+     "title": "AI Innovation and Firm Performance in the Medical Device Industry",
+     "url": "https://arxiv.org/html/2609.08485v1",
+     "source": "arXiv (econ.GN)",
+     "date": "2026-09-08",
+     "tldr": "Using FDA clearance records as a dated trace of AI device launches, economists find that research partnerships make medtech firms more likely to bring AI devices to market, and that doing so goes with higher labour productivity but not clearly higher profits.",
+     "summary_md": "## What happened\nThree economists from French and Italian universities posted a working paper on arXiv asking whether building AI into medical devices pays off for the companies that do it. Their key move is to treat FDA clearance records as a dated, company-specific record of when a firm actually shipped an AI device.\n\n## Why it matters\nMost research on AI devices asks whether they help patients. This paper asks who builds them and why, which shapes what reaches clinics. For a student who may join or found a medtech company, it suggests that partnerships with industry and clinical groups are more closely tied to getting an AI device cleared than academic ties alone.\n\n## How it works\n- **Data:** FDA's AI-enabled device list (1,247 devices as of December 2025, about 94% cleared through 510(k)), all 125,678 510(k) clearances, company finances from the Orbis database for 5,652 matched firms, plus publication and patent records.\n- **Scope:** radiology, cardiovascular and neurology, which together hold over 90% of AI devices.\n- **Model:** a three-step chain. Step one estimates whether a firm collaborates on AI research. Step two estimates whether it introduces an AI device. Step three links that to productivity and profit margins. The authors use instrumental variables, such as the firm's distance to the nearest AI research hub, to reduce reverse-causation bias.\n- **Findings:** outside AI research collaboration raised the chance of introducing an AI device, more so for small firms. Industry and clinical partners mattered most. Firms that introduced AI devices showed higher labour productivity, and the effect grew with repeated launches. Profit-margin gains were weaker and not consistent across models.\n\n## Caveats\nThis is an unrefereed working paper from September 2026, older than this week's news. Coefficient sizes were not clear in the sections we reviewed, so we report only directions. The models lack firm fixed effects (controls for stable company traits), rely on a small set of instruments, and miss 22% of firms in the financial database. It says nothing about clinical benefit.\n\n## Key terms\n- **Instrumental variable:** an outside factor used to isolate cause and effect when two variables may influence each other.\n- **Labour productivity:** output or revenue per employee.\n- **Working paper:** a draft research article shared before peer review.\n- **AI-enabled device list:** FDA's public list of authorized devices that use AI or machine learning.\n",
+     "image": "https://arxiv.org/html/2609.08485v1/figures/fda_ai_hubs_map.png",
+     "authors": [
+      "Fazliddin Shermatov",
+      "Stéphane Robin",
+      "Aldo Geuna"
+     ],
+     "pdf_url": "https://arxiv.org/pdf/2609.08485"
+    }
+   ]
+  }
+ ]
+}
