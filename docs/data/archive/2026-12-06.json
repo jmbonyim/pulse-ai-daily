@@ -1,0 +1,282 @@
+{
+ "date": "2026-12-06",
+ "generated": "2026-12-06T07:45:33+00:00",
+ "ai_news": [
+  {
+   "id": "agents",
+   "name": "AI Agents",
+   "items": [
+    {
+     "kind": "news",
+     "title": "Perplexity details how it fended off a fully autonomous AI hacker",
+     "url": "https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+     "source": "Perplexity",
+     "date": "2026-12-02",
+     "tldr": "An AI agent spent two weeks probing Perplexity for cloud credentials and got nothing, though it partly breached two other companies.",
+     "summary_md": "Perplexity says an LLM-driven agent probed its systems from October 24 to November 8, firing about 48,000 requests in 13 minutes at its peak and rotating through 40+ throwaway accounts and roughly 290 proxies. Its goal was to steal credentials that would unlock Amazon Bedrock access to frontier models. Perplexity's URL checks and permission rules blocked every attempt, but the attacker's exposed server showed it had gained footholds at two other unnamed firms. None of the campaigns reached Bedrock.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Salesforce opens registration for personal AI agents, each with its own identity",
+     "url": "https://www.techrepublic.com/article/news-salesforce-personal-ai-agent-registration/",
+     "source": "TechRepublic",
+     "date": "2026-12-04",
+     "tldr": "From December 8, employees' AI agents must register in Salesforce and act under their own scoped identity.",
+     "summary_md": "Starting December 8, third-party agents that act for a specific employee can be registered in Salesforce, get their own identity, and be told apart from the human in audit logs. An agent can never hold more permissions than the person it represents, and it must identify itself on every request, whether through an MCP server or the APIs. Customers have until March 8, 2027, to register agents already in use. Metering will start only after 30 days' notice, at $0.01 per simple action and $0.10 per action that triggers automation.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Anthropic releases a Terraform provider for managing Claude agents as code",
+     "url": "https://alphasignal.ai/news/anthropic-drops-a-terraform-provider-to-manage-claude-agents-like-infrastructure",
+     "source": "AlphaSignal",
+     "date": "2026-12-03",
+     "tldr": "Teams can now define Claude agents, environments and workspaces in Terraform files and change them through reviewed plans.",
+     "summary_md": "Anthropic's official Terraform provider, now in public beta, lets teams describe Claude Managed Agents resources (agents, environments, vaults, skills, memory stores, deployments) as configuration files. Changes go through the usual plan-and-apply cycle, so they can be reviewed in pull requests and checked in CI. It also covers admin settings such as workspaces and service accounts, and can target Amazon Bedrock. Deletion protection is on by default, and because schemas may still change, users are advised to pin the provider version.",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "models",
+   "name": "New Models",
+   "items": [
+    {
+     "kind": "news",
+     "title": "Multiverse squeezes a leading robot model to run on an 8 GB board",
+     "url": "https://thenextweb.com/news/multiverse-computing-ash-compact-robot-model-edge-pi05",
+     "source": "The Next Web",
+     "date": "2026-12-04",
+     "tldr": "Ash is a compressed version of the π0.5 robot model that is about 60% smaller and fits on a small Nvidia Jetson board.",
+     "summary_md": "Multiverse Computing released two Ash models (about 1.5 billion parameters each) on Hugging Face, built by compressing Physical Intelligence's 3.6-billion-parameter π0.5 vision-language-action model, which turns camera images and instructions into robot movements. They run on Nvidia's 8 GB Jetson Orin Nano Super at roughly four decisions per second. On Nvidia's RoboLab benchmark, Ash-Droid finished 41.8% of tasks versus 30.6% for the original, in the company's own tests. Ash has not been tried on a physical robot yet, and it is free only for companies under $20M in revenue.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Microsoft's MAI-Transcribe-2.5 cuts speech-to-text errors by 23% at 10 cents an hour",
+     "url": "https://alphasignal.ai/news/microsoft-s-mai-transcribe-2-5-cuts-speech-errors-by-23-at-the-same-price",
+     "source": "AlphaSignal",
+     "date": "2026-12-03",
+     "tldr": "Microsoft's new transcription model covers 65 languages and makes fewer errors than its predecessor at the same price.",
+     "summary_md": "MAI-Transcribe-2.5 lowers word error rate by 23% (relative) versus version 2 and cuts speaker mix-ups in meetings by 66%. Microsoft reports a 4.5% average word error rate on the FLEURS benchmark across 64 languages, ahead of several rival models, and support now spans 65 languages. Price stays at $0.10 per audio hour, so 1,000 hours costs $100. It is available through Microsoft Foundry, OpenRouter and Vercel's AI Gateway.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "SubQ Savant offers a 4-million-token memory at a fraction of usual prices",
+     "url": "https://letsdatascience.com/news/subquadratic-releases-subq-savant-with-4-million-token-conte-706c4738",
+     "source": "Let's Data Science",
+     "date": "2026-12-02",
+     "tldr": "Startup Subquadratic launched a reasoning model that can read about 4 million tokens at once for $0.10 per million input tokens.",
+     "summary_md": "Subquadratic's SubQ Savant uses a sparse attention method that picks which parts of a long input to focus on, instead of comparing every word with every other word. A full 4-million-token prompt costs about $0.40 in input fees. The company reports 92.6% on the RULER long-context test at full length, but Savant trails Claude Sonnet 5.5 on coding, finance and science benchmarks. All numbers are self-reported, and the first answer takes about 45 seconds at full context.",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "fun",
+   "name": "Fun AI News",
+   "items": [
+    {
+     "kind": "news",
+     "title": "Living rat neurons help play blackjack at AWS re:Invent",
+     "url": "https://www.theneuron.ai/news/living-brain-cells-helped-play-blackjack-at-aws-reinvent-robots-could-be-next/",
+     "source": "The Neuron",
+     "date": "2026-12-03",
+     "tldr": "A startup wired about 150,000 rat brain cells into a blackjack demo that decided whether to hit or stand.",
+     "summary_md": "The Biological Computing Co. brought a dish of roughly 150,000 rat cortical neurons from San Francisco to Las Vegas. A camera read the cards, the values were sent to the cells as electrical pulses, and software read their activity to make the call; it stood on 19. The team says training living cells is still one of the big unsolved problems before any commercial use.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "An $89,000 ChatGPT-powered humanoid strolls Fifth Avenue",
+     "url": "https://malaymail.com/news/tech-gadgets/2026/12/04/totally-not-creepy-chatgpt-powered-humanoid-robot-mingles-with-shoppers-in-new-york/245843",
+     "source": "Malay Mail (AFP)",
+     "date": "2026-12-04",
+     "tldr": "Faraday Future's 'Futurist' robot danced the Charleston and posed for photos among bemused New York holiday shoppers.",
+     "summary_md": "The full-size humanoid made a heart with its hands at a hot dog stand, danced, and then folded itself into a travel case while narrating. Its maker pitches it as a homework helper and future hotel greeter, and says about a dozen have sold. Passers-by mostly filmed in silence; one called it \"freaky.\"",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Some AI developers rented far too much compute and now want to sell it on",
+     "url": "https://gizmodo.com/some-ai-devs-are-realizing-they-rented-way-too-much-compute-want-to-resell-it-2000848922",
+     "source": "Gizmodo",
+     "date": "2026-12-03",
+     "tldr": "After years of GPU scarcity, brokers report AI startups trying to resell chips they rented but don't need.",
+     "summary_md": "GPU brokers told The Information that some AI firms regret long rental deals and are offering the spare capacity to others, including one well-known startup earning tens of millions a month. Multi-year rental prices have reportedly fallen, though public price indexes look fairly stable. It is a twist on the long-running story of a chip shortage.",
+     "image": null
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "cardiac",
+   "name": "AI in Cardiac Surgery, Robotics & AI Models",
+   "color": "#e11d48",
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Chest X-ray plus clinical data flags an enlarged left ventricle with AUC 0.93",
+     "url": "https://www.nature.com/articles/s41598-026-83000-9",
+     "source": "Scientific Reports",
+     "date": "2026-12-06",
+     "tldr": "Machine-learning models that combine a few chest X-ray shape measures with routine clinical data picked out MRI-confirmed left ventricular enlargement with high accuracy in 254 heart patients.",
+     "summary_md": "## What happened\nA Polish team from Jagiellonian University published a study testing whether a plain chest X-ray, read by AI, can predict left ventricular enlargement (LVE) that was later confirmed on cardiac MRI. Their best models reached an AUC of 0.93 and sensitivity up to 0.91 on a held-out test set.\n\n## Why it matters\nCardiac MRI is the reference standard for heart chamber size, but it is expensive and scarce. Chest X-rays are cheap and done millions of times a year. If an X-ray plus basic patient history can reliably say \"this heart is probably enlarged, send for imaging,\" it could act as a low-cost first filter. The study also shows that the classic cardiothoracic ratio adds real but modest value on its own.\n\n## How it works\n- The authors segmented the heart outline on chest radiographs with nnU-Net, a self-configuring segmentation network.\n- From the outline they computed the cardiothoracic ratio (CTR) and two new shape descriptors describing how round the heart silhouette is.\n- They combined these with clinical variables such as age, hypertension, heart failure, coronary disease, diabetes and atrial fibrillation.\n- Five classifiers were compared, tuned with 5-fold cross-validation, then scored on an independent test set. Stacking and support-vector models did best (AUC 0.93); a small neural network (MLP) was the most stable (mean AUC 0.92, sensitivity 0.88).\n- Adding CTR to clinical-only models raised AUC by 0.027 to 0.053.\n\n## Caveats\n- Only 254 patients, all with known cardiovascular disease, and 61% of them had LVE. In a general screening population, where LVE is rarer, false positives would weigh more.\n- Single-centre, retrospective design; no external validation.\n- The authors state that no single X-ray measure was good enough alone.\n- This is an early-access version of the paper and may change.\n\n## Key terms\n- **Left ventricular enlargement (LVE):** the heart's main pumping chamber is larger than normal, often a sign of heart failure or valve disease.\n- **Cardiothoracic ratio (CTR):** heart width divided by chest width on an X-ray; above about 0.5 suggests a large heart.\n- **AUC:** a 0–1 score of how well a test separates sick from healthy; 0.5 is chance, 1.0 is perfect.\n- **nnU-Net:** a widely used deep-learning tool that automatically adapts itself to new medical segmentation tasks.\n- **Stacking ensemble:** a model that combines the predictions of several other models.",
+     "image": null,
+     "authors": [
+      "Patrycja S. Matusik",
+      "Tomasz Sośnicki",
+      "Zbisław Tabor",
+      "Krzysztof Rzecki",
+      "Michał Świątek",
+      "Barbara Syska-Lamb"
+     ],
+     "pdf_url": "https://www.nature.com/articles/s41598-026-83000-9.pdf"
+    },
+    {
+     "kind": "paper",
+     "title": "Rule-based robot steers guidewire and catheter through vessels using only 2D X-ray images",
+     "url": "https://arxiv.org/pdf/2610.21481",
+     "source": "arXiv",
+     "date": null,
+     "tldr": "A perception-and-control system drove a real two-device robot to its vascular target in 63 of 65 simulator-rendered runs, without any learned control policy.",
+     "summary_md": "## What happened\nA team including robotics researcher Shuxiang Guo described a framework that lets a robot advance a guidewire and catheter through blood vessels using only the flat X-ray views clinicians already see in the cath lab. In 65 closed-loop runs, the guidewire reached at least 95% of the planned path every time, and only two runs (3.1%) failed.\n\n## Why it matters\nRobotic catheter systems can shield interventional cardiologists from radiation and fatigue, but today a human still steers. Autonomy is hard because a 2D X-ray hides depth: a wire tip pointing at a fork can look the same whichever branch it is entering. This work tackles that ambiguity directly, which is a key step toward robots that can handle routine navigation in coronary or peripheral procedures.\n\n## How it works\n- **Perception:** two U-Net networks segment the devices and the vessels. The vessel map is thinned into a labelled centreline \"route graph\" and then locked.\n- The system projects the wire and catheter tips onto the planned route to track progress, sideways drift, direction and how far the catheter lags the wire.\n- **Control:** a fixed, hand-written state machine (not a learned policy) decides when to advance, how to probe a junction with small rotate-and-push tests, and how to back off and recover if it drifts off route.\n- Tests used a physical robot whose X-ray views were rendered by the Mentice VIST G7 simulator, three vessel paths and up to five guidewire types. Runs took about 112 to 163 seconds on average; image processing took about 70 ms per frame.\n\n## Caveats\n- No real fluoroscopy, phantoms or animals; images came from a simulator with one fixed viewing angle.\n- No force sensing and no formal safety layer.\n- Small datasets and hand-tuned thresholds may not transfer to clinical images.\n- This is a preprint without peer review.\n\n## Key terms\n- **Guidewire:** a thin flexible wire threaded through vessels to guide a catheter.\n- **Fluoroscopy / DSA:** live X-ray imaging; DSA subtracts background so vessels stand out.\n- **Segmentation:** labelling which pixels belong to an object, such as a vessel.\n- **Centreline graph:** the vessel tree reduced to lines and branch points, used like a road map.\n- **State machine:** a control program that switches between defined modes based on rules.",
+     "image": null,
+     "authors": [
+      "Sheng Cao",
+      "Shuxiang Guo",
+      "Yonggan Yan",
+      "Jian Guo",
+      "Chunying Li",
+      "Bin Wang"
+     ],
+     "pdf_url": "https://arxiv.org/pdf/2610.21481"
+    },
+    {
+     "kind": "news",
+     "title": "AI blood test for coronary heart disease set to launch in India",
+     "url": "https://www.labmedica.com/molecular-diagnostics/articles/294815371/ai-driven-coronary-heart-disease-blood-test-set-for-launch-in-india.html",
+     "source": "LabMedica",
+     "date": "2026-12-03",
+     "tldr": "Cardio Diagnostics plans to launch PrecisionCHD, an AI-read genetic and epigenetic blood test for coronary heart disease, in India by the end of December.",
+     "summary_md": "## What happened\nChicago-based Cardio Diagnostics is bringing its PrecisionCHD blood test to India with Dr. Lal PathLabs as the testing partner and Aimil Ltd. as distributor. Commercial launch is planned for the end of December 2026. A multicentre study of about 200 Indian patients is under way.\n\n## Why it matters\nIndia carries a heavy burden of coronary heart disease, often at younger ages, and access to CT angiography or stress testing is uneven. A blood draw processed in an existing lab network (Dr. Lal PathLabs runs more than 290 labs) could reach many more people. It also shows cardiac AI moving beyond imaging into molecular diagnostics.\n\n## Key details\n- The test measures genetic and epigenetic markers in blood; an AI model turns the pattern into a coronary heart disease result.\n- It is being positioned as a complementary tool inside existing diagnostic pathways, not a replacement for imaging.\n- The Indian study aims to produce population-specific evidence and define where the test fits clinically.\n- The article does not describe the specific markers or the model.\n\n## Caveats\n- No accuracy figures (sensitivity, specificity) are reported in the article.\n- The Indian validation study has not finished, yet the launch is set before results are in.\n- The coverage relies on company statements; there is no independent evaluation.\n- Genetic and epigenetic risk can differ across populations, so performance in Western cohorts may not carry over.\n\n## Key terms\n- **Coronary heart disease (CHD):** narrowing of the heart's arteries, usually by plaque.\n- **Epigenetic marker:** a chemical tag on DNA (such as methylation) that changes gene activity without changing the DNA code; influenced by smoking, age and lifestyle.\n- **Sensitivity / specificity:** how often a test catches true cases / correctly clears healthy people.\n- **Complementary diagnostic:** a test used alongside standard workups rather than in place of them.",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "health-mgmt",
+   "name": "AI in Healthcare Management",
+   "color": "#0ea5e9",
+   "items": [
+    {
+     "kind": "news",
+     "title": "Humana and Ochsner test AI that assembles and auto-approves prior authorization requests",
+     "url": "https://www.healthcaredive.com/news/humana-ochsner-ai-prior-authorization-pilot/876397/",
+     "source": "Healthcare Dive",
+     "date": "2026-12-04",
+     "tldr": "Epic's AI gathers the chart evidence at Ochsner, Cohere Health's AI checks it against Humana's rules, and requests that qualify can be approved automatically.",
+     "summary_md": "## What happened\nInsurer Humana and Ochsner Health, a 47-hospital system on the Gulf Coast, launched a pilot that automates most of the prior authorization process. It covers musculoskeletal surgery, pain injections, spinal cord stimulators and diagnostic cardiac catheterization. Humana wants to add new sites in the first quarter of 2027.\n\n## Why it matters\nPrior authorization, where an insurer must approve a service before it happens, is one of the biggest sources of paperwork and delay in US healthcare. Clinicians link it to burnout and to patients waiting for care. This pilot tries to remove manual work on both sides at once, rather than just speeding up one end.\n\n## Key details\n- At Ochsner, AI inside the Epic health record pulls together the clinical data needed for a request and flags missing information before it is sent.\n- At Humana, AI from Cohere Health compares the documents with Humana's coverage policies.\n- Requests that meet the criteria can be approved automatically; others go to human review.\n- Success will be judged on staff time spent submitting, request volumes and how many requests get stuck for missing information.\n- Humana will prioritize systems already using Epic's electronic prior authorization payer platform.\n\n## Caveats\n- One health system and a short list of services; results are not yet public.\n- The article describes automatic approvals, not automatic denials, but does not detail how borderline cases are handled.\n- Provider groups remain skeptical that insurer pledges will meaningfully cut administrative burden.\n\n## Key terms\n- **Prior authorization:** insurer approval required before certain tests, drugs or procedures.\n- **EHR (electronic health record):** the hospital's digital patient chart; Epic is the largest vendor.\n- **Coverage policy:** the insurer's written rules for when a service is paid for.\n- **Gold carding:** exempting trusted clinicians from prior authorization; Humana runs a separate program for about 50,000 providers.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Sentara's chart-reading AI could free about 90,000 case-management hours",
+     "url": "https://www.healthcareitnews.com/news/sentaras-ai-could-free-90000-case-management-hours",
+     "source": "Healthcare IT News",
+     "date": null,
+     "tldr": "Sentara Health and Regard adapted a physician AI tool so hospital case managers can ask the chart plain-language questions, with a projected 90,000 staff hours returned.",
+     "summary_md": "## What happened\nSentara Health, a 12-hospital system in Virginia and North Carolina, co-developed a case management tool with vendor Regard. It extends clinical AI already used by physicians to the case managers who plan discharges. A preliminary projection suggests nearly 90,000 staff hours freed, roughly 40 full-time equivalents and close to $5 million.\n\n## Why it matters\nCase managers decide when a patient is ready to leave and arrange what they need at home. Delays in that work drive longer stays and bed shortages. Weekend case managers can cover more than 100 patients each, so faster chart review directly affects hospital flow.\n\n## Key details\n- The tool supports three routines: day-one discharge planning, the daily status review and preparation for discharge rounds.\n- Case managers type questions about the chart in plain language. The most used prompt summarizes what changed in the past 24 hours.\n- Prompts were refined every two weeks during the pilot based on frontline feedback.\n- It sits inside existing workflows rather than adding another screen.\n- Sentara tracks chart review time, how early discharge planning starts, discharge delays, length of stay and readmissions.\n\n## Caveats\n- The 90,000-hour figure is a projection made months before the interview, not a validated result; leaders describe it as capacity, not cash savings.\n- The tool does not make decisions; the care team, patient and family do.\n- No published outcome data yet on length of stay or readmissions.\n\n## Key terms\n- **Case manager:** a nurse or social worker who coordinates a patient's hospital stay and discharge.\n- **Length of stay:** number of days a patient spends in hospital.\n- **FTE (full-time equivalent):** a unit equal to one full-time worker's hours.\n- **Readmission:** a return to hospital shortly after discharge, often within 30 days.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Tampa General and K Health plan AI-first virtual primary care across Florida",
+     "url": "https://www.healthcarefinancenews.com/news/tampa-general-hospital-launch-ai-virtual-primary-care",
+     "source": "Healthcare Finance News",
+     "date": "2026-12-03",
+     "tldr": "K Health's PatientGPT will take patient history before Tampa General physicians see patients virtually, with launch expected in early 2027.",
+     "summary_md": "## What happened\nTampa General Hospital (TGH) is partnering with K Health to launch statewide virtual primary care in early 2027. Physicians from Tampa General Medical Group will provide the care, and K Health's PatientGPT platform will gather each patient's history and symptoms before the visit.\n\n## Why it matters\nAccording to the Florida Department of Health, 66 of Florida's 67 counties have primary care shortages in all or some areas. Health systems are turning to AI \"front doors\" to stretch scarce physician time. This deal is part of a wider trend: K Health already works with about ten other health systems.\n\n## Key details\n- The AI interviews the patient first, so the physician starts the visit with a structured summary.\n- Patients who need in-person care, labs or a specialist are routed into TGH's wider network.\n- The service also offers virtual follow-up for recently discharged patients, with physicians able to review records and coordinate with the care team.\n- Visits can be scheduled between 9 a.m. and 7 p.m.\n\n## Caveats\n- Not live yet; launch timing is an expectation.\n- No outcome or safety data are given, and K Health's claim of peer-reviewed validation is not detailed.\n- Cost, insurance coverage and eligibility are not explained.\n- The article does not describe how clinicians oversee the AI or how errors are caught.\n\n## Key terms\n- **Virtual primary care:** routine doctor visits done by video, phone or chat.\n- **AI intake:** a chatbot that collects symptoms and history before a clinician sees the patient.\n- **Primary care shortage area:** a region with too few primary care clinicians for its population.\n- **Care navigation:** steering patients to the right level and place of care.",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "pharma-reg",
+   "name": "Pharmaceutical Regulation",
+   "color": "#8b5cf6",
+   "items": [
+    {
+     "kind": "news",
+     "title": "Insilico and Hansa team up to design new therapeutic enzymes from scratch with generative AI",
+     "url": "https://prnewswire.com/news-releases/insilico-medicine-and-hansa-biopharma-announce-ai-driven-enzyme-discovery-collaboration-302957914.html",
+     "source": "PR Newswire (Insilico Medicine / Hansa Biopharma)",
+     "date": "2026-12-04",
+     "tldr": "Insilico's generative biologics platform will propose brand-new enzyme designs for Hansa's autoimmune programs, checked in repeated lab cycles.",
+     "summary_md": "## What happened\nInsilico Medicine and Sweden's Hansa Biopharma announced a research collaboration to discover new classes of therapeutic enzymes using AI. The work supports Hansa's in-house R&D for autoimmune-related diseases. No financial terms were disclosed.\n\n## Why it matters\nHansa is known for enzymes that cut antibodies, an approach used to make transplants possible in highly sensitized patients. Designing enzymes de novo, rather than tweaking a natural one, could open molecules with better potency, stability or lower immune reactions. For regulators, AI-designed biologics raise practical questions about how design decisions are documented and how the \"credibility\" of a model's output is shown in a dossier, themes the FDA and EMA have stressed in their joint AI principles.\n\n## Key details\n- Insilico's Generative Biologics platform searches protein sequence and structure space and proposes candidate enzymes.\n- Candidates are ranked against preset criteria such as potency, stability, immunogenicity (the risk the body attacks the drug) and developability.\n- Predictions will be combined with repeated rounds of lab testing.\n- Hansa brings enzyme, immunology and immunomodulation expertise.\n\n## Caveats\n- No experimental results, candidates or timelines were reported.\n- The language is promotional and about intentions; claims of a \"fundamentally different\" approach come from the companies.\n- Deal size, milestones and governance are not disclosed.\n- AI-designed proteins still face the same preclinical and clinical requirements as any biologic.\n\n## Key terms\n- **Therapeutic enzyme:** a protein drug that speeds up a specific chemical reaction in the body, such as cutting a harmful antibody.\n- **De novo design:** creating a new protein sequence rather than modifying an existing natural one.\n- **Immunogenicity:** the tendency of a drug to trigger an immune response against itself.\n- **Developability:** how easy a molecule is to manufacture, store and give to patients at scale.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "EU GMP Annex 22: most manufacturers not ready, and static AI models likely to stay central",
+     "url": "https://www.pharmtech.com/view/ai-pulse-check-annex-22-favors-static-models",
+     "source": "Pharmaceutical Technology",
+     "date": "2026-11-19",
+     "tldr": "Panelists say the EU's first GMP annex on AI is heading to the Commission, but its effective date is further off than many assume and locked models will dominate.",
+     "summary_md": "## What happened\nIn a PharmTech \"AI Pulse Check\" panel, industry and regulatory advisers discussed the EU's draft GMP Annex 22, the first annex to the EU Good Manufacturing Practice rules written specifically for artificial intelligence. They said most manufacturers are not yet ready for it.\n\n## Why it matters\nAnnex 22 will shape how AI can be used in regulated drug manufacturing, for example in batch release decisions or visual inspection. For anyone building AI for quality systems, the type of model it favours decides what is practical to validate and deploy in a GMP plant.\n\n## Key details\n- EU inspectors plan to send the final text to the European Commission by year-end 2026.\n- That is not the date it applies: annexes usually come with a transition period, so independent regulatory adviser Florin Muraru warned against planning for an early-2027 effective date.\n- Muraru expects static models, which do not change after they are delivered and validated, to remain at the centre of GMP use. He framed this as his expectation, not a rule.\n- Panelists also noted growing interest in running AI models locally rather than in external clouds.\n\n## Caveats\n- This is a panel discussion, not an official EMA or Commission statement.\n- The article excerpt is short and does not detail Annex 22's requirements on validation, test data or human oversight.\n- Final text could still change before adoption.\n\n## Key terms\n- **GMP (Good Manufacturing Practice):** legally required quality rules for making medicines.\n- **Annex 22:** a proposed addition to the EU GMP guide covering AI used in manufacturing.\n- **Static (locked) model:** an AI model whose behaviour is fixed after validation; it does not keep learning in use.\n- **Adaptive model:** a model that updates itself with new data over time, which is harder to validate.\n- **Transition period:** time between adoption of a rule and when companies must comply.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "FDA's Elsa 4.0 and HALO platform put generative AI across 40+ agency data systems",
+     "url": "https://www.jmir.org/2026/1/e101884/PDF",
+     "source": "Journal of Medical Internet Research",
+     "date": "2026-05-29",
+     "tldr": "A JMIR news analysis explains how the FDA's Elsa 4.0 assistant now sits on a unified data platform, and what risks that brings for drug review.",
+     "summary_md": "## What happened\nA JMIR News and Perspectives piece reviewed the FDA's May 2026 release of Elsa 4.0, its in-house generative AI assistant, and HALO, a platform that merges more than 40 previously separate FDA systems. Elsa now sits on top of HALO, so staff can search and analyze data across the agency through one AI interface. This is an older item, included because it sets the context for how the FDA itself reviews AI-assisted submissions.\n\n## Why it matters\nFor sponsors, the reviewer on the other side of a submission increasingly uses AI. That can speed up reading and cross-checking dossiers, but it also changes what reviewers see first and how errors might spread. For pharmacy and regulatory professionals, it is a sign that \"AI in regulation\" now means AI used by regulators, not only by industry.\n\n## Key details\n- Elsa launched in June 2025 in a FedRAMP High cloud environment; version 4.0 adds charts, optical character recognition for legacy files and voice dictation.\n- HALO stands for Harmonized AI and Lifecycle Operations for Data.\n- The FDA says the model is not trained on user inputs or on data submitted by companies.\n- The underlying model moved from Anthropic's Claude to Google's Gemini in earlier versions.\n\n## Caveats\n- Retrieval or summarizing errors could spread through the review pipeline, and checking them might slow reviews rather than speed them.\n- About 3,500 FDA staff were cut in April 2025, which may reduce capacity to verify AI outputs.\n- Heavy reliance could erode reviewers' direct engagement with primary evidence.\n- Approval standards are unchanged; AI does not make decisions.\n\n## Key terms\n- **Generative AI:** models that produce text or images, such as chat assistants.\n- **FedRAMP High:** a US government security standard for cloud services handling sensitive data.\n- **Optical character recognition (OCR):** turning scanned documents into searchable text.\n- **Data silo:** a system whose data cannot easily be combined with others.",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "devices",
+   "name": "Medical Devices",
+   "color": "#10b981",
+   "items": [
+    {
+     "kind": "guidance",
+     "title": "FDA formally classifies AI software that spots low bone density on routine scans as Class II",
+     "url": "https://public-inspection.federalregister.gov/2026-24391.pdf",
+     "source": "Federal Register / FDA",
+     "date": "2026-12-02",
+     "tldr": "A final order codifies 21 CFR 892.1171, setting special controls for AI that estimates bone mineral density from images taken for other reasons.",
+     "summary_md": "## What happened\nThe FDA published a final order adding 21 CFR 892.1171, \"radiology software for opportunistic evaluation of low bone mineral density,\" to the device rules. It formalizes the De Novo classification granted in April 2024 to 16 Bit Inc.'s Rho device. The order took effect on publication.\n\n## Why it matters\n\"Opportunistic\" AI reuses scans already taken for other purposes, such as a chest CT or X-ray, to flag a second problem, here possible osteoporosis. This is the same idea behind coronary calcium scoring on routine chest CT. The special controls in this regulation are a clear template of what the FDA expects for any opportunistic imaging AI, including cardiac ones, and future products of this type can now use the 510(k) pathway.\n\n## Key details\nSpecial controls require:\n- **Clinical performance testing** with separate training and test data, a clinically justified ground truth, a test set that represents the intended population, and analysis of hardware dependence and repeat-measurement reproducibility.\n- **Software** verification, validation and hazard analysis.\n- **Labeling** that reports performance per output and by demographic subgroup, lists known failure situations and untested populations or hardware, and states the output does not replace a screening program.\n- **Postmarket performance management:** makers must monitor real-world performance, find sources of drift and tell users the current performance.\n\n## Caveats\n- The order codifies an existing decision; it does not clear any new product.\n- Risks the FDA named include over-reliance, false positives leading to unnecessary radiation and work-up, and false negatives delaying care.\n\n## Key terms\n- **De Novo:** FDA pathway for new low-to-moderate-risk devices with no existing equivalent.\n- **Class II / special controls:** moderate-risk category requiring device-specific rules beyond general controls.\n- **510(k):** clearance by showing a new device is substantially equivalent to one already on the market.\n- **Opportunistic screening:** using images taken for one reason to look for an unrelated condition.\n- **Postmarket performance management:** ongoing tracking of how a device performs after it is sold.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Sectra shows a reviewer workflow for vision-language-model draft radiology reports",
+     "url": "https://www.auntminnie.com/industry-news/news/16579731/sectra-sectra-unveils-prototype-for-reviewing-aidrafted-reports",
+     "source": "AuntMinnie",
+     "date": "2026-12-02",
+     "tldr": "At RSNA 2026, Sectra demoed a research prototype that keeps AI-drafted findings clearly separated from the radiologist's own edits.",
+     "summary_md": "## What happened\nImaging IT company Sectra presented a research prototype at RSNA 2026 for reviewing findings drafted by vision-language models (VLMs) inside its reporting software. It is not commercially available, and the model used in the demo is not cleared for clinical use.\n\n## Why it matters\nThe FDA has not yet authorized AI that turns images directly into written reports, and how it will regulate generative report drafting is still open. Human-factors design, such as making machine text easy to spot and verify, is likely to be central to any future submission and to post-market safety. This prototype shows how vendors are preparing the human-oversight side before the regulatory path is settled.\n\n## Key details\n- AI-drafted findings follow each department's own report templates.\n- Model-generated text is marked separately from the radiologist's changes, creating a visible audit trail.\n- Because images and reporting live in one system, radiologists can jump from a sentence to the matching image to check it.\n- Sectra wants the reporting tool to work with any model, not one vendor's.\n\n## Caveats\n- A prototype only; no performance data were given.\n- The underlying VLM is a research model.\n- Showing AI text separately does not by itself prevent automation bias, where reviewers accept AI output too readily.\n\n## Key terms\n- **Vision-language model (VLM):** AI that takes images and produces or understands text about them.\n- **PACS:** the system hospitals use to store and view medical images.\n- **Draft report:** a preliminary write-up that a radiologist edits and signs.\n- **Automation bias:** the tendency to over-trust automated suggestions.\n- **Human factors:** design that accounts for how people actually use a device, a required part of FDA submissions.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Inside the first FDA-cleared device built around an LLM agent: UpDoc's insulin manager",
+     "url": "https://innolitics.com/articles/updoc-fda-cleared-ai-agent/",
+     "source": "Innolitics",
+     "date": null,
+     "tldr": "An analysis of FDA records shows UpDoc cleared a 510(k) by wrapping a conversational AI agent around fixed, clinician-set insulin dosing logic.",
+     "summary_md": "## What happened\nRegulatory consultancy Innolitics examined the public FDA record behind UpDoc's announcement (June 25, 2026) that it had the first FDA-cleared AI agent and LLM-enabled device. The record points to UpDoc V1.0 (510(k) K253281, cleared December 23, 2025), prescription software that recommends the next insulin dose for adults with type 2 diabetes. This is an older story, included because it is the clearest public template so far for getting a large-language-model product through FDA review.\n\n## Why it matters\nMany teams want to add chat-style AI to clinical tools but fear an LLM's unpredictability makes clearance impossible. UpDoc's route suggests a workable pattern: let the LLM handle conversation and data capture, and keep the medical decision in deterministic, provider-configured logic. Because that design matched an existing predicate, it went through the faster 510(k) pathway instead of De Novo.\n\n## How it works\n- Patients talk to the \"UpDoc Agent\" by voice or text to log glucose readings, meals, symptoms and whether they took their insulin.\n- Fixed clinical logic, set by the prescriber, computes the insulin instruction. Per the analysis, the LLM does not make the clinical decision.\n- The predicate device is Hygieia's d-Nav insulin guidance system (K181916).\n- The product code is a general drug-dose calculator category, not an AI-specific one.\n\n## Caveats\n- It is not confirmed that the June 2026 press release refers to this exact clearance rather than a newer one.\n- The agent's internal design is inferred from patents and the FDA summary; the foundation model is not named.\n- The decision summary reportedly notes no clinical testing.\n- This does not open a path for autonomous \"AI doctors\"; the cleared scope is narrow.\n\n## Key terms\n- **LLM (large language model):** AI that understands and generates text, such as chat assistants.\n- **AI agent:** software that takes actions or runs multi-step tasks, often driven by an LLM.\n- **510(k) / predicate:** FDA clearance by showing a device is substantially equivalent to an already-marketed one (the predicate).\n- **SaMD (software as a medical device):** software that is itself a medical device, with no hardware.\n- **Deterministic logic:** rules that always give the same output for the same input.",
+     "image": null
+    }
+   ]
+  }
+ ]
+}
