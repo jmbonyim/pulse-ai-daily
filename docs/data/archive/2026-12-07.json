@@ -1,0 +1,289 @@
+{
+ "date": "2026-12-07",
+ "generated": "2026-12-07T02:38:24-05:00",
+ "ai_news": [
+  {
+   "id": "agents",
+   "name": "AI Agents",
+   "items": [
+    {
+     "kind": "news",
+     "title": "Meta's Mini-Frontier-Lab: top AI agents hit expert research targets in only 3.4% of tries",
+     "url": "https://kingy.ai/news/meta-mini-frontier-lab-ai-agent-benchmark/",
+     "source": "Kingy AI",
+     "date": "2026-12-06",
+     "tldr": "A new open benchmark asks coding agents to do real language-model lab work, and even the best one cleared the expert bar in just 2 of 58 trials.",
+     "summary_md": "Researchers from Meta and four universities released Mini-Frontier-Lab, an MIT-licensed benchmark of 29 tasks drawn from building language models, each run offline on eight H100 or H200 GPUs for 3 to 14 hours. Fable 5.2 running in Claude Code had the best 'Frontier rate' at 3.4%, while GPT-6.2 Astra in Codex closed the largest average share of the gap to the target (43.7%). In a 54-hour 'full-loop' test, five of seven agents produced working small chat models, but every one scored zero on the terminal-task check. The authors note agents mostly tweaked rather than rethought their approach, and their own tests often overstated gains seen on hidden evaluations.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Google adds a detector that catches AI agents burning tokens for no useful result",
+     "url": "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/",
+     "source": "Google Developers Blog",
+     "date": "2026-12-03",
+     "tldr": "A new Token Misuse check flags agent sessions that loop, rewrite themselves or pile up unreadable output, without penalising heavy but honest users.",
+     "summary_md": "The detector is part of Agent Anomaly Detection on Google's Gemini Enterprise Agent Platform, in private preview and on by default for ADK 2.1.0 or later. A cheap statistical screen watches all traffic; suspicious sessions then get a second look from Gemini, running about two minutes behind the agent so it adds no delay. In Google's simulated legal document-review tests, catching runaway-token abuse rose from 29% to 76%, with precision going from 94% to 98%. Google cautions that results may differ for other agent types, such as code generation.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Google brings its Antigravity coding agents into the Eclipse IDE",
+     "url": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
+     "source": "Google Developers Blog",
+     "date": "2026-12-03",
+     "tldr": "Eclipse users can now run Gemini-powered agents that plan, edit and test code inside the editor many Java teams still rely on.",
+     "summary_md": "The Antigravity extension, now on the Eclipse Marketplace, adds agent orchestration, step-by-step implementation plans and sandboxed background subagents. Suggested changes appear in Eclipse's Compare view, where developers can accept or reject them line by line or undo in one step, and unsaved work is protected from agent edits. An '@terminal' command lets the agent read recent build failures. It joins Antigravity extensions released in August for VS Code, JetBrains, Visual Studio, Xcode and Zed; Google did not mention pricing.",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "models",
+   "name": "New Models",
+   "items": [
+    {
+     "kind": "news",
+     "title": "Amazon's open Chronos-3 forecasting models can be steered with plain-language notes",
+     "url": "https://amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+     "source": "Amazon Science",
+     "date": "2026-12-04",
+     "tldr": "Five Apache 2.0 time-series models let users add context like 'holiday next week', cutting forecast error by about 30% on Amazon's new text benchmark.",
+     "summary_md": "Chronos-3 comes in five sizes (Tiny to Large); even Tiny beats the previous Chronos-2, and Large ranks first on the fev-bench, GIFT-Eval and TIME leaderboards. A large language model first rewrites free-text context into a fixed set of templated event statements, which a small frozen text encoder turns into extra input tokens. A new aggregation layer also forecasts totals or peaks over a period directly, cutting error by up to 30% versus adding up daily forecasts. Amazon says steering this way is about 12 times faster and roughly 98% cheaper than asking a frontier model to revise forecasts, at a cost of 2 to 3 points of accuracy.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "OpenEuroLLM releases Prelude 9B, a fully open European base model",
+     "url": "https://www.techzine.eu/news/analytics/146305/openeurollm-launches-fully-open-prelude-9b-model/",
+     "source": "Techzine",
+     "date": "2026-12-04",
+     "tldr": "A 9-billion-parameter model trained on about 10 trillion tokens in 35 languages ships with its weights, data, code and training logs under Apache 2.0.",
+     "summary_md": "Prelude 9B was trained on 1,024 GPUs of Italy's Leonardo supercomputer by the EU-backed OpenEuroLLM consortium, with a context window later stretched to 256,000 tokens. About 80% of the data is English, maths and code; the rest covers other European languages. The team says it is among the strongest open models on multilingual tests and competitive in English, but gave no headline scores. It is a raw base model, not a chatbot: it cannot follow instructions or refuse requests yet, and a tuned version is expected within weeks.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Baidu open-sources Unlimited-SVG, which redraws images as editable vector code",
+     "url": "https://technode.com/2026/12/02/baidu-opens-image-to-vector-model-built-on-deepseek-ocr/",
+     "source": "TechNode",
+     "date": "2026-12-02",
+     "tldr": "A small MIT-licensed model turns photos, floor plans and paper diagrams into SVG files whose lines and text can be edited and scaled without blur.",
+     "summary_md": "Unlimited-SVG has about 3 billion parameters in a mixture-of-experts design, with roughly 500 million active for each token, and is built on DeepSeek-OCR. Its image encoder squeezes a 2,048-by-2,048-pixel input into 1,024 tokens, and Baidu says it is designed to keep small text and fine geometry intact. It runs locally through Transformers and vLLM. Baidu has not published benchmark scores or known failure cases.",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "fun",
+   "name": "Fun AI News",
+   "items": [
+    {
+     "kind": "news",
+     "title": "Claude diagnoses a worn wheel bearing from two minutes of car audio",
+     "url": "https://techradar.com/ai-platforms-assistants/you-fear-what-you-dont-know-claude-just-figured-out-a-fault-in-a-car-using-nothing-but-a-two-minute-audio-recording-and-a-mechanic-confirmed-its-exact-diagnosis",
+     "source": "TechRadar",
+     "date": "2026-12-03",
+     "tldr": "A driver with no car knowledge recorded a throbbing noise at 20 mph; Claude built a spectrogram, isolated the sound and named the part a mechanic later confirmed.",
+     "summary_md": "A Reddit user fed the recording to Claude Opus 5.5 Max, which spent about 18 minutes analysing it, accounted for road speed, and pointed to a failing rear wheel bearing. The mechanic reached the same verdict the next day. Commenters noted the method mirrors noise-and-vibration analysis that technicians already use, and the story rests on one unverified post. The owner said the main win was knowing what to ask the mechanic.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "A shy Beijing comedian keeps doing stand-up through an AI avatar",
+     "url": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/04/from-stand-up-to-virtual-singers-ai-is-reshaping-entertainment-in-china/",
+     "source": "AP (via BNN Bloomberg)",
+     "date": "2026-12-04",
+     "tldr": "Jin Yu writes the jokes, and his animated character Bridget performs them, with one clip passing 13 million views.",
+     "summary_md": "Jin, 31, stopped live shows after growing too shy for big crowds, so he animated a character with ByteDance's Seedance 2.0 to deliver his routines. Each 30-to-60-second clip takes three to four hours and he spends about US$2,250 to $2,700 a month on computing, paid from his two coffee shops. He tried AI-written jokes and found they fell flat, because humour needs lived experience. AP also profiles a studio that now manages about a dozen virtual singers, including a dark rock band and a Tibetan herding singer.",
+     "image": null
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "cardiac",
+   "name": "AI in Cardiac Surgery, Robotics & AI Models",
+   "color": "#e11d48",
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An ECG-reading AI predicts heart failure in diabetes better than standard risk scores",
+     "url": "https://www.medrxiv.org/content/10.64898/2026.12.01.26369381v1",
+     "source": "medRxiv",
+     "date": "2026-12-02",
+     "tldr": "In 8,458 people with type 2 diabetes, a deep-learning model reading one baseline ECG reached a 10-year AUC of 0.805 for heart failure, versus 0.711 for the WATCH-DM score.",
+     "summary_md": "## What happened\nA team led by Seyed Reza Mirjalili and Yalin Zheng tested ECG-Flow-HF, a deep-learning model trained on more than 1 million electrocardiograms, in the ACCORD diabetes trial. They used each participant's ECG at enrolment to predict who would develop heart failure. Over a median 9.1 years, 509 of 8,458 people (6.0%) did.\n\n## Why it matters\nHeart failure is common and deadly in type 2 diabetes, and drugs such as SGLT2 inhibitors can prevent it, so finding high-risk patients early matters. An ECG is cheap, quick and already done in most clinics. AI-ECG tools have worked well in general populations, but had not been checked in people with diabetes. This study fills that gap and compares directly against the two diabetes-specific risk scores clinicians use today.\n\n## How it works\n- The model reads the raw 12-lead ECG and outputs a 10-year heart-failure risk.\n- Each one-standard-deviation rise in the model's output meant 2.81 times the hazard of heart failure, even after adjusting for the parts of the WATCH-DM score.\n- 10-year AUC: 0.805 for ECG-Flow-HF, 0.711 for WATCH-DM and 0.666 for PREVENT-HF. Precision-recall AUC was 0.307 versus 0.192 and 0.155.\n- Adding the model to WATCH-DM moved many patients into more accurate risk groups (net reclassification index 0.768), and it gave more net benefit across risk thresholds from 1% to 40%.\n- Results held across age, sex, kidney disease, obesity and atrial fibrillation subgroups.\n\n## Caveats\n- This is a preprint without peer review.\n- It is a retrospective analysis of a completed trial, whose participants may differ from today's patients and treatments.\n- No prospective test yet shows that acting on the score prevents heart failure or is cheaper than a natriuretic peptide blood test.\n\n## Key terms\n- **ECG (electrocardiogram):** a recording of the heart's electrical activity from skin electrodes.\n- **AUC:** a 0.5-to-1 score of how well a test ranks people who get the disease above those who do not.\n- **Hazard ratio:** how many times more often an event happens in one group than another over time.\n- **Net reclassification index:** how much a new test moves people into more correct risk categories.\n- **WATCH-DM / PREVENT-HF:** existing heart-failure risk scores built from clinical data.",
+     "image": null,
+     "authors": [
+      "Seyed Reza Mirjalili",
+      "Zahra Heidari Meybodi",
+      "Koohyar Ahmadzadeh",
+      "Khashayar Farshid",
+      "Amirreza Sabhizadeh",
+      "Yalin Zheng"
+     ],
+     "pdf_url": "https://www.medrxiv.org/content/10.64898/2026.12.01.26369381v1.full.pdf"
+    },
+    {
+     "kind": "paper",
+     "title": "Review maps how AI is turning cardiac CT from anatomy pictures into risk forecasts",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13820652",
+     "source": "Communications Medicine",
+     "date": "2026-12-01",
+     "tldr": "A Nordic team traces the full AI pipeline for coronary CT, from segmentation to event prediction, and finds strong prognostic signals but little proof yet that AI-guided care improves outcomes.",
+     "summary_md": "## What happened\nResearchers from Sweden, Norway and Denmark, with Monika Colombo as corresponding author, published a review of AI for forecasting cardiovascular events from cardiac CT. It covers image acquisition, automated segmentation, extraction of imaging biomarkers and final risk prediction.\n\n## Why it matters\nCoronary CT angiography (CCTA) is now a first-line test for chest pain, and AI can pull out far more than a radiologist measures by hand: plaque volume and type, fat inflammation around arteries, and blood-flow estimates. The review argues the field is shifting from describing anatomy to predicting who will have a heart attack. For anyone building segmentation or risk models, it is a map of what has been validated and what has not.\n\n## How it works\n- **Segmentation:** coronary segmentation Dice scores typically sit around 0.85 to 0.92. But coronaries are only about 0.16% of CCTA voxels, so a high Dice can hide missed small distal branches.\n- **Validation gap:** only about 19% of published chamber-segmentation models were tested on outside data.\n- **Prognostic signals from cited studies:** in 536 patients, AI-measured plaque burden raised 10-year event prediction AUC from 0.73 to 0.82. CT-derived FFR of 0.80 or below carried a hazard ratio of about 5 in 2,566 patients. Machine learning cut CT-FFR computation from 196 seconds to 2.4 seconds.\n- **Practice change:** in the DECIDE registry, AI plaque analysis changed management in 51.3% of 972 patients.\n\n## Caveats\n- A review adds no new data; its conclusions depend on the studies it cites.\n- Many models are trained at one centre on one scanner and do worse elsewhere.\n- No public multi-vendor CCTA dataset with adjudicated outcomes exists.\n- The randomised FORECAST trial did not show clear outcome or cost benefit, and some cited studies are small.\n- Saliency-map explanations behave inconsistently on 3D CT.\n\n## Key terms\n- **CCTA:** a contrast CT scan that images the coronary arteries.\n- **Dice score:** overlap between predicted and true segmentation, from 0 (none) to 1 (perfect).\n- **CT-FFR:** a computer estimate of how much a narrowing limits blood flow, from CT images.\n- **Pericoronary fat attenuation:** a CT density measure of fat around arteries that rises with inflammation.\n- **MACE:** major adverse cardiac events, such as heart attack, stroke or cardiac death.",
+     "image": null,
+     "authors": [
+      "Vibha Gupta",
+      "Fredrik E. Fossan",
+      "Henrik P. Lind",
+      "Jesper O. Kragballe",
+      "Jonathan N. Dahl",
+      "Monika Colombo"
+     ]
+    },
+    {
+     "kind": "news",
+     "title": "AI-drafted echo reports needed as many fixes as human drafts but halved finishing time",
+     "url": "https://medicalnewstoday.com/articles/ai-may-help-cardiologists-review-echocardiogram-reports-faster",
+     "source": "Medical News Today",
+     "date": "2026-12-05",
+     "tldr": "Cardiologists made major edits to about half of AI and human preliminary echo reports alike, and AI drafts were finalised in 4.6 minutes versus 8.5 without AI.",
+     "summary_md": "## What happened\nA single-centre study presented at the American Heart Association's Scientific Sessions 2026 tested an AI model that writes preliminary echocardiogram interpretations. Cardiologists reviewed AI drafts and drafts from sonographers and cardiologists, and the team tracked how often reviewers made substantial changes and how long sign-off took.\n\n## Why it matters\nEcho reports are long, structured and time-consuming, and demand for echo keeps rising. If an AI draft is about as good as a sonographer's, it could shorten reading lists. It also shows what reviewing AI-written clinical text looks like in practice, a workflow regulators are watching closely.\n\n## Key details\n- Substantial changes were needed in 50.6% of AI drafts and 49.7% of human drafts.\n- Finalising took 4.6 minutes with an AI draft versus 8.5 minutes without AI.\n- Against a sonographer's preliminary report, though, review took 282 seconds versus 274 for the AI draft: about an 8-second difference.\n- The AI matched sonographers but did not match cardiologists' drafts.\n- AI drafts agreed more closely with historical clinical reports.\n\n## Caveats\n- It is a conference abstract, not yet peer-reviewed.\n- Edit rates measure reviewer agreement, not diagnostic accuracy, and historical reports are not a perfect reference.\n- The AI was weaker on aortic stenosis and right-heart pressure estimates, which an overall edit rate can hide.\n- One centre only; no patient outcomes were measured.\n\n## Key terms\n- **Echocardiogram (echo):** an ultrasound scan of the heart.\n- **Preliminary report:** a first-pass interpretation that a cardiologist checks and signs.\n- **Sonographer:** the technologist who performs the scan and often drafts initial measurements.\n- **Aortic stenosis:** narrowing of the aortic valve that restricts blood flow out of the heart.",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "health-mgmt",
+   "name": "AI in Healthcare Management",
+   "color": "#0ea5e9",
+   "items": [
+    {
+     "kind": "paper",
+     "title": "BC physicians say ambient AI scribes improved notes and timeliness, with hallucinations still a risk",
+     "url": "https://medinform.jmir.org/2026/1/e88801",
+     "source": "JMIR Medical Informatics",
+     "date": "2026-12-02",
+     "tldr": "Interviews with 15 doctors from a five-month, six-vendor pilot across four British Columbia health authorities mapped benefits and risks onto the six Institute of Medicine quality domains.",
+     "summary_md": "## What happened\nMaximillian Besworth and colleagues interviewed 15 physicians who took part in a 5-month pilot of ambient AI scribes in outpatient clinics and emergency departments across four British Columbia health authorities. Six third-party scribe products were tested. The team analysed the interviews against the Institute of Medicine's six domains of care quality.\n\n## Why it matters\nMost scribe studies measure minutes saved. This one asks whether scribes change the quality of care: safety, effectiveness, patient-centredness, timeliness, efficiency and equity. That framing is useful for health systems writing procurement criteria or governance policies, because it surfaces risks that time-saving numbers miss.\n\n## How it works\n- **Design:** qualitative study with semi-structured video interviews and thematic analysis.\n- **Safety:** doctors felt notes were more complete, but hallucinations recurred, mostly caught on review and most likely in multi-speaker, caregiver-reported or complex psychiatric visits.\n- **Effectiveness:** clearer notes with more explicit reasoning, sometimes prompting a second look at a diagnosis.\n- **Timeliness and efficiency:** same-day referral letters, smaller backlogs, several hours saved weekly and less after-hours work, though correcting drafts ate into gains for some.\n- **Equity:** possible help for soft-spoken or multilingual patients, but errors may fall hardest on accents and dialects unlike the training data.\n\n## Caveats\n- Only 15 volunteers, likely early enthusiasts.\n- All findings are physician perceptions; no objective quality or patient-outcome data and no patient interviews.\n- Six vendors were lumped together, so product differences are invisible.\n- Some researchers had operational roles in the pilot.\n\n## Key terms\n- **Ambient AI scribe:** software that listens to a visit and drafts the clinical note.\n- **Hallucination:** AI output that states something not said or not true.\n- **IOM six domains:** safe, effective, patient-centred, timely, efficient and equitable care.\n- **Thematic analysis:** a method for finding recurring patterns in interview text.",
+     "image": null,
+     "authors": [
+      "Maximillian Besworth",
+      "Thersa Salcedo",
+      "Erica Corber",
+      "Lynda Veeneman",
+      "Himanshu Khetarpal",
+      "Jessie Zhang"
+     ]
+    },
+    {
+     "kind": "news",
+     "title": "Kern Medical adds Oracle AI agents for notes, coding, nursing and patient flow",
+     "url": "https://stocktitan.net/news/ORCL/kern-medical-expands-relationship-with-oracle-health-to-advance-r5tof9auglki.html",
+     "source": "Oracle Health press release (via Stock Titan)",
+     "date": "2026-12-03",
+     "tldr": "A 222-bed California safety-net hospital is phasing in Oracle Health AI agents alongside command-centre tools for bed management and transfers.",
+     "summary_md": "## What happened\nKern Medical in Bakersfield, California, expanded its contract with Oracle Health. It is rolling out Oracle Health AI Agents in phases for clinical notes, coding and dictation, revenue cycle and nursing workflows. It is also adding a Command Center Dashboard, Patient Flow and Transfer Center tools, a central data platform and an AI-assisted patient portal.\n\n## Why it matters\nMost AI-agent announcements come from large academic systems. Kern Medical is a mid-sized public hospital with 222 beds and 41 clinics serving the Central Valley. Its choice shows EHR vendors now bundling documentation AI with operations tools such as bed management, so smaller hospitals may adopt agents as part of a platform rather than buying point solutions.\n\n## Key details\n- The agreement was signed in July 2026 and announced December 3.\n- Stated goals: better care coordination, bed management and system visibility, smoother transfers between facilities, and less administrative work.\n- The patient portal gives plain-language explanations of results.\n- The interim co-CIO framed the move as modernising care delivery.\n\n## Caveats\n- This is a vendor press release; it reports no time savings, accuracy figures or patient outcomes.\n- Oracle's newer EHR still lacks an announced acute-care release, so hospitals should check which platform generation each AI feature runs on.\n- Agent rollouts raise governance questions about access rights and audit trails that the release does not address.\n\n## Key terms\n- **AI agent:** software that takes multi-step actions toward a goal, not just answering one prompt.\n- **Revenue cycle:** the steps from scheduling and coding to billing and payment.\n- **Command centre:** a hub that tracks beds, staffing and patient movement in real time.\n- **Transfer centre:** the team that coordinates moving patients between hospitals.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Allegheny Health Network picks Ferrum to deploy, watch and retire imaging AI across 16 hospitals",
+     "url": "https://unite.ai/ferrum-health-to-govern-imaging-ai-across-ahns-16-hospitals",
+     "source": "Unite.AI",
+     "date": "2026-11-23",
+     "tldr": "AHN will run FDA-cleared and in-house imaging models through one platform that tracks drift, bias and return on investment for each tool.",
+     "summary_md": "## What happened\nAllegheny Health Network, part of Highmark Health, chose Ferrum Health as its enterprise imaging AI partner. The programme covers commercial FDA-cleared tools and models AHN builds itself on foundation-model technology, starting with X-ray, CT, mammography and ultrasound.\n\n## Why it matters\nHospitals are piling up imaging algorithms from many vendors, each with its own integration and little monitoring after go-live. A single layer that deploys, monitors and evaluates every model is one answer to the post-market oversight gap regulators keep pointing to. The plan to retire tools that do not pay off is also notable; most systems only add.\n\n## Key details\n- **Deploy:** a 'Model Hub' takes in FDA-cleared, open-source and home-grown models; Ferrum says go-live takes weeks.\n- **Monitor:** an 'Observability Lens' watches each model for performance drift and bias and alerts clinical leaders.\n- **Evaluate:** the same tool measures each app's clinical, operational and financial return, feeding keep-or-retire decisions.\n- An AHN neuroradiologist said the network wants full visibility into what each tool delivers.\n\n## Caveats\n- Based on the vendor's announcement; no outcome data yet.\n- The weeks-to-live timeline is a promise, not a measured result.\n- Foundation models and agents are future phases, not part of the first rollout.\n- The article was AI-generated and then edited by Unite.AI staff.\n\n## Key terms\n- **Model drift:** performance decline when real-world data changes from the training data.\n- **Foundation model:** a large model trained on broad data and adapted to many tasks.\n- **Enterprise imaging:** managing images and tools across a whole health system.\n- **Post-market monitoring:** tracking how a device performs after it is in clinical use.",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "pharma-reg",
+   "name": "Pharmaceutical Regulation",
+   "color": "#8b5cf6",
+   "items": [
+    {
+     "kind": "guidance",
+     "title": "Japan's PMDA publishes what GMP inspectors will probe when factories use AI",
+     "url": "https://www.pmda.go.jp/files/000283766.pdf",
+     "source": "PMDA (Japan)",
+     "date": "2026-11-30",
+     "tldr": "A summary from the PMDA-ATC GMP inspection seminar lists inspection focus areas for AI-enabled manufacturing, from training-data quality to camera lighting on the line.",
+     "summary_md": "## What happened\nJapan's Pharmaceuticals and Medical Devices Agency (PMDA), through its Office of Manufacturing Quality for Drugs, published a summary of discussions from its 2026 GMP inspection seminar with Asian regulators. One theme was AI in manufacturing and the draft EU/PIC/S Annex 22. The document is explicitly non-binding.\n\n## Why it matters\nGuidance tells companies what regulators want; inspection checklists show what they will actually ask on site. This is an early look at how Asian inspectors plan to audit AI used in drug manufacturing, such as camera-based visual inspection. It also signals alignment with Annex 11 and Annex 22, which helps companies building one global AI quality approach.\n\n## Key details\n- Inspect the whole AI-enabled system: data, model, surrounding software, operations and change management, not only the model.\n- Validation is not one-off: fitness for use must be kept through tuning, qualification, operation, change control and monitoring.\n- AI systems belong inside the existing GMP quality system, with risk-based inspection priorities.\n- **Before the visit:** inspectors may ask for the AI control strategy, intended use, architecture, risk assessment and human oversight plan.\n- **On the floor:** camera position and lighting, live runs, operator interventions, rejected and accepted units, and calibration.\n- **In documents and interviews:** model selection, training-data sources and quality, data integrity, drift and reject-rate trends, retraining, staff competence and explainability.\n\n## Caveats\n- It records seminar views, not official requirements or expectations.\n- It sets no numeric thresholds and does not say which model types are acceptable.\n\n## Key terms\n- **GMP:** Good Manufacturing Practice, the rules that ensure medicines are made to consistent quality.\n- **Annex 11 / Annex 22:** EU and PIC/S GMP annexes on computerised systems and, in draft, on AI.\n- **Model drift:** a drop in performance as real-world inputs change.\n- **Data integrity:** data that are complete, consistent, accurate and traceable.\n- **PIC/S:** an international scheme of cooperating GMP inspectorates.",
+     "image": null
+    },
+    {
+     "kind": "paper",
+     "title": "GSK proposes a 'control plan' to keep each pharmacovigilance AI model audit-ready",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13775430/",
+     "source": "Therapeutic Advances in Drug Safety",
+     "date": "2026-10-21",
+     "tldr": "A living document per model, covering owners, data, metrics, drift, retraining and human oversight, aims to show inspectors a company is in control of its drug-safety AI.",
+     "summary_md": "## What happened\nThree GSK authors, Michael Glaser, Rory Littlebury and Vijay Kara, published a perspective proposing a 'control plan' for every AI or machine-learning model used in pharmacovigilance. It covers classic statistical models, large language models and generative AI.\n\n## Why it matters\nDrug-safety teams increasingly use AI to triage adverse-event reports, code medical terms and spot signals. Regulators such as the EMA, and the CIOMS XIV principles, expect companies to show they can explain, monitor and correct these tools. Few companies have a standard way to document that. A single, updatable record per model is a practical answer that auditors can follow.\n\n## How it works\n- **Contents:** owners, key dates, plain-language description, version, input and output data, AI and business parameters, retraining schedule, update plans, monitored risks and human oversight.\n- **Model metrics:** accuracy, precision, recall, ROC/AUC, overfitting checks, class imbalance, drift and bias.\n- **Business metrics:** how often required data are missing, the cost of a false negative (a missed safety case), and how often reviewers override the model.\n- **Oversight:** 'human in the loop' (checks every output) or 'human on the loop' (supervises and intervenes), with escalation paths set before go-live.\n- **Limits:** acceptable variation can be set using Monte Carlo simulation or control-chart methods such as EWMA and CUSUM.\n\n## Caveats\n- It reflects one company's experience and has not been tested empirically.\n- No numeric thresholds are given; the example plan is illustrative only.\n- Rules are changing fast, so plans need regular review.\n\n## Key terms\n- **Pharmacovigilance (PV):** monitoring and assessing side effects of marketed medicines.\n- **Recall (metric):** the share of true cases a model catches.\n- **Model drift:** declining performance as incoming data change.\n- **EWMA / CUSUM:** control-chart methods that flag small, sustained shifts in a metric.\n- **CIOMS:** an international council that publishes drug-safety guidance.",
+     "image": null,
+     "authors": [
+      "Michael Glaser",
+      "Rory Littlebury",
+      "Vijay Kara"
+     ]
+    },
+    {
+     "kind": "news",
+     "title": "Pfizer's R&D chief says AI now runs through 'everything', including safety-report summaries",
+     "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+     "source": "MIT Technology Review",
+     "date": "2026-12-04",
+     "tldr": "While AI labs promise to cure diseases, established drugmakers are quietly folding AI into documents, safety work and molecule design.",
+     "summary_md": "## What happened\nMIT Technology Review's Antonio Regalado contrasted bold claims from AI-lab leaders with how big pharma is actually adopting AI. Pfizer's R&D head, Chris Boshoff, said the company uses AI for drafting documents and summarising safety reports from 140 countries in dozens of languages, as well as molecule design with its own generative model, FLOWR.\n\n## Why it matters\nFor regulatory professionals, the near-term change is not AI-invented drugs but AI inside the paperwork: submissions, safety case processing and literature reviews. Those uses fall squarely under GxP, pharmacovigilance and data-integrity rules, so they will be inspected. The piece also tempers expectations that AI will shorten development: human testing still takes about seven years.\n\n## Key details\n- Pfizer aims to double the share of promising drugs that succeed in late-stage trials.\n- Isomorphic Labs raised $5 billion in November but has no drug in human trials after five years.\n- Running a drug company also needs manufacturing, regulatory affairs and sales forces of thousands, which AI labs lack.\n\n## Caveats\n- Pfizer's claims come from one interview, with no independent metrics.\n- Few details are given on FLOWR's results.\n- The article is an opinion-leaning feature, not a study.\n\n## Key terms\n- **Safety report:** a record of a suspected side effect, sent to the company or regulator.\n- **Generative molecule design:** AI that proposes new chemical structures with desired properties.\n- **Late-stage (Phase 3) trial:** a large trial that confirms whether a drug works before approval.\n- **GxP:** the family of 'good practice' quality rules (GMP, GCP, GVP and others).",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "devices",
+   "name": "Medical Devices",
+   "color": "#10b981",
+   "items": [
+    {
+     "kind": "news",
+     "title": "Qure.ai's new lung-nodule and coronary-calcium CT clearances come with thin public evidence",
+     "url": "https://www.techtimes.com/articles/331873/20261201/qureai-wins-fda-clearance-lung-ct-ai-public-summary-reports-no-sensitivity-specificity.htm",
+     "source": "Tech Times",
+     "date": "2026-12-01",
+     "tldr": "The qCT Lung 510(k) summary reports an AUROC of 0.912 but no sensitivity or specificity, and the qCT CAC calcium-scoring clearance has no public summary at all.",
+     "summary_md": "## What happened\nAt RSNA 2026, Qure.ai announced two FDA 510(k) clearances. qCT Lung (K261517) detects and characterises lung nodules on screening CT. qCT CAC (K262558) scores coronary artery calcium on both cardiac and routine chest CT and comes with an authorised predetermined change control plan.\n\n## Why it matters\nOpportunistic calcium scoring on routine chest CT could flag heart risk in people scanned for other reasons, which is relevant to cardiovascular imaging research. The coverage also shows how little performance data the public can see for many cleared AI tools, a recurring issue for hospital buyers and for anyone comparing their own model to a commercial one.\n\n## How it works\n- **qCT Lung standalone test:** 670 low-dose CTs (462 with nodules) read by three thoracic radiologists; scan-level AUROC 0.912.\n- **Reader study:** 16 readers, 300 cases; detection score (wAFROC) rose from 0.655 unaided to 0.763 with AI.\n- Nodule size agreement: mean diameter bias -0.36 mm, but volume limits of agreement were wide (-41.7% to +79.8%).\n- The predicate was a breast tomosynthesis AI tool, despite different anatomy and modality.\n- **qCT CAC:** returns a total calcium score and one of four risk groups; cleared after a 119-day review.\n\n## Caveats\n- Neither public record gives sensitivity or specificity; qCT CAC has no public summary yet.\n- 510(k) clearance means equivalence to a predicate, not proof of patient benefit.\n- At least five chest-CT calcium tools are already cleared, and reimbursement varies by payer.\n- Figures are as reported by Tech Times, not checked against the FDA files.\n\n## Key terms\n- **510(k):** FDA clearance showing a device is substantially equivalent to an existing one.\n- **Predicate:** the already-marketed device a new one is compared against.\n- **Coronary artery calcium (CAC) score:** a CT measure of calcified plaque that predicts heart risk.\n- **AUROC:** a 0.5-to-1 measure of how well a test separates positives from negatives.\n- **PCCP:** a pre-approved plan for how a device's AI may be updated without a new submission.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "FDA's first PCCP list: 240 authorizations, and the AI share is climbing",
+     "url": "https://regulatoryiq.ai/blog/fda-pccp-authorizations-data-2026",
+     "source": "RegulatoryIQ",
+     "date": "2026-10-21",
+     "tldr": "An analysis of the FDA's new list of devices with predetermined change control plans finds cardiovascular devices lead, AI uptake is rising, and the list misses some AI plans.",
+     "summary_md": "## What happened\nOn October 20, 2026, the FDA published a list of devices authorised with a predetermined change control plan (PCCP). A RegulatoryIQ analysis of records through September 30 counted 240 authorizations since July 2023 and compared them with the FDA's list of AI-enabled devices.\n\n## Why it matters\nA PCCP lets a manufacturer pre-agree with the FDA how its AI model may be retrained or changed without a new submission. It is the main US tool for adaptive AI. Knowing which panels and pathways use PCCPs, and whether they slow review, helps teams decide whether to include one in a first submission.\n\n## Key details\n- **Pathways:** 174 510(k)s, 56 PMA supplements, 6 De Novos and 4 original PMAs.\n- **By year:** 4 (2023), 29 (2024), 104 (2025) and 103 in January to September 2026.\n- **By panel:** cardiovascular 67, radiology 52, microbiology 47.\n- About a third (62 of 190 entries through June) were AI-enabled; many others cover manufacturing, suppliers or insulin-dosing software.\n- The share of AI devices with a PCCP rose from 1.3% in 2023 to 11.6% in early 2026.\n- Median Traditional 510(k) review: 131 days with a PCCP versus 142 days without; matched comparisons differed by about one day, with a longer tail for PCCPs.\n- The list missed 12 of 73 AI PCCPs the analysts found in decision documents.\n\n## Caveats\n- This is a consultant's analysis based on its own document searches and classification.\n- FDA databases change, so later downloads may differ.\n- The list mirrors a database flag that is not always set; reading decision summaries is more reliable.\n\n## Key terms\n- **PCCP:** predetermined change control plan, a pre-authorised roadmap for future device changes.\n- **PMA:** premarket approval, the FDA's strictest pathway for high-risk devices.\n- **De Novo:** a pathway for new low-to-moderate-risk devices with no predicate.\n- **Review panel:** the FDA specialty group that leads a device's review.",
+     "image": null
+    },
+    {
+     "kind": "paper",
+     "title": "A language model predicts how severe a device recall is, but struggles on newer recalls",
+     "url": "https://arxiv.org/pdf/2606.27174",
+     "source": "arXiv",
+     "date": null,
+     "tldr": "Trained on 54,165 FDA recall records, RecallRisk-BERT caught more Class I recalls than tree models, but every model's accuracy fell sharply when tested on later years.",
+     "summary_md": "## What happened\nAli Semih Atalay and Sevgi Yigit-Sert of Ankara University built RecallRisk-BERT, a model that reads FDA recall records and predicts two things at once: the recall class (I, II or III) and the reported root cause, grouped into nine categories. They used 54,165 openFDA product-level recalls from November 2002 to October 2025.\n\n## Why it matters\nPost-market surveillance teams at manufacturers and regulators sift through large volumes of recall and complaint text. A tool that flags likely Class I recalls, the most dangerous kind, could help triage. The study is also a useful warning about evaluation: models that look excellent on a random split can fail when the future looks different from the past.\n\n## How it works\n- It fine-tunes PubMedBERT on the recall reason plus product description, combined with embeddings of product code, regulation number and specialty.\n- One shared model has two output heads, one per task, trained with class weights to handle imbalance.\n- **Random split:** severity macro-F1 0.852 versus 0.856 for LightGBM (not significantly different). For Class I, recall was 89.9% versus 84.3%, but precision was 89.7% versus 98.0%.\n- **Root cause:** LightGBM did better (0.798 vs 0.710).\n- **Chronological split (train before May 2021, test after):** severity macro-F1 dropped to 0.458, and LightGBM fell to 0.358.\n\n## Caveats\n- Inputs came from final openFDA records, not the information available at first report, so the model is not validated for real-time triage.\n- 28.8% of root causes were 'Unknown'; software-cause F1 was only 0.416.\n- Random-split scores may be inflated by related records from the same recall.\n- No calibration, external validation or expert review.\n- Preprint without peer review.\n\n## Key terms\n- **Recall class:** FDA risk level; Class I means a reasonable chance of serious harm or death.\n- **Macro-F1:** the average F1 score across classes, so rare classes count equally.\n- **openFDA:** the FDA's public data interface for device, drug and recall records.\n- **Chronological split:** testing on later data than training, to mimic real-world use.\n- **PubMedBERT:** a language model pre-trained on biomedical literature.",
+     "image": null,
+     "authors": [
+      "Ali Semih Atalay",
+      "Sevgi Yigit-Sert"
+     ],
+     "pdf_url": "https://arxiv.org/pdf/2606.27174"
+    }
+   ]
+  }
+ ]
+}
