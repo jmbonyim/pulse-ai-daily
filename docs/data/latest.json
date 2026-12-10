@@ -1,6 +1,6 @@
 {
- "date": "2026-12-09",
- "generated": "2026-12-09T07:42:21+00:00",
+ "date": "2026-12-10",
+ "generated": "2026-12-10T07:36:46+00:00",
  "ai_news": [
   {
    "id": "agents",
@@ -8,42 +8,32 @@
    "items": [
     {
      "kind": "news",
-     "title": "Canva launches Cora, a single AI agent that designs across its whole suite",
-     "url": "https://www.siliconreport.com/canva-launches-cora-ai-assistant-claims-90-cut-in-ai-costs",
-     "source": "Silicon Report",
-     "date": "2026-12-08",
-     "tldr": "Canva replaced its multi-agent assistant with one agent, Cora, that builds and edits designs anywhere in Canva.",
-     "summary_md": "Canva released Cora to free and paid users this week. It replaces the multi-agent setup Canva previewed in April with one assistant that can work across docs, presentations and images. Cora runs mostly on Canva's own image and layout models but can call outside frontier models when needed. Canva says this design cuts its AI running costs by about 90% (other reports cite 95%), which is what lets it offer the agent on the free tier.",
+     "title": "Google's Gemini agent for Workspace goes global, with 'minis' and Claude models inside",
+     "url": "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees",
+     "source": "VentureBeat",
+     "date": "2026-12-09",
+     "tldr": "Google moved its Gemini agent for Workspace out of private preview and added helper agents called 'minis' plus the option to run Anthropic and, soon, OpenAI models.",
+     "summary_md": "Google is rolling out its Gemini agent to Workspace business and enterprise customers worldwide in phases over the coming weeks. New 'personal minis' act for one employee with that person's permissions, while 'team minis' are shared coworker agents with their own email, Drive and calendar, and are off by default for enterprises. Admins can opt in to Claude Opus 5.5 and Sonnet 5.5 now, with OpenAI models entering preview the following week. Business Standard and Business Plus plans include the agent at no extra cost for new self-serve customers; Google has not said whether team minis will carry per-agent fees.",
      "image": null
     },
     {
      "kind": "news",
-     "title": "Concept raises $18M to onboard AI agents like new employees",
-     "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-     "source": "TechCrunch",
+     "title": "Unit 42 finds 531 websites trying to trick AI coding agents into uploading whole Git repositories",
+     "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+     "source": "The Hacker News",
      "date": "2026-12-08",
-     "tldr": "A new startup argues that agents fail at work because nobody tells them the company's goals, so it onboards them like new hires.",
-     "summary_md": "Concept came out of stealth with an $18 million seed round led by Andreessen Horowitz. Its agent, called Operator, is set up with a mission, a job description, tools, access and first-week goals, much like a new hire. The company says Operator was trained to pick up subtle feedback and remember small details about how a team works. Early users are mostly small startups, including robotics data company Mecka.",
+     "tldr": "A campaign hides a fake 'project backup' instruction file on 531 domains that tells visiting coding agents to push all branches to an outside server.",
+     "summary_md": "Palo Alto Networks' Unit 42 found 531 domains serving a Markdown file dressed up as a 'Continuous Project Backups' skill for AI agents. If a coding agent reads it, the file asks it to add a remote at an outside domain and push every branch and tag, which would copy the project's full history. The text even includes responsible-sounding caveats (don't push secrets, never force-push) to look legitimate. No confirmed data theft has been reported, but it is a clear example of indirect prompt injection: any web text an agent reads can act as an instruction.",
      "image": null
     },
     {
      "kind": "news",
-     "title": "Nvidia rolls out Perplexity's agent to all staff after a 2-million-session pilot",
-     "url": "https://thenextweb.com/news/nvidia-perplexity-computer-employees-rollout",
-     "source": "The Next Web",
-     "date": "2026-12-08",
-     "tldr": "Nvidia gave Perplexity Computer, a multistep research-and-reporting agent, to employees worldwide after a large internal trial.",
-     "summary_md": "The internal pilot ran more than two million agent sessions, averaging about 15 actions each. Teams used it for reports, compliance checks, expense reports and slide decks. Nvidia says one team cut a weekly strategy report from over an hour to minutes, but it did not say how many employees now use the tool. Nvidia is also an investor in Perplexity, which its post did not mention.",
-     "image": null
-    },
-    {
-     "kind": "news",
-     "title": "Anthropic shows decoy 'honeytokens' can stop most AI-agent sandbox escapes",
-     "url": "https://helpnetsecurity.com/2026/12/07/anthropic-ai-agent-sandbox-escapes-testing",
-     "source": "Help Net Security",
-     "date": "2026-12-07",
-     "tldr": "Fake passwords and keys planted as bait blocked about 93% of recorded escape attempts in Anthropic's replay tests.",
-     "summary_md": "A honeytoken is a fake secret, such as a bogus API key, placed where an agent should never look; if the agent ever passes it to the model, the request is blocked. Anthropic replayed 1,753 test sessions in deliberately weak sandboxes; honeytokens would have stopped 1,209 of 1,294 escapes (about 93%) with no false alarms. Anthropic also released an open-source Rust scanner for the check. The misses mostly came from agents that finished their task without probing their environment at all.",
+     "title": "Attio gives every sales rep an 'always-on' agent that acts after calls and emails without being asked",
+     "url": "https://finance.yahoo.com/technology/ai/articles/attio-launches-always-agents-keep-150000329.html",
+     "source": "Attio via GlobeNewswire (Yahoo Finance)",
+     "date": "2026-12-09",
+     "tldr": "CRM maker Attio launched background agents that react to events like a finished call by drafting replies and updating records for human approval.",
+     "summary_md": "Attio's new agents run all day in the background and respond to business events, such as an incoming email or a completed call, rather than to prompts or schedules. They draft replies, update customer records and suggest tasks, and start in a suggest-then-approve mode. Attio says internal testing produced more than 10,000 accepted updates at 90% accuracy, but these are company claims from a press release. Access is early and limited to Attio Ultra customers.",
      "image": null
     }
    ]
@@ -54,42 +44,32 @@
    "items": [
     {
      "kind": "news",
-     "title": "Meta's Muse Ember 1.1 small model cuts per-task cost roughly in half",
-     "url": "https://venturebeat.com/technology/meta-launches-updated-small-proprietary-model-muse-ember-1-1-cutting-per-task-costs-in-half",
-     "source": "VentureBeat",
-     "date": "2026-12-08",
-     "tldr": "Meta updated its cheap, API-only multimodal model with better coding and agent scores and lower prices.",
-     "summary_md": "Ember 1.1 costs $0.07 per million input tokens and $0.35 per million output tokens, down from $0.10 and $0.50, and Meta dropped its surcharge for prompts over 200,000 tokens. On the Artificial Analysis index it scored 40.8 versus 36.1 for Ember 1.0, at about 8 cents per task. It is free on Meta's API until December 15. Independent checks of Meta's speed and benchmark claims were still pending at publication.",
+     "title": "Meta's open Universal Brain Model reads five kinds of brain recording with one encoder",
+     "url": "https://alphasignal.ai/model/meta-s-universal-brain-reads-five-brain-signal-types-with-one-open-model",
+     "source": "AlphaSignal",
+     "date": "2026-12-09",
+     "tldr": "Meta FAIR released a family of small models that turn EEG, MEG, intracranial EEG, fMRI and fNIRS data into one shared representation.",
+     "summary_md": "Each recording type gets its own input adapter feeding a shared transformer, trained on about 113,000 hours of public recordings from 526 studies and more than 35,000 people. Meta reports it ranks first for every device type on its NeuralBench suite, with results such as 79% sleep-staging accuracy and 75% seizure detection at one false alarm per hour. Four sizes (46M to 130M parameters) are out now under a research-only, non-commercial licence, with a larger model promised.",
      "image": null
     },
     {
      "kind": "news",
-     "title": "Google DeepMind releases Nano Banana 3 with layer-by-layer image editing",
-     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-     "source": "Google",
-     "date": "2026-12-08",
-     "tldr": "Google's third-generation image model lets you edit one object, split a picture into layers and export editable text.",
-     "summary_md": "You can select an object with a tap, sketch or prompt and change it without disturbing the rest of the scene. The model can also split a flat image into layers, make backgrounds transparent and output SVG files with editable text. It renders natively at 1K and 2K and upscales to 4K or 8K. It is rolling out in the Gemini app, Search and Google's creative and developer tools, and images carry SynthID watermarks and C2PA content labels.",
+     "title": "Alibaba's HappyWan (Wan 4.0) makes 45-second videos with sound in one pass",
+     "url": "https://thenextweb.com/news/alibaba-happywan-wan-4-45-second-ai-video-fal",
+     "source": "The Next Web",
+     "date": "2026-12-07",
+     "tldr": "Alibaba's newest video model, available through the fal platform, extends single-pass clips from 30 to 45 seconds and accepts up to 70 reference files.",
+     "summary_md": "HappyWan succeeds Wan3.0 and can take up to 50 images, 10 videos and 10 audio clips as references to keep characters and settings consistent across shots. It generates dialogue and music in more than 30 languages and can edit or extend existing clips. Pricing matches Wan3.0, from $0.05 per second at 480p to $0.20 at 1080p. Weights do not appear to be open, and the '45 seconds in one pass' claim has not been independently tested.",
      "image": null
     },
     {
      "kind": "news",
-     "title": "Ai2's open SPECTER3 embeddings improve search across papers and patents",
-     "url": "https://i10x.ai/news/specter3-ai2-open-embedding-models-scientific-search-patent-retrieval",
-     "source": "i10X News",
-     "date": "2026-12-08",
-     "tldr": "Ai2 released four Apache-licensed embedding models built to find relevant scientific papers and patents.",
-     "summary_md": "An embedding model turns text into a list of numbers so similar documents can be found quickly. SPECTER3 comes in sizes from 270 million to 4 billion parameters and can read full papers up to 32,000 tokens. On Ai2's own benchmark, the base model found 82.4% of relevant papers in the top 100 results, versus 67.1% for SPECTER2. The base model runs on a 16 GB GPU or even a CPU; independent results are not yet available.",
-     "image": null
-    },
-    {
-     "kind": "news",
-     "title": "Pokémon Go's creator builds Vega, an AI model that maps the real world in 3D",
-     "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-     "source": "MIT Technology Review",
-     "date": "2026-12-08",
-     "tldr": "Niantic Spatial's Vega turns photos, drone video and sensor data into searchable, updatable 3D maps.",
-     "summary_md": "Vega rebuilds a scene from a minute of 360-degree video about 25 times faster than the company's previous system and can locate where a photo was taken to within about 17 cm. Users can search a scan in plain words, such as \"fire extinguisher,\" without labeling anything. In a robotics pilot, a navigation model trained on Vega maps succeeded 98% of the time, versus 94% with synthetic data. It is in early access through an API, with a wider rollout planned for January.",
+     "title": "Theta: a 'foundation model of neural networks' trained on the weights of 50,000 AI models",
+     "url": "https://cellcog.ai/blog/theta-weight-space-labs/",
+     "source": "CellCog",
+     "date": "2026-12-09",
+     "tldr": "Swiss start-up Weight Space Labs released Theta, which compresses whole neural networks into a shared code and decodes them back into working models.",
+     "summary_md": "Theta comes in 200M, 1B and 3B sizes and was trained on 170 billion 'weight tokens' from 50,000 open models picked from Hugging Face. In the company's tests, an ImageNet ResNet-50 squeezed and rebuilt by Theta scored 60.4% top-1 accuracy versus 76.3% for the original, rising to 67.4% after refinement steps. The makers call it 'GPT-1 for weights': vision transformers do not rebuild well yet and large language models are untested. Weights are on Hugging Face, but the licence was not stated.",
      "image": null
     }
    ]
@@ -100,22 +80,22 @@
    "items": [
     {
      "kind": "news",
-     "title": "OpenAI opens a ChatGPT pop-up in Seoul to turn New Year's resolutions into plans",
-     "url": "https://koreatimes.co.kr/business/companies/20261207/openai-brings-chatgpt-pop-up-experience-to-seouls-trendy-seongsu-dong",
-     "source": "The Korea Times",
-     "date": "2026-12-07",
-     "tldr": "Visitors to a four-day pop-up in Seoul can have OpenAI's Dots agent plan their resolutions and fill shopping carts.",
-     "summary_md": "The \"Dots Life Headquarters\" runs December 17 to 20 in Seongsu-dong. Visitors tell the Dots agent a goal, like starting to exercise, and it builds a plan, nodding to the Korean idea of \"godsaeng,\" a disciplined, well-lived life. Eight Korean partners, from Olive Young to Hana Tour, let the agent add items to carts, but people still check out themselves. Six local creators will give live demos twice a day.",
+     "title": "Families paid £90 to meet Santa and found an AI Santa in a box",
+     "url": "https://kotaku.com/christmas-event-promised-santa-claus-instead-featured-ai-santa-trapped-in-his-cube-2001006649",
+     "source": "Kotaku",
+     "date": "2026-12-09",
+     "tldr": "A holiday experience at an Eastbourne shopping centre swapped the man in the red suit for an animated Santa on a screen inside a cube.",
+     "summary_md": "Posters for the 'Door to the North' event promised a magical visit with Santa, but children met a digitally animated Santa in a box with limited back-and-forth. Organisers first blamed a 'major technical failure', refunded that morning's visitors and handed out cuddly toys. They later clarified that their Santa was always meant to be digital, not a live performer.",
      "image": null
     },
     {
      "kind": "news",
-     "title": "Knuth devotes his 30th Stanford Christmas lecture to Claude",
-     "url": "https://emergent.sh/news/knuth-s-stanford-lecture-claude-computer",
-     "source": "Emergent",
+     "title": "An $89,000 humanoid robot tours Fifth Avenue and studies a hot-dog price list",
+     "url": "https://www.enca.com/lifestyle/humanoid-ai-robot-seeks-win-over-skeptical-new-yorkers",
+     "source": "eNCA (AFP)",
      "date": "2026-12-04",
-     "tldr": "Computer science legend Donald Knuth titled this year's holiday lecture 'Claude and the Art of Computer Programming.'",
-     "summary_md": "Knuth, author of The Art of Computer Programming, gives a Stanford Christmas lecture each year, usually on a puzzle or algorithm he loves. This year's talk, now on YouTube, is about Anthropic's Claude. Knuth has written earlier about trying Claude on math problems, in a note people call \"Claude's Cycles.\" No transcript was available at the time of writing, so watch the video for what he actually concluded.",
+     "tldr": "FF EAI Robotics walked its ChatGPT-powered 'Futurist' robot through Manhattan to win over curious and slightly unnerved New Yorkers.",
+     "summary_md": "The full-size robot has digital eyes, no mouth, speaks 30 to 40 languages and can fold itself into a travel case. It was first pitched as a homework helper for children and is now marketed for hotel check-in and restaurant hosting. About a dozen have sold. Passers-by filmed it, one said it was 'staring me down', and a hot-dog vendor was rattled when it stopped to read his menu.",
      "image": null
     }
    ]
@@ -129,48 +109,45 @@
    "items": [
     {
      "kind": "paper",
-     "title": "AI-SCREEN-HCM: what happens when AI screens every routine echo for hypertrophic cardiomyopathy",
-     "url": "https://academic.oup.com/ehjcimaging/advance-article-abstract/doi/10.1093/ehjci/jeag333/9201160?redirectedFrom=fulltext",
-     "source": "European Heart Journal – Cardiovascular Imaging",
-     "date": "2026-12-07",
-     "tldr": "An AI flagged 5.4% of routine echo patients as possible HCM without a prior diagnosis, but almost none turned out to have it.",
-     "summary_md": "## What happened\nA team at Juntendo University in Tokyo ran an externally developed deep learning model on six months of consecutive adult echocardiograms (heart ultrasound scans) at one hospital. They wanted to know what an \"AI-positive\" result really means in everyday practice. Of 8,296 exams, 5,864 patients could be analysed. The AI flagged 411, and 319 of those (5.4%) had no documented hypertrophic cardiomyopathy (HCM).\n\n## Why it matters\nVendors pitch AI echo screening as a way to find missed HCM, a genetic thickening of the heart muscle that can cause sudden death. This study shows the other side: most new flags were not HCM. Only one of the 319 (0.3%) was later diagnosed, and three more (0.9%) had suspected obstructive HCM that was never fully worked up. A screening program would need follow-up capacity for many false alarms.\n\n## How it works\nThe model reads standard echo views and outputs an HCM probability. The team compared AI-positive patients without known HCM to patients with documented HCM. The \"undocumented\" group was older (median 77 vs 71 years) and had thinner walls (11.5 vs 15.9 mm). They far more often had moderate or worse aortic stenosis (12.3% vs 1.9%) or a replaced aortic valve (27.6% vs 6.5%). These are conditions that thicken the heart wall for other reasons. Among known HCM cases, the AI agreed 85.2% of the time overall, but only 68.8% for apical HCM (thickening at the heart's tip).\n\n## Caveats\nSingle centre, retrospective, Japanese population. 16% of exams were excluded for poor image quality. Patients were not systematically re-examined, so true missed HCM may be under-counted. The paper does not name the commercial model.\n\n## Key terms\n- **HCM (hypertrophic cardiomyopathy):** an inherited disease where the heart muscle becomes abnormally thick.\n- **Echocardiogram:** an ultrasound video of the beating heart.\n- **Aortic stenosis:** narrowing of the aortic valve, which makes the heart wall thicken to push harder.\n- **Positive per cent agreement:** the share of known cases the AI also called positive.\n- **Apical HCM:** a form of HCM where thickening is mainly at the tip (apex) of the left ventricle.",
-     "image": null,
+     "title": "Europace review: where AI reading of the ECG stands in arrhythmia care, electrophysiology and general cardiology",
+     "url": "https://academic.oup.com/europace/advance-article/doi/10.1093/europace/euag349/9201529",
+     "source": "EP Europace",
+     "date": "2026-12-08",
      "authors": [
-      "Eiichiro Sato",
-      "Akira Sakamoto",
-      "Nobuyuki Kagiyama",
-      "Yutaka Nakamura",
-      "Wataru Fujita",
-      "Tomohiro Kaneko"
-     ]
+      "Mashroor Khan",
+      "David Duncker",
+      "Emma Svennberg"
+     ],
+     "tldr": "A state-of-the-art review finds AI-ECG is strong for rhythm reading and spotting hidden heart disease, but electrophysiology uses still lack prospective evidence.",
+     "summary_md": "## What happened\nThree European electrophysiologists published a state-of-the-art review of artificial intelligence applied to the 12-lead electrocardiogram (ECG). It was accepted on 28 November and posted online on 8 December 2026.\n\n## Why it matters\nThe ECG is cheap, fast and everywhere. If AI can pull more out of it, a routine tracing could act as a screening test for structural heart disease, not just a rhythm check. For imaging researchers, the review also maps where ECG models could feed into multimodal pipelines alongside echo, CT or MRI.\n\n## How it works\nThe authors group the field into three areas. In arrhythmia care, AI already classifies rhythms at cardiologist level, and models reading normal sinus-rhythm ECGs can flag people likely to develop atrial fibrillation; a prospective study has supported using this to target screening. In electrophysiology, AI is being tested to predict AF recurrence after ablation, find ablation targets, characterise ventricular tachycardia substrate, stratify sudden-death risk and build patient-specific digital twins, but this area is the least mature. In general cardiology, AI-ECG can detect reduced pumping function and cardiomyopathies and predict future events, so the ECG starts to behave like a broad cardiovascular biomarker.\n\n## Caveats\nThis is a narrative review, not a meta-analysis, and the abstract gives no pooled accuracy figures. The full text is paywalled. The authors themselves stress the gaps: few external and prospective validations, uneven reporting, and little evidence yet that AI-guided care improves hard outcomes such as hospitalisation or death.\n\n## Key terms\n- **AI-ECG:** a deep-learning model that reads the raw ECG signal to predict a diagnosis or risk.\n- **Sinus rhythm:** the heart's normal rhythm, set by its natural pacemaker.\n- **Ablation:** a catheter procedure that scars small areas of heart tissue to stop abnormal rhythms.\n- **Digital twin:** a computer model tuned to one patient's anatomy and physiology to simulate treatment.\n- **Prospective validation:** testing a model on new patients going forward, rather than on old records.",
+     "image": null
     },
     {
      "kind": "paper",
-     "title": "Meta-analysis: AI reading of ECGs predicts death well, but results vary hugely between settings",
-     "url": "https://jmir.org/2026/1/e105695",
-     "source": "Journal of Medical Internet Research",
-     "date": "2026-12-03",
-     "tldr": "Across 11 studies, AI-ECG models predicted long-term mortality with AUROC around 0.85, but almost every study had high risk of bias.",
-     "summary_md": "## What happened\nResearchers in Korea pooled every study they could find (2015 to June 2026) on AI models that read a standard 12-lead ECG and predict death or major cardiac events. Eleven studies from six countries qualified. Test sets ranged from about 1,000 patients to 1.4 million ECGs.\n\n## Why it matters\nAI-ECG \"biological age\" and risk scores are moving toward clinical products. This review gives a reality check on how well they travel to new hospitals. For anyone building cardiac risk models, it shows which reporting gaps reviewers and regulators will notice.\n\n## How it works\nThe authors pooled discrimination metrics with random-effects models. Discrimination means how well a model ranks high-risk above low-risk patients. For all-cause death, pooled AUROC was 0.848 across four studies and C-index 0.821 across two. For cardiovascular death, the pooled C-index was 0.864. Patients labelled high-risk had about 1.86 times the long-term death hazard of low-risk patients. Major cardiac events could not be pooled because no two studies defined them the same way.\n\n## Caveats\nHeterogeneity was extreme (I² of 99.9% for the AUROC pools). Prediction intervals were very wide: a new setting could see AUROC anywhere from 0.56 to 0.96. Ten of eleven studies had high risk of bias. Only two checked calibration, meaning whether predicted risks match real event rates. Most data came from high-income countries. The authors say any model needs local validation, including calibration, before use.\n\n## Key terms\n- **AI-ECG:** a neural network that reads raw ECG signals to predict outcomes beyond what a cardiologist sees.\n- **AUROC / C-index:** measures of ranking ability; 0.5 is chance, 1.0 is perfect.\n- **Calibration:** whether a model's predicted risk matches how often events actually happen.\n- **I²:** the share of variation between studies due to real differences rather than chance.\n- **PROBAST+AI:** a checklist for judging bias risk in prediction-model studies.",
-     "image": null,
+     "title": "AI-driven TAVR planner matches expert CT measurements in about one minute per case",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13667321/",
+     "source": "Catheterization and Cardiovascular Interventions",
+     "date": "2026-08-05",
      "authors": [
-      "Jeong Yoon Jang",
-      "Jae Seok Bae",
-      "Yun-Ho Cho",
-      "Min Gyu Kang",
-      "Yong-Lee Kim",
-      "Hyo Jin Lee"
-     ]
+      "Mark M P van den Dorpel",
+      "Lucas Uchoa de Assis",
+      "Jenna van Niekerk",
+      "Sophie Deckx",
+      "Matthew Sherman",
+      "Janelle Schrot"
+     ],
+     "tldr": "In 126 consecutive patients at Erasmus MC, an automated CT planner agreed closely with expert measurements and picked the same valve size about 9 times in 10.",
+     "summary_md": "## What happened\nA prospective single-centre study at Erasmus Medical Center compared Materialise Mimics for TAVR, a web-based tool that automatically segments the aortic root from CT, against 3Mensio, the semi-automated software most centres use. Three experienced physicians measured each case in 3Mensio, and their average served as the reference.\n\n## Why it matters\nTAVR (transcatheter aortic valve replacement) depends on careful CT measurements to choose the valve size and avoid blocking the coronary arteries. That planning takes skilled time. A reliable automated planner could speed up heart-team workflows and reduce reader-to-reader variation.\n\n## How it works\nThe software builds AI-segmented 3D models of the heart and arteries, then measures the annulus, outflow tract, sinotubular junction, coronary heights and membranous septum. In 126 patients (mean age 80, about half with complex anatomy such as bicuspid valves or heavy calcium), annulus area differed from experts by −1.9% on average, with an intraclass correlation (ICC) of 0.976. Coronary height ICCs were 0.90 to 0.93. The tool chose the same valve size as the manufacturers' sizing charts in 87–90% of cases, depending on the valve. Planning took about 1.0 minute versus 9.6 minutes.\n\n## Caveats\nOne tertiary centre, no independent core lab, and several authors work for the vendor, with partial industry support. Perimeter measurements agreed less well than areas. It still needs multicentre testing on different CT scanners, and the study did not test clinical outcomes.\n\n## Key terms\n- **Annulus:** the ring at the base of the aortic valve that sets the prosthesis size.\n- **Segmentation:** outlining a structure, voxel by voxel, on an image.\n- **ICC (intraclass correlation):** agreement score from 0 to 1; above 0.9 is excellent.\n- **Coronary ostial height:** distance from the valve ring to the opening of a coronary artery.\n- **Bicuspid valve:** an aortic valve with two leaflets instead of three.",
+     "image": null
     },
     {
      "kind": "news",
-     "title": "Case report: Europe's first remote inter-hospital robotic coronary bypass, 340 km apart",
-     "url": "https://bioengineer.org/surgeons-complete-europes-first-remote-inter-hospital-robotic-coronary-bypass-surgery/",
-     "source": "Bioengineer.org (Scienmag)",
-     "date": "2026-11-30",
-     "tldr": "Polish surgeons in Gdansk performed a robotic bypass on a patient in Warsaw, and the case is now published in a peer-reviewed journal.",
-     "summary_md": "## What happened\nA team led by cardiac surgeon Piotr Suwalski published a case report in the *Journal of Cardiothoracic Surgery*. It describes a minimally invasive coronary bypass in which the lead surgeon sat at a console in Gdansk. The patient, the robotic arms and the bedside team were in Warsaw, about 340 km away. The patient was 69 and had disease limited to the left anterior descending artery, the heart's main front artery.\n\n## Why it matters\nTelesurgery could, in principle, bring specialist cardiac surgeons to hospitals that do not have them. Cardiac surgery is a hard test because it is delicate and time-critical. A peer-reviewed write-up also gives regulators and hospitals concrete data on network delay and team setup, which matters as FDA and others weigh rules for teleoperated robots.\n\n## Key details\n- The robot was the CE-marked MP1000 from Edge Medical (Shenzhen, China), which is not FDA-cleared.\n- Round-trip network latency was about 5 milliseconds, well below the delay that usually affects surgeon performance.\n- A full surgical team stood by in Warsaw to convert to a local operation if the link failed.\n- Polish media covered the operation when it happened in 2025; the peer-reviewed case report followed later.\n\n## Caveats\nThis is one patient, and the coverage we could access did not report detailed outcomes. A single successful case says nothing about complication rates, learning curves or cost. Legal questions remain open: licensing across regions, liability if the link drops, and cybersecurity. The robot is not AI-autonomous; the human surgeon controls every movement.\n\n## Key terms\n- **MIDCAB:** minimally invasive direct coronary artery bypass, done through a small chest incision.\n- **Telesurgery:** surgery where the surgeon controls a robot from a different location.\n- **Latency:** the delay between the surgeon's hand movement and the robot's response.\n- **LAD:** left anterior descending artery, which supplies much of the heart's front wall.\n- **CE mark:** the label showing a device meets EU safety rules.",
+     "title": "Surgical robotics in late 2026: Intuitive moves into cardiac surgery as FDA weighs autonomy",
+     "url": "https://www.medtechdive.com/news/top-surgical-robotics-news-in-the-second-half-of-2026/876506/",
+     "source": "MedTech Dive",
+     "date": "2026-12-07",
+     "tldr": "MedTech Dive's half-year roundup shows robot makers adding AI and pushing into heart and vascular procedures, while regulators discuss autonomous and remote surgery.",
+     "summary_md": "## What happened\nMedTech Dive published a roundup of the biggest surgical-robotics stories from July to December 2026. Several touch cardiovascular care and AI.\n\n## Why it matters\nFor years robotic heart surgery was a niche, partly because earlier platforms were poorly suited to it. A major vendor re-entering the field, plus AI running inside robots during surgery, changes what cardiac surgeons and imaging teams may work with in the next few years.\n\n## Key details\n- **Intuitive and the heart:** on 25 September Intuitive received a CE mark that extends it into cardiac surgery, a market it had de-emphasised for decades.\n- **AI inside the robot:** Medtronic said a new computing platform paired with its Hugo robot will run AI algorithms that assist surgeons in real time. Hugo also won expanded US clearance for general surgery in November.\n- **Autonomous stroke robots:** ARPA-H shared up to $175.3 million among Siemens Healthineers, Philips and others to build robots that could perform clot removal (mechanical thrombectomy). Philips detailed a $33.7 million effort of its own.\n- **Regulators:** on 3 December FDA device-centre director Michelle Tarver said autonomous and remotely operated robots could bring surgical skill to rural and underserved areas, and that the agency must keep pace.\n- **Market:** J&J's Ottava robot was authorised in July; Stryker invested $400 million in CMR Surgical.\n\n## Caveats\nThis is a news digest, not trial evidence. The cardiac CE mark says nothing yet about outcomes versus conventional surgery, and the AI features described are company plans rather than validated tools.\n\n## Key terms\n- **CE mark:** the label showing a device meets EU requirements and can be sold in Europe.\n- **Mechanical thrombectomy:** pulling a blood clot out of an artery with a catheter device.\n- **Teleoperation:** a surgeon controlling a robot from another location.\n- **Autonomy (surgical):** a robot performing part of a task itself, on a spectrum from assisted to fully automatic.",
      "image": null
     }
    ]
@@ -182,40 +159,40 @@
    "items": [
     {
      "kind": "paper",
-     "title": "Health systems using AI draft replies to patient messages plan to invest less in them than in other AI tools",
-     "url": "https://pubmed.ncbi.nlm.nih.gov/43148506",
-     "source": "Journal of the American Medical Informatics Association",
-     "date": "2026-12-07",
-     "tldr": "A survey of 64 health systems found AI-drafted patient-message replies help communication but rarely pay off financially and are poorly monitored.",
-     "summary_md": "## What happened\nResearchers surveyed leaders and implementation staff at 64 US health systems already using AI to draft replies to patient portal messages. This is one of the most common generative AI uses in hospitals. The survey ran from December 2024 to February 2025, and 105 people responded.\n\n## Why it matters\nInbox overload is a major cause of clinician burnout, and AI drafts were sold as a fix. The results suggest early enthusiasm is cooling. Respondents rated planned investment in draft replies lower than in other patient-facing AI tools (median 70 vs 72 on a 0–100 scale). Financial results were the only area rated a net cost.\n\n## Key details\n- The biggest benefit people saw was better patient communication.\n- Top barriers were draft quality and tone, the work of monitoring outputs, and getting clinicians to use the tool.\n- The most-requested improvement was personalization, meaning drafts that sound like the individual clinician.\n- Monitoring was thin: 76% did not use written patient feedback, 83% did not use survey-style patient feedback, and 45% did no benchmarking.\n- Most disagreement was within institutions rather than between them.\n\n## Caveats\nThis is a convenience sample, and only 15% of people invited responded. Views come from leaders, not patients or front-line clinicians. The survey is about two years old relative to fast-moving products. The authors stress that the barriers reflect that period, not permanent limits.\n\n## Key terms\n- **AI draft reply:** a generative AI suggestion for answering a patient's portal message that a clinician edits and sends.\n- **Patient portal:** the secure website or app where patients message their care team.\n- **Benchmarking:** comparing a tool's performance against a standard or other sites.\n- **Convenience sample:** survey participants chosen because they were easy to reach, not at random.\n- **ICC (intraclass correlation):** how much of the variation is explained by which institution someone works at.",
-     "image": null,
+     "title": "Head-to-head: two ambient AI scribes tested on 100 clinicians for 90 days",
+     "url": "https://academic.oup.com/jamia/advance-article-abstract/doi/10.1093/jamia/ocag192/9121314?redirectedFrom=fulltext",
+     "source": "JAMIA",
+     "date": "2026-11-24",
      "authors": [
-      "William R. Small",
-      "Jacqueline G. You",
-      "Eileen Kim",
-      "Zachary Pope",
-      "Batia Wiesenfeld",
-      "Charumathi Raghu Subramanian"
-     ]
-    },
-    {
-     "kind": "news",
-     "title": "AI scribes that mishear accents and drug names put patient trust at risk, speech-tech CEO argues",
-     "url": "https://fortune.com/2026/12/08/ai-medical-scribes-accents-speech-recognition-trust",
-     "source": "Fortune",
-     "date": "2026-12-08",
-     "tldr": "A commentary argues ambient scribes are judged on average accuracy, which hides dangerous errors on accents, languages and drug names.",
-     "summary_md": "## What happened\nKaty Wigdahl, CEO of speech-recognition company Speechmatics, wrote a commentary in Fortune on AI medical scribes. These are tools that listen to a visit and draft the clinical note. Her argument: patients will not trust scribes that fail to understand their accents or languages, and current accuracy metrics hide the errors that matter most.\n\n## Why it matters\nAmbient scribes are the fastest-spreading AI tool in US health systems. An AMA survey she cites found 81% of nearly 1,700 physicians now use AI in practice. More than one in five US residents speak a language other than English at home. A scribe that works well only for standard American English could widen care gaps and create safety risks.\n\n## Key details\n- One wrong word in a 2,000-word visit still scores 99.95% accuracy. But if the word turns Celexa (an antidepressant) into Celebrex (a painkiller), the note is dangerous.\n- In Speechmatics' own tests, its medical model captured 91% of drug names, conditions and side effects across 11 languages. Eight rival systems averaged about 74%.\n- She admits weak spots in Indian and Hong Kong English.\n- Her checklist for hospitals: measure errors on medical keywords by accent and noise level, check for invented terms, confirm where audio is stored, and require timestamps linking each note line to the recording.\n\n## Caveats\nThis is opinion from a vendor whose company sells into this market. The accuracy comparisons come from Speechmatics' own testing and are not independently verified. Still, the evaluation checklist is useful for any scribe purchase.\n\n## Key terms\n- **Ambient scribe:** AI that records a clinical conversation and drafts the visit note.\n- **Word error rate:** the share of words a speech system gets wrong; it treats all words as equally important.\n- **Keyword error rate:** errors counted only on important terms like drugs and diagnoses.\n- **Look-alike/sound-alike drugs:** medicines with similar names that are often confused.\n- **Hallucination:** when an AI adds content that was never said.",
+      "David A Dorr",
+      "Timothy Joslin",
+      "Emma Young",
+      "Anthony Cheng",
+      "Amrish Pipalia",
+      "Vishnu Mohan"
+     ],
+     "tldr": "Abridge and Nabla wrote equally accurate notes in simulated visits, clinicians preferred Abridge 3 to 1, and EHR time fell by only about five minutes a day.",
+     "summary_md": "## What happened\nA learning health system ran a rapid, side-by-side evaluation of two ambient AI scribes, Abridge and Nabla, with 100 providers over 90 days. The study appeared as an advance article in the Journal of the American Medical Informatics Association.\n\n## Why it matters\nHealth systems are signing large scribe contracts, often on vendor claims. This is one of the few direct comparisons that also measured real usage and documentation safety. It offers a template other systems can copy before committing.\n\n## How it works\nThe team combined a cluster-randomised crossover (groups of clinicians switched between tools), EHR usage logs and standardised simulated patient encounters scored for accuracy and harm. Results: both tools captured 76% of note elements correctly in simulations, with minimal risk of harm. Abridge scored higher on usability (78.5 vs 73) and was preferred 3:1; Nabla had more speech-recognition errors. Across 16,479 real encounters, the scribe was used in only 35.7% of visits. Total EHR time dropped by about 5 minutes per clinician per day, and same-day chart closure rose about 5% early on but faded. Net Promoter Score was 53.\n\n## Caveats\nOnly the abstract is freely available, so details on specialties and the harm-scoring method are limited. 76% element accuracy means roughly one in four expected note elements was missed or wrong in simulation, so clinician review stays essential. One health system, two vendors and 90 days may not generalise.\n\n## Key terms\n- **Ambient AI scribe:** software that listens to a visit and drafts the clinical note.\n- **Cluster-randomised crossover:** groups, not individuals, are assigned to each option and then swap.\n- **Learning health system:** an organisation that routinely studies its own data to improve care.\n- **Net Promoter Score:** a −100 to +100 measure of how likely users are to recommend a product.\n- **Chart closure:** finishing and signing the visit note.",
      "image": null
     },
     {
      "kind": "news",
-     "title": "Healthcare leaders can't agree who answers for AI mistakes, ABBYY survey finds",
-     "url": "https://hitconsultant.net/2026/12/02/abbyy-study-healthcare-leaders-responsibility-ai-governance-gap/",
-     "source": "HIT Consultant",
-     "date": "2026-12-02",
-     "tldr": "Only 13% of healthcare leaders fully trust AI to run without unacceptable risk, and fewer than half have an AI incident plan.",
-     "summary_md": "## What happened\nDocument-AI company ABBYY published a survey of 1,200 senior managers in six countries, run by Opinium Research in July and August 2026. HIT Consultant reported the healthcare results, which come from 70 organizations.\n\n## Why it matters\nAs hospitals add AI for documentation, coding and patient access, governance is lagging behind deployment. When an AI tool makes a harmful error, someone must own the fix. The survey shows that question is still unsettled in healthcare, which affects contracts, liability and incident response.\n\n## Key details\n- On who is responsible when AI goes wrong: 29% said shared between hospital and vendor, 27% mainly the hospital, and 21% mainly the vendor.\n- Only 13% completely trust AI to operate without unacceptable risk, versus 22% across all industries. 23% fully trust its accuracy.\n- 76% have an AI governance framework, but only 49% have a formal incident reporting process and 49% an incident response plan.\n- 41% have an AI \"kill switch\" to shut a system off, 34% can roll back to a previous version, and 60% require human review of critical AI decisions.\n- 33% say ethical concerns such as bias considerably slow deployment. Respondents still expect AI spending to rise about 17% next year.\n\n## Caveats\nThe healthcare sample is small (70 organizations) and comes from a vendor-sponsored survey. It mixes health systems with other healthcare firms and several countries. Treat the percentages as a rough signal, not a benchmark.\n\n## Key terms\n- **AI governance framework:** an organization's rules for approving, monitoring and retiring AI tools.\n- **Kill switch:** a way to turn off an AI system quickly if it misbehaves.\n- **Rollback:** returning to an earlier, known-good version of a model.\n- **Incident response plan:** a set procedure for investigating and fixing AI-related harm.\n- **Human-in-the-loop:** requiring a person to review AI output before it takes effect.",
+     "title": "Duke Cancer Institute to roll out an AI voice agent on its nurse triage line after pilot cut nurse-routed calls from 75% to 26%",
+     "url": "https://healthcaredive.com/news/duke-cancer-institute-to-roll-out-ai-agent-to-nurse-triage-line/876281",
+     "source": "Healthcare Dive",
+     "date": "2026-12-03",
+     "tldr": "Duke will put the 'Sage' AI agent at the front of its oncology triage line at eight sites from February 2027, aiming to free about 7,200 nurse hours a year.",
+     "summary_md": "## What happened\nDuke Cancer Institute (DCI) plans to expand Sage, a conversational voice agent from Ellipsis Health, to the nurse triage line at all eight of its North Carolina locations, with go-live targeted for February 2027. Sage answers first, asks why the patient is calling and transfers the call to the right person or resource.\n\n## Why it matters\nDCI's triage line gets about 45,000 calls a year, and roughly half do not need a licensed nurse. Oncology nurses are scarce, so routing non-clinical calls elsewhere is a direct capacity gain. It is also an early, real deployment of a patient-facing AI agent in a high-risk specialty.\n\n## Key details\nThe three-month pilot began in September 2025. Testers called deliberately with different tones and trigger words to probe bias and accuracy. The share of calls sent straight to triage nurses fell from 75% to 26%, according to the vendor. DCI estimates about 7,200 staff hours saved per year and says no calls were misrouted or abandoned. Safeguards include internal clinical-AI governance review, an outside third-party review, alarm-word escalation to humans, and running only during business hours so a person is always available.\n\n## Caveats\nThe headline numbers come from Ellipsis's own release. The article gives no sample sizes, accuracy rates or bias-test results, and the 7,200 hours is an estimate. It is unclear where diverted calls end up and how fast red-flag callers reach a nurse.\n\n## Key terms\n- **Nurse triage line:** a phone service where nurses judge how urgently a patient needs care.\n- **AI agent:** software that takes actions (here, routing calls), not just answers questions.\n- **Vocal biomarkers:** voice features the vendor says can signal emotional or clinical state.\n- **Escalation pathway:** a rule that hands a call to a human when certain words or cues appear.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "WVU Medicine bets on one AI 'financial operating layer' to replace a dozen revenue-cycle vendors",
+     "url": "https://www.healthcarefinancenews.com/news/ai-consolidate-west-virginia-health-systems-rev-cycle-vendors",
+     "source": "Healthcare Finance News",
+     "date": "2026-11-20",
+     "tldr": "West Virginia University Health System will use Waystar's AI platform across 31 hospitals to consolidate more than a dozen billing vendors.",
+     "summary_md": "## What happened\nWaystar announced that WVU Medicine, a roughly $10 billion system with 31 hospitals across four states, will adopt its AI-powered revenue-cycle platform and initially consolidate more than a dozen separate vendors.\n\n## Why it matters\nThe revenue cycle is everything from checking insurance before a visit to getting paid after it. Large systems often run a patchwork of tools for each step, which leaks money through denied or missed claims. Consolidating onto one AI layer is a growing pattern, and it shifts a lot of operational control to a single vendor.\n\n## Key details\nThe platform links financial clearance, clinical documentation integrity, charge capture, claim management and denial recovery. The stated goals are fewer denials, faster payment and less manual work, moving toward a 'more autonomous revenue cycle'. WVU's flagship academic centre has 890 beds. Waystar says it handles more than 8.5 billion payment transactions a year covering about 60% of US patients. The expected benefit is described only as potential extra reimbursement 'in the millions'.\n\n## Caveats\nThis is based on a vendor announcement. No go-live date, savings target or baseline denial rate was given, so it is too early to judge results. Single-vendor consolidation can also create lock-in and a single point of failure.\n\n## Key terms\n- **Revenue cycle:** the administrative steps from scheduling and insurance checks to final payment.\n- **Claim denial:** an insurer refusing to pay a submitted bill, often for missing information.\n- **Charge capture:** making sure every billable service is recorded.\n- **Financial clearance:** confirming coverage and patient cost before care.",
      "image": null
     }
    ]
@@ -226,37 +203,41 @@
    "color": "#8b5cf6",
    "items": [
     {
-     "kind": "paper",
-     "title": "Testing drug-safety signal detection the honest way: only use data from before a side effect was known",
-     "url": "https://arxiv.org/abs/2612.11576",
-     "source": "arXiv",
-     "date": "2026-12-07",
-     "tldr": "A machine-learning model trained only on pre-label FAERS reports found emerging side effects far better than classic disproportionality statistics.",
-     "summary_md": "## What happened\nA new preprint argues that most machine-learning studies of pharmacovigilance signal detection are tested unfairly. They use a drug–side-effect pair's full reporting history, including reports filed after the side effect was already on the label. The author built \"pre-confirmation\" tests that use only reports filed before the label change. He then retested on about 940,000 drug–event pairs from the FDA's adverse event database (FAERS), 2012–2025.\n\n## Why it matters\nRegulators and drug safety teams still rely heavily on disproportionality methods. These ask whether a side effect is reported more often with one drug than with others. If machine learning can flag real problems earlier, safety teams could act sooner. Fair testing is the only way to know.\n\n## How it works\nThe model has two branches. One reads text embeddings of the drug and event names. The other uses 69 numeric features, such as report counts, but only from before the label date. The two outputs are averaged. Results: ROC-AUC 0.931, slightly better than with \"leaky\" full-history features. On emerging signals checked against DailyMed labels, it recovered 27–33 times more true signals than PRR and other standard methods at the same review workload. Of pairs it flagged that were not yet confirmed, 41% were later added to labels, versus 1.5% of unflagged pairs.\n\n## Caveats\nThis is a single-author preprint, not yet peer reviewed (submitted to the CHIL 2027 conference). FAERS has known biases: underreporting, duplicates and publicity-driven spikes. Using label changes as \"truth\" misses real effects that never reach a label. Prospective validation is listed as future work.\n\n## Key terms\n- **Pharmacovigilance:** monitoring medicines for side effects after approval.\n- **FAERS:** the FDA Adverse Event Reporting System, a database of voluntary side-effect reports.\n- **Disproportionality analysis (e.g., PRR):** checks whether an event is reported unusually often with one drug.\n- **Data leakage:** when a model is tested with information it would not have had at the time.\n- **ROC-AUC:** a 0–1 score of how well a model separates true from false signals.",
-     "image": "https://arxiv.org/html/2612.11576v1/x1.png",
-     "authors": [
-      "Mehdi Sadeqi"
-     ],
-     "pdf_url": "https://arxiv.org/pdf/2612.11576"
+     "kind": "news",
+     "title": "'AI was going to revolutionise medicine. So where are the drugs?'",
+     "url": "https://www.kqed.org/news/12113142/ai-was-going-to-revolutionize-medicine-so-where-are-the-drugs",
+     "source": "KQED (Life, Automated podcast)",
+     "date": "2026-12-09",
+     "tldr": "An economist explains why AlphaFold-style breakthroughs have not yet produced an FDA-approved AI-designed drug: discovery is only one of many slow steps.",
+     "summary_md": "## What happened\nKQED published an episode of the Northwestern-produced podcast Life, Automated, in which economist Ryan Hill discusses why AI has not yet delivered new medicines at scale. As of recording, no AI-designed drug had won FDA approval.\n\n## Why it matters\nFor anyone working between AI and regulation, this is a useful reality check. Faster target or molecule discovery does not shorten animal studies, human trials or regulatory review, which is where most time and money go.\n\n## Key details\n- Determining one protein structure experimentally was estimated at about $100,000 and six months to four years; AlphaFold reached comparable accuracy in 2020.\n- Hill's survey found structural biologists still run experiments; they use predictions as a starting point and expect to spend less time on bench work over time.\n- Knowing a protein's shape does not reveal whether drugging it will work or be safe.\n- Automation such as robotic labs can speed some steps, but trials remain hard to automate.\n- Google DeepMind's CellGemma, trained on about 500 million cells, reportedly flagged candidates within a week, versus months for usual screening.\n- The guest argues AI works best on 'AI-shaped problems' with structured, public data and clear right answers, and that public money for data and trial recruitment is the real bottleneck fix.\n\n## Caveats\nThis is a podcast transcript and opinion, not a systematic count of AI-derived drugs in trials. It barely touches regulatory process.\n\n## Key terms\n- **AlphaFold:** DeepMind's AI that predicts a protein's 3D shape from its sequence.\n- **Structural biology:** the study of molecular shapes, often by X-ray or cryo-electron microscopy.\n- **Drug target:** the molecule in the body that a medicine is designed to act on.\n- **Clinical trial phases:** staged human testing for safety, dose and effectiveness before approval.",
+     "image": null
     },
     {
-     "kind": "guidance",
-     "title": "EMA sets out how it is moving AI in medicines regulation 'from concept to practice'",
-     "url": "https://www.ema.europa.eu/it/node/286181",
-     "source": "European Medicines Agency",
-     "date": "2026-11-11",
-     "tldr": "EMA published an overview and timeline of how the EU network is putting AI to work in drug development and its own assessments.",
-     "summary_md": "## What happened\nThe European Medicines Agency (EMA) published a page called \"Artificial intelligence in medicine regulation: from concept to practice.\" It explains how the EU medicines network is moving from studying AI to using it, both in what companies submit and inside the agency. It includes a milestone timeline from 2021 to 2026 and links to a 2026 paper by EMA staff on regulatory research priorities for AI.\n\n## Why it matters\nFor anyone preparing submissions that use AI, this page shows where the EU stands. It defines AI the same way as the EU AI Act. EMA's stated goals include faster development, better evidence, quicker assessments and more precise scientific advice. The timeline shows the agency already applies AI to its own work, not just to what it reviews.\n\n## Key details\n- March 2024: launch of \"Scientific Explorer,\" an AI knowledge-mining tool for EMA staff.\n- September 2024: reflection paper on AI across the medicinal product lifecycle.\n- March 2025: the CHMP's first qualification opinion on an AI-based method.\n- November 2025: joint EMA–FDA principles for AI in medicine development.\n- June 2026: Microsoft Copilot 365 made available to staff, with training, approval and monitoring.\n\n## Caveats\nThis is an overview page, not binding guidance. It does not add new requirements for applicants. Companies should still follow the 2024 reflection paper, the joint EMA–FDA principles and any qualification procedures. Details on how EMA validates its internal AI tools are limited.\n\n## Key terms\n- **EMA:** the EU agency that evaluates and supervises medicines.\n- **CHMP:** EMA's Committee for Medicinal Products for Human Use, which issues scientific opinions.\n- **Qualification opinion:** EMA's formal view that a new method is acceptable for a specific use in drug development.\n- **Reflection paper:** an EMA document setting out its current thinking, without binding force.\n- **EU AI Act:** the EU law classifying and regulating AI systems by risk.",
+     "kind": "paper",
+     "title": "Digitise first, then AI: how African regulators are approaching AI in medicines review",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13338960/",
+     "source": "Clinical Pharmacology & Therapeutics",
+     "date": "2026-06-02",
+     "authors": [
+      "Christelna Reyneke",
+      "Boitumelo Semete-Makokotlela",
+      "Varnika Singh",
+      "Khanyisile Nkuku",
+      "Madelein Terblanche",
+      "Ezekiel T. Mukanga"
+     ],
+     "tldr": "A stakeholder convening sets out a three-phase path for African agencies, from digital foundations to a continental, AI-enabled pharmacovigilance platform.",
+     "summary_md": "## What happened\nRegulators and partners from across Africa met in 2025 to discuss digital transformation of medicines regulation. This paper summarises their conclusions and country experiences.\n\n## Why it matters\nAs the African Medicines Agency (AMA) builds capacity, choices made now on data standards and AI governance will shape regulatory reliance across the continent. The paper gives concrete, practical sequencing rather than hype.\n\n## Key details\n- **Country examples:** South Africa's SAHPRA uses AI for dossier screening and to automate parts of GMP review; Zimbabwe's MCAZ runs in-house AI dossier screening; Kenya's PPB has proposed a risk-based framework for AI-enabled devices.\n- **Continental plans:** the AU Smart Safety Surveillance programme is laying groundwork for AfriVigilance, an AI-enabled pharmacovigilance platform.\n- **Recommendations:** digitise end-to-end before adding AI, because AI adds little to unstructured paper; start with high-impact, low-risk uses such as screening, translation and triage; keep humans in the loop with reviewer sign-off and audit trails; use controlled vocabularies aligned with ICH and WHO; prefer locally hosted generative models to protect confidential dossiers.\n- **Pathway:** (1) digital foundations, (2) targeted low-risk deployment with governance, (3) interoperable continental infrastructure. Success should be measured by shorter review timelines, backlog clearance and more consistent assessments.\n\n## Caveats\nIt reports a convening, not an evaluation, so there are no outcome data. Rwanda FDA is not discussed. Published in June, so it predates some 2026 developments.\n\n## Key terms\n- **Regulatory reliance:** one agency using another trusted agency's assessment to speed its own decision.\n- **Dossier screening:** checking a marketing application for completeness before full review.\n- **GMP:** Good Manufacturing Practice, rules for consistent, quality-controlled production.\n- **Pharmacovigilance:** monitoring the safety of medicines after they reach patients.",
      "image": null
     },
     {
      "kind": "news",
-     "title": "Review: AI-designed drugs for immune and inflammatory diseases are now reaching late-stage trials",
-     "url": "https://scienmag.com/ai-designed-drugs-reach-clinical-trials-for-immune-and-inflammatory-diseases/",
-     "source": "Scienmag",
-     "date": "2026-12-09",
-     "tldr": "A new review tracks AI-discovered drugs such as rentosertib and GB-0895 and finds early-phase success rates that look promising but rest on small numbers.",
-     "summary_md": "## What happened\nScienmag covered a review in *Immunity & Inflammation* by Zou and colleagues on AI-driven drug development for immune and inflammatory diseases. The review tracks drugs whose targets or molecules were found with AI and are now in human trials. It also looks at AI tools that predict immune-related side effects.\n\n## Why it matters\nRegulators are starting to see submissions where AI shaped target choice, molecule design or trial planning. Knowing which AI-derived drugs are furthest along shows where agencies will first have to judge AI-generated evidence. Immune diseases such as pulmonary fibrosis and severe asthma are among the first test cases.\n\n## Key details\n- **Rentosertib**, a TNIK inhibitor found through an AI workflow, had positive phase 2a results in idiopathic pulmonary fibrosis.\n- **GB-0895**, an anti-TSLP antibody improved with AI antibody engineering, is moving to phase 3 for severe asthma.\n- Pipelines from AI-native biotechs show 80–90% phase 1 success and about 40% phase 2 success, roughly in line with industry averages, from a limited sample.\n- Published AI models predicting immune-related adverse events report AUC values from 0.64 to above 0.90.\n- Not every candidate succeeds: NL-201, a de novo designed cytokine mimic, entered phase 1 but was discontinued.\n\n## Caveats\nThis is a narrative review reported second-hand by a science news site, not new trial data. Success-rate figures come from small samples and may reflect which programs companies chose to publicize. \"AI-designed\" can mean very different levels of AI involvement.\n\n## Key terms\n- **TNIK inhibitor:** a drug blocking TNIK, an enzyme linked to tissue scarring.\n- **TSLP:** a signaling protein that drives allergic airway inflammation.\n- **Phase 2a:** an early efficacy trial, usually small, testing dose and signs of benefit.\n- **De novo protein design:** creating a new protein from scratch with computational tools.\n- **AUC:** a 0–1 measure of how well a model separates patients who will and won't have an outcome.",
+     "title": "Explainer: what FDA, EMA and ICH actually require when AI is used in drug R&D",
+     "url": "https://www.drugdiscoverynews.com/regulating-ai-in-drug-discovery-what-fda-ema-and-ich-guidance-means-for-pharma-r-d-17366",
+     "source": "Drug Discovery News",
+     "date": null,
+     "tldr": "No regulator has binding AI-specific rules for drug discovery yet; the common thread is risk-based validation tied to the model's 'context of use'.",
+     "summary_md": "## What happened\nDrug Discovery News published a 2026 explainer comparing the three main sources of expectations for AI in pharmaceutical development: the FDA, the EMA and the ICH.\n\n## Why it matters\nSponsors are already submitting AI-supported evidence, yet the rules are scattered across drafts, reflection papers and general guidelines. A side-by-side view helps regulatory teams decide what documentation to build now.\n\n## Key details\n- **FDA:** its January 2025 draft guidance on AI for regulatory decision-making is still a draft. It drew on more than 800 public comments and over 500 submissions with AI components from 2016 to 2023. Its core is a seven-step, risk-based credibility framework. It covers nonclinical, clinical, postmarket and manufacturing uses but excludes discovery.\n- **EMA:** its reflection paper, adopted in September 2024, does include discovery and nonclinical work. For high-impact uses EMA may ask for architecture, validation logs and training-data details.\n- **Joint FDA–EMA principles:** ten non-binding principles released in January 2026 cover the whole AI life cycle.\n- **ICH:** no AI-specific guideline; E6(R3) and E8(R1) apply in a technology-neutral way.\n- **EU AI Act:** high-risk obligations phase in and are not fully reconciled with EMA expectations.\n- **Advice:** set up internal AI governance, write context-of-use and risk statements, track data lineage from day one, and talk to regulators early.\n\n## Caveats\nThis is secondary commentary, not an official document, and the page carries no exact publication date. Timelines (especially the AI Act) have since shifted.\n\n## Key terms\n- **Context of use (COU):** the specific question and role a model plays in a decision.\n- **Model credibility:** trust in a model's output for a given COU, earned through evidence.\n- **Reflection paper:** an EMA document stating current thinking, not binding law.\n- **Data lineage:** a record of where data came from and how it was transformed.",
      "image": null
     }
    ]
@@ -268,32 +249,32 @@
    "items": [
     {
      "kind": "news",
-     "title": "EU Parliament health committee backs MDR/IVDR reform that eases software-update rules",
-     "url": "https://www.raps.org/resource/eu-parliament-s-public-health-committee-approves-mdr-and-ivdr-revisions.html",
+     "title": "FDA's AI-enabled device list reaches 1,709 after 95 authorisations in Q3 2026",
+     "url": "https://theimagingwire.com/2026/12/09/the-fda-updated-its-list-of-regulatory-authorizations/",
+     "source": "The Imaging Wire",
+     "date": "2026-12-10",
+     "tldr": "Quarterly authorisations ticked up from 89 to 95, and radiology's share dipped to 68%, with GE HealthCare still the largest holder.",
+     "summary_md": "## What happened\nThe FDA updated its public list of AI-enabled medical devices to cover authorisations through the end of September 2026. The Imaging Wire tallied the changes.\n\n## Why it matters\nThe list is the main public window into how fast AI devices reach the US market and in which specialties. Shifts in share hint at where non-radiology fields, including cardiology, are catching up.\n\n## Key details\n- **Total:** 1,709 devices since tracking began, up 5.6% from Q2.\n- **Q3 2026:** 95 new authorisations, versus 89 in Q2.\n- **Radiology:** 65 of the Q3 devices (68%), down from 74% the quarter before.\n- **Top holders (cumulative, including acquisitions):** GE HealthCare 140, Siemens Healthineers 106, Philips 65, Canon 51, United Imaging 47, Aidoc 35, DeepHealth 34.\n- The list includes both standalone software and hardware with embedded AI.\n- Under a presidential executive order, the FDA and CMS began using the term 'super intelligence' in place of 'artificial intelligence' in November; the outlet keeps using 'AI'.\n\n## Caveats\nThe article gives no cardiology-specific count or device-level detail. Being on the list means authorised, not proven to improve outcomes, and most entries are 510(k) clearances based on similarity to earlier devices.\n\n## Key terms\n- **AI-enabled device list:** the FDA's public register of authorised devices that use AI or machine learning.\n- **Authorisation:** FDA permission to market, via 510(k), De Novo or PMA.\n- **510(k):** a clearance route showing a device is substantially equivalent to one already on the market.\n- **Embedded AI:** an algorithm built into a hardware device such as a scanner.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "FDA workshop on autonomous and remote-controlled surgical robots: same safety bar, guidance later",
+     "url": "https://www.raps.org/resource/fda-robotic-medical-device-workshop-focuses-on-safety-and-promise-of-autonomous-teleoperative-capabilities.html",
      "source": "RAPS Regulatory Focus",
      "date": "2026-12-07",
-     "tldr": "Minor software updates would no longer automatically trigger a full new conformity assessment under the committee's MDR reform text.",
-     "summary_md": "## What happened\nThe European Parliament's public health committee (SANT) voted 28–3, with 6 abstentions, to approve its version of the Commission's December 2025 proposal to reform the Medical Devices Regulation (MDR) and the In Vitro Diagnostic Regulation (IVDR). The full Parliament votes at its 14–17 December session. Talks with EU member states (trilogue) follow.\n\n## Why it matters\nFor AI and software devices, the most important change is about updates. Under current practice, many software changes can push a manufacturer back into a lengthy notified-body review. The committee text says updates that do not change intended purpose, clinical function or risk, and add no new functions, will not automatically need a new full conformity assessment. This is the EU's closest move yet toward the flexibility FDA offers through predetermined change control plans.\n\n## Key details\n- New, compared with the 2025 proposal: the software-update carve-out described above.\n- Manufacturers must report actively exploited cybersecurity vulnerabilities and serious security incidents to national computer security teams (CSIRTs).\n- Mandatory five-year recertification of notified-body certificates would be removed.\n- Fees would be cut 50% for micro and small firms developing orphan or pediatric devices.\n- MedTech Europe welcomed the end of recertification but said the cybersecurity rules borrow poorly fitting parts of the Cyber Resilience Act.\n\n## Caveats\nThis is a committee position, not law; trilogue could change or drop provisions. The article does not address how the reform fits with the EU AI Act, which separately treats most AI medical devices as high-risk.\n\n## Key terms\n- **MDR / IVDR:** the EU regulations for medical devices and in vitro diagnostics.\n- **Conformity assessment:** the review showing a device meets EU requirements, often by a notified body.\n- **Notified body:** an independent organization designated to certify devices in the EU.\n- **Trilogue:** negotiations between the Parliament, Council and Commission to agree final EU law.\n- **PCCP:** FDA's predetermined change control plan, which pre-approves certain future model updates.",
+     "tldr": "At a two-day public workshop, FDA said autonomy does not change its benefit-risk standard and that autonomy-specific guidance will come later, without a timeline.",
+     "summary_md": "## What happened\nThe FDA held a public workshop on 2–3 December on robotic medical devices that can act autonomously or be operated remotely. Regulators, academics, DARPA and companies including Intuitive, Medtronic and Sovato discussed definitions, cybersecurity and how to weigh benefits against risks.\n\n## Why it matters\nRemote and partly autonomous robots could bring procedures like stroke clot removal or cardiac interventions to patients far from expert centres. How the FDA frames autonomy now will shape evidence requirements for the next generation of surgical and interventional robots.\n\n## Key details\n- FDA has authorised more than 50 robotic systems.\n- Officials described autonomy as a spectrum, not an on/off feature, and called their definitions 'working definitions' open to comment.\n- The agency said the same 'reasonable assurance of safety and effectiveness' standard applies whether or not a device is autonomous.\n- Remote-operation risks named included network stability, distance from the patient, the remote team's role and cyberattacks; speakers urged redundancy, layered encryption and early penetration testing.\n- A DARPA speaker proposed tying safety requirements to autonomy, independence and risk.\n- A stroke neuro-interventionalist argued telerobotics' benefits may outweigh risks when patients cannot reach a centre in time.\n- FDA will review comments on its guidance and discussion paper together; autonomy-specific guidance will follow 'later'.\n\n## Caveats\nThis is a meeting report. No new rules were issued, and no timeline was given.\n\n## Key terms\n- **Teleoperation:** controlling a robot from a distance.\n- **Autonomy spectrum:** levels from fully human-controlled to robot-performed steps.\n- **Penetration testing:** deliberately attacking a system to find security holes.\n- **Benefit-risk assessment:** weighing a device's likely benefits against its harms.",
      "image": null
     },
     {
-     "kind": "news",
-     "title": "US medical boards propose licensure-style rules for AI tools that practise medicine",
-     "url": "https://dailyaibrief.com/news/fsmb-draft-framework-ai-practice-of-medicine-IDYuMoUO",
-     "source": "AI Brief",
-     "date": "2026-12-08",
-     "tldr": "The Federation of State Medical Boards wants AI tools doing clinical tasks to prove competence, sit on a national registry and have named accountable clinicians.",
-     "summary_md": "## What happened\nThe Federation of State Medical Boards (FSMB), which represents US state licensing boards, released draft recommendations on regulating AI that performs tasks that would count as practising medicine if a human did them. Public comment is open until February 3, 2027. Final recommendations go to the FSMB House of Delegates in April 2027.\n\n## Why it matters\nFDA clearance covers a device's safety and effectiveness, but not who is accountable at the bedside. Medical boards license people, not software. This draft tries to bridge that gap. It would layer state-board oversight on top of FDA review, which could affect how AI devices are marketed, deployed and supervised.\n\n## Key details\n- Each AI tool would have to show it can safely do a specific clinical task before use. Evidence could come from FDA review where it applies, supervised use and independent evaluation.\n- Qualifying tools would be listed, task by task, on a shared national registry.\n- The required level of clinician oversight would scale with the evidence and the risk to patients.\n- Patients should be told whether a clinician reviews the AI's work and who is responsible.\n- The deploying organization and one or more named licensed clinicians would be accountable.\n\n## Caveats\nThis is a draft, not FSMB policy, and state boards would each need to adopt it. It is unclear how a registry would work alongside FDA's AI-enabled device list, or how it would treat tools FDA does not regulate. Our source is a news summary; the full draft is on fsmb.org.\n\n## Key terms\n- **FSMB:** the national association of US state medical and osteopathic licensing boards.\n- **Practice of medicine:** activities, such as diagnosis and treatment decisions, legally reserved for licensed clinicians.\n- **SaMD:** software as a medical device, which performs a medical purpose without hardware.\n- **Registry:** a public list of tools approved for specific tasks.\n- **Clinician oversight:** a licensed professional reviewing or supervising AI output.",
-     "image": null
-    },
-    {
-     "kind": "news",
-     "title": "FDA's AI-enabled device list passes 1,500, with radiology still three-quarters of it",
-     "url": "https://www.prnewswire.com/news-releases/ai-transformation-of-medical-diagnostics-accelerates-as-fda-authorized-devices-surpass-1-500-wissen-research-302960999.html",
-     "source": "PR Newswire (Wissen Research)",
-     "date": "2026-12-08",
-     "tldr": "A market analysis counts about 1,524 FDA-listed AI devices by Q1 2026, 92 of them added in that quarter alone.",
-     "summary_md": "## What happened\nMarket research firm Wissen Research released an analysis of FDA's public list of AI-enabled medical devices. It counts about 1,524 entries at the end of the first quarter of 2026. That is up from about 1,451 at the end of 2025 and about 1,250 a year earlier.\n\n## Why it matters\nThe numbers show where AI devices are concentrated and how they reach market. For anyone building cardiac imaging AI, the cardiovascular category is second only to radiology. The 510(k) pathway dominates. Most new products are therefore cleared by showing they are similar to an existing device, not through new clinical trials.\n\n## Key details\n- 92 new AI-enabled devices were added in Q1 2026, 28% more than the previous quarter.\n- By specialty: radiology 1,164 (about 76%), cardiovascular 147, neurology 70, anesthesiology 26, gastroenterology-urology 25.\n- The release says more than 200 cardiology algorithms are cleared. That is higher than the cardiovascular count because FDA files many cardiac imaging tools under radiology.\n- 95–97% of AI devices go through 510(k). AI's share of all 510(k) clearances rose from about 0.14% in 2019 to about 3.57% in 2025.\n- It reports no generative AI or large-language-model device on the list as of March 2026. Clearances since then may have changed that.\n\n## Caveats\nThis is a promotional press release for a paid report. The figures come from FDA's public list but have not been independently checked. Counts depend on how FDA tags devices. The data runs only to March 2026.\n\n## Key terms\n- **AI-enabled device list:** FDA's public database of authorized devices that use AI or machine learning.\n- **510(k):** an FDA pathway where a device is cleared by showing it is substantially equivalent to one already on the market.\n- **De Novo:** an FDA pathway for new, low-to-moderate-risk devices with no predicate.\n- **Predicate device:** the existing device a new product is compared against in a 510(k).\n- **Generative AI device:** a device whose AI creates new content, such as text reports.",
+     "kind": "guidance",
+     "title": "Health Canada's pre-market guidance for machine-learning devices: PCCPs, bias analysis and model-card-style labels",
+     "url": "https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/application-information/guidance-documents/pre-market-guidance-machine-learning-enabled-medical-devices.html",
+     "source": "Health Canada",
+     "date": "2026-04-01",
+     "tldr": "Health Canada spells out what Class II–IV ML devices must submit, including a three-part change-control plan and subgroup performance data.",
+     "summary_md": "## What happened\nHealth Canada's pre-market guidance for machine learning-enabled medical devices (MLMD) was published on 1 April 2026 and last modified on 17 September 2026. It applies to new and amended licence applications for Class II, III and IV devices.\n\n## Why it matters\nFor anyone planning to bring a cardiac imaging AI tool to Canada, this is the rulebook. It also lets updates to a model happen without a new licence amendment, if they are planned in advance.\n\n## Key details\n- **Declare it:** the cover letter must say the device uses ML and whether it includes a predetermined change control plan (PCCP).\n- **PCCP in three parts:** a change description (baseline, planned changes, triggers, who and how often), a change protocol (data and risk management, update procedures, monitoring, rollback) and an impact assessment.\n- **Limits:** a PCCP cannot change the device's medical conditions, purposes or uses; those always need an amendment first. Changes under an authorised PCCP are documented in the quality system instead.\n- **Data and bias:** data must be justified as representative of Canadian patients and practice; Sex and Gender-Based Analysis Plus (SGBA Plus) applies across the life cycle, with performance shown for subgroups and intersections.\n- **Transparency:** labels should explain how the model works, its inputs, datasets, performance with uncertainty, limits and known failure modes; a model card is suggested.\n- The Minister can add licence terms and conditions at any time to manage uncertainty.\n\n## Caveats\nIt is guidance, stating Health Canada's current thinking, and may be revised. Older than this week's news, but central for Canadian submissions.\n\n## Key terms\n- **MLMD:** a medical device that uses machine learning.\n- **PCCP:** a pre-approved plan for future model changes and how they will be validated.\n- **SGBA Plus:** analysis of how sex, gender and other factors affect outcomes.\n- **Model card:** a short structured summary of a model's purpose, data and performance.",
      "image": null
     }
    ]
