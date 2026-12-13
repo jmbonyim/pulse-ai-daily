@@ -1,0 +1,280 @@
+{
+ "date": "2026-12-13",
+ "generated": "2026-12-13T07:55:00Z",
+ "ai_news": [
+  {
+   "id": "agents",
+   "name": "AI Agents",
+   "items": [
+    {
+     "kind": "news",
+     "title": "Claude Managed Agents arrive on Amazon Bedrock in preview, running Anthropic's agent loop inside customers' AWS accounts",
+     "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+     "source": "AWS Machine Learning Blog",
+     "date": "2026-12-11",
+     "tldr": "AWS now hosts Anthropic's managed agent service, with tools running in containers the customer controls and no extra fee beyond normal Bedrock and compute charges.",
+     "summary_md": "AWS published details of Claude Managed Agents for Amazon Bedrock, a preview service that runs Anthropic's agent loop as an AWS service: model calls happen under an IAM role in the customer's account, and tools (shell commands, file edits, custom code, MCP servers) run in an AgentCore container or on the customer's own compute. A coordinating agent can call up to 20 sub-agents, and memory stores persist across sessions. There is no separate charge for the agent service itself; customers pay normal Bedrock model rates plus runtime, storage and logging. AWS warns that the tool runner does not restrict what commands can do, so each agent should get only the files, network access and credentials its task needs.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "METR pits AI agents against humans and each other: agents win server fights, lose at social deception",
+     "url": "https://metr.org/notes/2026-12-11-agents-vs-adversaries/",
+     "source": "METR",
+     "date": "2026-12-11",
+     "tldr": "In a fight for control of a Git server, Opus 5 beat a human red-teamer 99.8% to 0%, but in deception games experienced humans still outplayed the best model.",
+     "summary_md": "METR, an AI-evaluation nonprofit, posted preliminary results from three adversarial tests. In 'King of the Infra', where two players fight for admin control of a server for 8–12 hours, Claude Opus 5 beat a human red-teamer 99.8% to 0%, and Opus 5.5 beat GPT-5.6 Sol in both starting positions. In social games the picture flipped: an experienced human held a 120-point Elo lead over the best model at Coup, and all-model 'evil' teams lost all 11 games of Blood on the Clocktower, often giving themselves away with early private messages. METR calls the settings toy versions of reality, notes that many models refused the tasks, and says it is wary of drawing strong conclusions.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Naver readies 'Bud', a personal AI agent wired into its maps, payments and shopping, for launch as soon as 16 December",
+     "url": "https://en.sedaily.com/business/2026/12/11/navers-ai-agent-bud-set-to-launch-as-early-as-dec-16",
+     "source": "Seoul Economic Daily",
+     "date": "2026-12-11",
+     "tldr": "South Korea's largest search company is in final employee testing of an agent that can act through Naver Place, Maps, Pay and Store, to compete with Google and Meta agents arriving in Korea.",
+     "summary_md": "Naver has named its personal AI agent Bud and is testing it with employees ahead of a launch that could come as early as 16 December. Bud connects through APIs to Naver Place, Maps, Naver Pay and Naver Store, so it can complete tasks such as bookings and purchases, and it draws on Naver's search history, reviews, blogs and community posts. Naver plans to add outside retail and service partners over time. The move is a home-market defence: Google's and Meta's agents are already rolling out in South Korea.",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "models",
+   "name": "New Models",
+   "items": [
+    {
+     "kind": "news",
+     "title": "Thinking Machines open-sources Inkling 2 Mini Base, the raw pretrained checkpoint behind its small model",
+     "url": "https://thinkingmachines.ai/news/inkling-2-mini-base/",
+     "source": "Thinking Machines",
+     "date": "2026-12-11",
+     "tldr": "A 26.4-billion-parameter mixture-of-experts base model, about 3.4 billion active per token, is now on Hugging Face under Apache 2.0.",
+     "summary_md": "Thinking Machines released Inkling 2 Mini Base, the pretrained checkpoint that its Inkling 2 Mini assistant was built from, with Apache 2.0 weights on Hugging Face and on its Tinker training service. It is a 'looped' mixture-of-experts model with 26.4 billion total parameters and 3.4 billion active per token (5.4 billion across its three passes). The company says a base model, which has not been taught to act like a chat assistant, is a cleaner starting point for research on model character and alignment and for training custom personas, since fine-tuning a finished assistant inherits its personality.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Cloudflare's open Clef 2 decision model answers with probabilities, not prose, and jumps on tool-use and reasoning tests",
+     "url": "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/",
+     "source": "MarkTechPost",
+     "date": "2026-12-12",
+     "tldr": "Built on a Qwen4 mixture-of-experts backbone and released under Apache 2.0, Clef 2 scores 91.0 on MMLU-Pro versus 66.0 for the first Clef, at an unchanged $0.24 per million input tokens.",
+     "summary_md": "Cloudflare released Clef 2, a 'decision model' on its Workers AI platform: instead of writing text, it takes a situation (text, JSON or up to 32 images) plus up to 64 typed questions and returns a probability for each allowed answer, which suits routing and yes/no steps inside agent workflows. It moves from a frozen Qwen3.8-27B with adapters to a Qwen4-35B-A3B mixture-of-experts backbone with vision, and the weights are on Hugging Face under Apache 2.0. In Cloudflare's own tests it leads the first Clef on 9 of 12 benchmarks, for example 91.0 versus 66.0 on MMLU-Pro and 96.7 versus 72.5 on When2Call, though it slips on the ToolRet retrieval test. Output tokens are free.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Black Forest Labs' FLUX 3.1 Video mixes images, clips and audio into one prompt and tops two Design Arena boards",
+     "url": "https://bfl.ai/blog/flux-3-1-video",
+     "source": "Black Forest Labs",
+     "date": null,
+     "tldr": "The new video model takes several reference images, a video clip and a soundtrack together, makes a 5-second 720p clip in about 28 seconds, and ranks first on two reference-to-video leaderboards.",
+     "summary_md": "Black Forest Labs, maker of the FLUX image models, launched FLUX 3.1 Video. It can combine several reference images, a video clip and an audio track in one request, and supports text-to-video, image-to-video, editing, virtual try-on and character sheets, generating sound along with the picture. The company says a 5-second 720p clip from two reference images takes 28.1 seconds, more than 2.4 times faster than the average competitor. As of 9 December it ranked first on Design Arena's multi-image-to-video (1338 Elo) and multimodal-to-video (1400 Elo) boards. It is available through BFL's API and web studio; the company recommends one to three references per shot.",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "fun",
+   "name": "Fun AI News",
+   "items": [
+    {
+     "kind": "news",
+     "title": "Anthropic co-founder Tom Brown will give one Anthropic share to nearly 20 million American kids",
+     "url": "https://sfstandard.com/2026/12/11/tom-brown-anthropic-shares-donate-kids-trump-accounts/",
+     "source": "The San Francisco Standard",
+     "date": "2026-12-11",
+     "tldr": "Brown and his wife Michelle Valentine pledged a share to every child born from 2022 through 2026, a gift worth about $2.4 billion at Friday's price.",
+     "summary_md": "Tom Brown, an Anthropic co-founder and its chief compute officer, and his wife Michelle Valentine said they will put one Anthropic share into the Trump Account of every US child born from 2022 through 2026, nearly 20 million kids. At about $120 a share after Anthropic's November IPO, the gift is worth roughly $2.4 billion, around 8% of Brown's holding. Brown tied it to his family history: a grandfather who sold cars and a father who grew up in a family of five with little savings. He has not said when or how the shares will arrive.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Two Blind Brothers team up with OpenAI to show how ChatGPT helps them read menus, sort email and navigate airports",
+     "url": "https://www.visionmonday.com/business/article/two-blind-brothers-partner-with-openai-highlighting-how-ai-innovation-furthers-their-mission-to-cure-blindness/",
+     "source": "Vision Monday",
+     "date": "2026-12-11",
+     "tldr": "Bradford and Bryan Manning, who were diagnosed with Stargardt disease as children, star in an OpenAI campaign and are launching a mentoring program for blind and low-vision young people.",
+     "summary_md": "Bradford and Bryan Manning, brothers diagnosed with the inherited eye disease Stargardt as children, founded the nonprofit Two Blind Brothers in 2016 to fund vision research. They now feature in an OpenAI campaign that has aired during the US Open and NFL games, showing how they use ChatGPT to read menus and forms, identify buildings, find their way through airports, read spreadsheets and draft presentations. Alongside it, the nonprofit is starting Thrive Blind, a fellowship and mentoring program for young people who are blind or have low vision.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Sweaters, clutches and stylists: CFDA and OpenAI show off their first fashion-AI pilots in New York",
+     "url": "https://letsdatascience.com/news/cfda-and-openai-show-seven-fashion-ai-pilot-projects-at-inno-e632196e",
+     "source": "Let's Data Science (via WWD)",
+     "date": "2026-12-10",
+     "tldr": "Guests could compare AI-assisted and traditional knitwear side by side and follow a handbag from AI sketch to 3D-printed prototype.",
+     "summary_md": "The Council of Fashion Designers of America and OpenAI showed the first-year pilots from their Innovation Hub at an evening event in New York. Guests compared sweaters made with AI-assisted and traditional methods, and followed Simkhai's hard-shell clutch from AI-generated design options to a 3D-printed prototype. Rebecca Minkoff used generative AI in daily design work, TWP explored turning a design idea straight into a knitted garment, and Public School New York tried an AI stylist that suggests outfits from its own collection. No data on time saved or sales was shared.",
+     "image": null
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "cardiac",
+   "name": "AI in Cardiac Surgery, Robotics & AI Models",
+   "color": "#e11d48",
+   "items": [
+    {
+     "kind": "paper",
+     "title": "EchoLens: an AI that points to 21 specific heart structures on an echo, about as well as an expert",
+     "url": "https://www.medrxiv.org/content/10.64898/2026.11.10.26367643v3",
+     "source": "medRxiv (preprint)",
+     "date": "2026-12-11",
+     "tldr": "A Mayo Clinic-led team trained a model to draw boxes around fine heart structures and Doppler signals on echocardiograms, after showing that general-purpose vision-language models almost never find them.",
+     "summary_md": "## What happened\nA team led by Chieh-Ju Chao at Mayo Clinic, with colleagues at Cleveland Clinic and San Raffaele University in Milan, posted an updated version (v3) of EchoLens on medRxiv on 11 December 2026. EchoLens locates 21 cardiac structures across 11 standard echo views, and recognises 11 types of spectral Doppler signal.\n\n## Why it matters\nMost echo AI gives one answer for a whole clip, such as an ejection fraction or a disease label. It does not show *where* in the image it is looking, and saliency maps (heat maps of which pixels drove the answer) often light up the wrong place. A model that reliably finds the mitral valve or the left ventricular outflow tract is a building block for measurements a cardiologist can check. The authors also tested general-purpose and medical vision-language models, plus an \"open-vocabulary\" detector that is supposed to find any named object. These found 3% or fewer of the structures, worse than a simple guess that ignores the image.\n\n## How it works\n- **Training data:** 5,912 hand-labelled structures and 4,219 Doppler signals from 137 patients.\n- **Task:** object detection. The model draws a bounding box around each structure it finds.\n- **Internal test:** it found 86.5% of structures on held-out frames, and its boxes landed on the right structure about as reliably as a blinded expert reader.\n- **External tests:** on the public CAMUS dataset it found 67.3% of labelled structures. On MIMIC-IV-ECHO, two echocardiographers judged 81–92% of its 2D (B-mode) detections correct, and it named the Doppler signal type correctly in 83.3% of frames they could judge.\n\nThe authors' main point: the ability to point at anatomy has to be taught with location labels. It does not appear for free from large-scale pretraining.\n\n## Caveats\n- Preprint, not peer reviewed.\n- Training set is small (137 patients) and from one health system.\n- Performance drops on outside data (86.5% to 67.3% on CAMUS).\n- Finding a structure is not the same as measuring it accurately or diagnosing disease. Those steps were not tested here.\n\n## Key terms\n- **Transthoracic echocardiogram (TTE):** ultrasound of the heart taken through the chest wall.\n- **Spectral Doppler:** an ultrasound mode that plots blood-flow speed over time, used to grade valve disease.\n- **B-mode:** the standard grey-scale 2D ultrasound image.\n- **Bounding box:** a rectangle a detection model draws around an object it has found.\n- **Vision-language model:** an AI that takes images and text together and answers in text.",
+     "image": null,
+     "authors": [
+      "Elham Mahmoudi",
+      "Nicolo Pecco",
+      "Hesham Sheashaa",
+      "Nima Baba Ali",
+      "Kamal Awad",
+      "Fatmaelzahraa Emad Abdelfattah"
+     ]
+    },
+    {
+     "kind": "news",
+     "title": "Oura joins ARPA-H's push to build an FDA-authorized AI agent for heart failure, starting with a 400-patient ring study",
+     "url": "https://mddionline.com/wearable-medical-devices/oura-secures-federal-contract-to-advance-ai-driven-heart-failure-care",
+     "source": "MD+DI",
+     "date": "2026-12-11",
+     "tldr": "Oura will get up to $2 million to test whether its ring's overnight signals track fluid build-up in heart failure, as the wearable partner in ARPA-H's $62.7 million ADVOCATE program.",
+     "summary_md": "## What happened\nOura disclosed on 9 December 2026 that it is the lead wearable partner in ADVOCATE, a four-year, $62.7 million program run by ARPA-H (the US Advanced Research Projects Agency for Health). ADVOCATE aims to build an AI agent that supports heart-failure patients between clinic visits and that wins FDA authorization. Oura's share is up to $2 million for a project called CONDUIT-HF, which began on 16 November.\n\n## Why it matters\nHeart failure is managed largely at home, and worsening often shows up first as fluid retention, days before a patient feels breathless enough to call. ADVOCATE goes further than most digital-health pilots: it wants an \"agentic\" AI (one that acts, not just advises) that could assess symptoms, guide medication and order lab tests. That would make it a regulated medical device with a high bar for safety evidence. Continuous wearable data could be one of its inputs.\n\n## Key details\n- **Study:** a 12-month observational study with Wake Forest University School of Medicine, enrolling up to 400 heart-failure patients.\n- **Signals tested:** heart rate, heart-rate variability, skin-temperature trends and breathing rate, checked against signs of fluid retention.\n- **Standards work:** Oura will help other ADVOCATE teams agree how wearable data should be fed to an AI agent, including units, data-quality benchmarks and uncertainty estimates.\n- **Program design:** ADVOCATE has three parts: a patient-facing AI, a separate AI that monitors the first one's safety and performance, and a framework for real clinical use. ARPA-H made its first awards in September to six teams, including Kaiser Permanente and Duke.\n- **Scale cited:** more than 8 million Americans are projected to have heart failure by 2030; ARPA-H estimates the program could save up to $28 billion a year.\n\n## Caveats\n- This is research. Oura states its ring is not a medical device and does not diagnose heart failure.\n- An observational study can show that ring signals move with fluid status. It cannot show that acting on them helps patients.\n- Any FDA submission is years away and not guaranteed.\n\n## Key terms\n- **ARPA-H:** a US federal agency that funds high-risk, high-reward health research.\n- **Agentic AI:** AI that takes actions (such as ordering a test) rather than only producing text.\n- **Heart-rate variability (HRV):** beat-to-beat variation in heart rhythm, a marker of nervous-system balance.\n- **Observational study:** researchers watch and measure without assigning a treatment.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Canon's TAVR Assist+ automates CT measurements for valve-replacement planning, cutting planning time about in half in a 20-case test",
+     "url": "https://radiologybusiness.com/topics/cardiac-imaging/computed-tomography-ct/canon-uses-ai-automate-tavr-measurements-amid-growing-cardiac-ct-demand",
+     "source": "Radiology Business",
+     "date": "2026-12-10",
+     "tldr": "Canon Medical's new software finds aortic-root landmarks on cardiac CT and pre-fills TAVR sizing measurements for a clinician to check; an early hospital evaluation reported 48.5% less planning time.",
+     "summary_md": "## What happened\nCanon Medical Systems launched TAVR Assist+, AI software that reads a coronary CT angiogram (CCTA) and automatically produces the measurements needed to plan transcatheter aortic valve replacement (TAVR). Clinicians then review and adjust the results instead of placing every point by hand. Radiology Business reported the launch on 10 December 2026.\n\n## Why it matters\nBefore a TAVR, the team must size the new valve and check that it will not block the coronary arteries. That depends on a set of careful CT measurements of the aortic root. Done manually, it takes time and different readers get slightly different numbers. As TAVR volumes and cardiac CT demand grow, faster and more consistent planning helps heart teams and imaging departments.\n\n## Key details\n- **What it measures:** the aortic valve plane, annulus size, the height of the coronary artery openings, the width of the sinuses of Valsalva, and the aortic root angle. It links to Canon's existing tool for checking the access vessels (the leg arteries the catheter travels through).\n- **Reporting:** an \"Export+\" feature sends reviewed measurements and notes into a standard DICOM structured report in one click, replacing screenshots and copy-paste.\n- **Early results:** in a 20-case evaluation at Strasbourg University Hospital, planning time fell by an average of 48.5%. In 87.5% of cases the automatic results needed no edits, and variation between readers dropped.\n\n## Caveats\n- Twenty cases at one centre is a small, early evaluation, reported by the vendor.\n- The article does not state the product's FDA or other regulatory status.\n- \"No edits needed\" is not the same as accuracy against a reference standard, and the report gives no error figures in millimetres.\n- Sizing errors in TAVR can cause leaks or blocked coronaries, so human review stays essential.\n\n## Key terms\n- **TAVR:** replacing a narrowed aortic valve with a new valve delivered by catheter, without open-heart surgery.\n- **Aortic annulus:** the ring at the base of the aortic valve; its size decides the valve size.\n- **CCTA:** a contrast CT scan that shows the heart and its arteries in 3D.\n- **DICOM structured report:** a standard digital format for putting measurements into the imaging record.",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "health-mgmt",
+   "name": "AI in Healthcare Management",
+   "color": "#0ea5e9",
+   "items": [
+    {
+     "kind": "news",
+     "title": "Humana and Ochsner test AI that auto-approves prior authorizations straight from the Epic record",
+     "url": "https://medicaldaily.com/humana-ochsner-ai-prior-authorization-pilot-482311",
+     "source": "Medical Daily",
+     "date": "2026-12-11",
+     "tldr": "A pilot at Ochsner Health pulls chart data into Humana's rules engine and approves qualifying requests for about 70 billing codes automatically, but how non-approved requests are handled has not been explained.",
+     "summary_md": "## What happened\nInsurer Humana and Ochsner Health, a Louisiana nonprofit system with 47 hospitals and more than 370 outpatient sites, went live in mid-November with an AI pilot for prior authorization. The system pulls records from Ochsner's Epic electronic health record and can automatically approve requests that meet Humana's coverage rules. Medical Daily reported details on 11 December 2026.\n\n## Why it matters\nPrior authorization (getting the insurer's OK before a test or procedure) is one of the biggest administrative burdens in US healthcare. Ochsner staff could spend up to 25 minutes on one request. Automating approvals could free staff time and speed care. But the same automation raises a fair question: what happens to the requests the AI does *not* approve?\n\n## Key details\n- **Scope:** about 70 billing codes in cardiology, musculoskeletal care and diagnostic imaging, for outpatient or planned inpatient services.\n- **Workflow:** AI gathers the needed documentation and flags missing items before the request is sent. Cohere Health's AI then checks the documentation against Humana's policies.\n- **Humana's numbers:** it says it removed prior authorization for more than 340 codes in 2024–2025 and has decided at least 95% of complete electronic requests within one business day since 1 January.\n- **Next:** Humana plans new sites in Q1 2027, favouring systems on Epic's payer platform.\n- **Context:** Medicare Advantage plans made 52.8 million prior-authorization decisions in 2024 and fully or partly denied 7.7%. Only 11.5% of denials were appealed, and 80.7% of those appeals were at least partly overturned.\n\n## Caveats\n- No pilot results have been published: no error rates, no time savings, no breakdown by patient group.\n- It is unclear whether a clinician reviews every non-approved request, how long those take, and how patients are told.\n- It is unclear which members (Medicare Advantage, employer plans or both) are included.\n- Some states, such as California, require a licensed clinician to make medical-necessity denials.\n\n## Key terms\n- **Prior authorization:** insurer approval required before a service will be paid for.\n- **Epic:** the most widely used hospital electronic health record system in the US.\n- **Medicare Advantage:** private plans that deliver Medicare benefits.\n- **Billing code:** a standard code (such as CPT) that identifies a specific service.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Roger Healthcare raises $30M for an AI scribe built for long home-health visits and the 36-page OASIS form",
+     "url": "https://pivotnews.ai/healthcare/roger-healthcare-raises-30m-to-take-its-ambient-ai-scribe",
+     "source": "Pivot News (via Digital Health Wire)",
+     "date": "2026-12-10",
+     "tldr": "Roger listens to clinician visits in patients' homes and drafts the federal OASIS assessment and visit note in the agency's record; it says documentation drops from about two hours to 15 minutes.",
+     "summary_md": "## What happened\nRoger Healthcare raised $30 million to expand its ambient AI documentation tool for home-health agencies. Pivot News, citing Digital Health Wire, reported the round on 10 December 2026.\n\n## Why it matters\nMost attention on AI scribes has gone to doctors' office visits. Home health has a heavier paperwork load. Nurses and therapists must complete OASIS, a federal assessment form that can run to 36 pages, and a first home visit can last over two hours. Paperwork time is a known driver of burnout and staff turnover in home care, which is short of clinicians.\n\n## Key details\n- **What it does:** records the conversation during a home visit and drafts the OASIS form and a clinical note directly in the agency's electronic health record. The clinician reviews and signs.\n- **Time claims (company figures):** new-patient paperwork averages 148 minutes and each follow-up 52 minutes; Roger says it cuts documentation from about two hours to 15 minutes.\n- **Scale:** launched in 2023; used by more than 350 agencies and more than 4 million visits processed. Revenue grew 17-fold since a seed round just over a year ago.\n- **Turnover claim:** agencies report 40% lower clinician turnover.\n- **Competition:** WellSky now includes an ambient scribe free in its home-health EHR, Homecare Homebase launched one this year, and several start-ups target the same forms.\n- **Plans:** expand into coding, intake and related workflows.\n\n## Caveats\n- All performance numbers come from the company and its customers, not from an independent study.\n- Turnover has many causes; a 40% drop reported by agencies does not prove the scribe caused it.\n- OASIS answers affect Medicare payment, so errors in AI-drafted forms could have billing consequences. Careful clinician review matters.\n- When EHR vendors bundle a free scribe, stand-alone tools must show clear extra value.\n\n## Key terms\n- **Ambient AI scribe:** software that listens to a clinical conversation and drafts the note.\n- **OASIS:** the Outcome and Assessment Information Set, a required US assessment for Medicare home-health patients.\n- **Home-health agency:** an organisation that sends nurses and therapists to treat patients at home.\n- **EHR:** electronic health record.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Korean medical AI firms move from diagnosis into hospital back offices: charting, claims and records",
+     "url": "https://en.sedaily.com/business/2026/12/11/from-charts-to-claims-medical-ai-moves-into-hospital-back",
+     "source": "Seoul Economic Daily",
+     "date": "2026-12-11",
+     "tldr": "Lunit, Deepnoid, Seers Technology and Kakao Healthcare are selling generative AI for charting, report drafting, monitoring and voice-driven records to Korean hospitals, with plans to take the products abroad.",
+     "summary_md": "## What happened\nSeoul Economic Daily reported on 11 December 2026 that South Korean medical-AI companies, best known for diagnostic imaging tools, are shifting toward generative AI for hospital operations: charting, insurance review and claims.\n\n## Why it matters\nKorea's AI companies have mostly competed on reading images. Moving into administrative work follows the same path as US health systems, where documentation and revenue-cycle tools are often easier to buy than diagnostic AI. They face lighter regulation and give clearer time savings. It also shows that \"health-system AI\" is becoming a global market, not just a US one.\n\n## Key details\n- **Lunit:** in October it supplied a medical generative-AI product to Konyang University Hospital. This was the first direct hospital use of a model Lunit built through a government project, trained on research papers, clinical records, drug information and treatment guidelines and tested at nine institutions for about six months.\n- **Deepnoid:** its M4CXR tool reads chest X-rays and drafts preliminary reports. Its first supply contract, with Pusan National University Hospital, was signed in August 2026.\n- **Seers Technology:** its thynC system tracks ECG, temperature and oxygen saturation through a patch-type device; Daewoong Pharmaceutical distributes it in Korea.\n- **Kakao Healthcare:** building an AI-based electronic medical record with CHA Medical Center that records care details by voice command and analyses patient status.\n- **Market estimate cited:** global hospital-operations AI growing from $4.13 billion in 2025 to $18.36 billion in 2031 (Mordor Intelligence).\n\n## Caveats\n- The article is based on industry sources and company statements; it reports no outcome data such as time saved or error rates.\n- Market-size forecasts from research firms vary widely and should be read as rough.\n- Several products (such as X-ray report drafting) straddle the line between admin tool and regulated medical device.\n\n## Key terms\n- **Generative AI:** AI that produces new text, images or other content.\n- **Back office:** non-clinical hospital work such as billing, coding and records.\n- **Preliminary report:** a draft reading that a radiologist checks and finalises.\n- **Claims:** bills sent to insurers for payment.",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "pharma-reg",
+   "name": "Pharmaceutical Regulation",
+   "color": "#8b5cf6",
+   "items": [
+    {
+     "kind": "news",
+     "title": "FDA's first technology deputy commissioner: Elsa cut filing reviews 'from weeks to hours', and post-market AI monitoring needs work",
+     "url": "https://nextgov.com/artificial-intelligence/2026/12/fda-tech-lead-focuses-scalable-internal-solutions-ai-post-market-surveillance/417714",
+     "source": "Nextgov/FCW",
+     "date": "2026-12-11",
+     "tldr": "Jared Seehafer says FDA's internal chatbot now summarises 100,000-page dossiers with references, wants more consistent review decisions next year, and is upgrading the Sentinel safety system.",
+     "summary_md": "## What happened\nJared Seehafer, the FDA's first deputy commissioner for technology, described the agency's AI plans at an event on 9 December 2026. Nextgov/FCW reported his remarks on 11 December. He oversees both the FDA's own use of AI and its regulation of AI-powered software.\n\n## Why it matters\nFor drug sponsors, the FDA using AI changes how submissions are read. If reviewers can search and summarise a whole dossier in hours, gaps and inconsistencies are easier to spot. Seehafer also linked trust in medical AI to stronger monitoring after products reach the market, which bears on how regulators will judge AI tools used in drug safety.\n\n## Key details\n- **Elsa, the internal chatbot:** helps reviewers and investigators work through documents of 100,000 pages or more, producing summaries with references. Seehafer said it cut initial filing review times \"from weeks to hours.\"\n- **Consistency:** some sponsors report inconsistent decisions after initial filing checks. Next year he wants to scale a consolidated data platform so reviewers can see past decisions and act more consistently.\n- **Tool choices:** priorities are scaling what already works, adopting tools staff will actually use, and avoiding \"regulatory capture\" by industry.\n- **Post-market AI:** the FDA has authorised more than 1,700 AI-enabled medical devices. Generative AI, such as mental-health chatbots, makes monitoring harder. The agency is weighing whether it alone, or it plus third-party evaluators, should lead post-deployment checks.\n- **Sentinel:** the FDA's safety-monitoring system for regulated products is being updated so scientists can run studies with on-site or federated data access and see changes in safety signals with \"far fewer hoops.\"\n\n## Caveats\n- These are plans and remarks, not published guidance or metrics. \"Weeks to hours\" is an internal claim without supporting data.\n- Faster first-pass review does not mean faster approvals; scientific review still takes the time it takes.\n- No timeline was given for the Sentinel upgrade or the third-party monitoring decision.\n\n## Key terms\n- **Filing review:** FDA's first check that an application is complete enough to review.\n- **Sentinel:** FDA's national system that uses health-care data to monitor product safety after approval.\n- **Federated data access:** analysing data where it sits, without copying it to a central place.\n- **Regulatory capture:** when a regulator ends up serving the industry it oversees.",
+     "image": null
+    },
+    {
+     "kind": "paper",
+     "title": "An AI coding agent helped run pregnancy drug-safety studies in an Italian GP database, with humans keeping the design and every analysis double-checked",
+     "url": "https://sciety.org/articles/activity/10.64898/2026.12.01.26369407",
+     "source": "medRxiv (preprint, via Sciety)",
+     "date": "2026-12-03",
+     "tldr": "Italian researchers let an AI agent write analysis code inside a locked-down data environment, verified it by re-implementing every analysis in Python and Stata, and fixed 11 design defects across 13,809 pregnancies.",
+     "summary_md": "## What happened\nAlfredo Vannacci and colleagues posted a preprint on 3 December 2026 describing an \"AI-assisted pharmacoepidemiology\" workflow used in the ADVANCE project. Investigators set the questions and analysis plans. An AI coding agent, running locally, wrote and refined the code. Correctness was checked by building every analysis twice, in Python and in Stata, and requiring the results to match (\"parity\").\n\n## Why it matters\nStudies of medicines in pregnancy rely on routine health records because trials rarely include pregnant women. These studies are easy to get wrong: biases in who is counted, when exposure happens and how outcomes are recorded can create false alarms or false reassurance. Regulators increasingly accept real-world evidence, and sponsors are starting to use AI to write the code. This paper shows one way to keep AI in a supporting role while keeping the protected data inside a licensed environment.\n\n## How it works\n- **Data:** THIN Italy, a primary-care database, limited to women aged 15–44 with pregnancy records and to 19 drug classes chosen in advance.\n- **Design:** one shared template for all questions: an early-pregnancy exposure window, a combined outcome of pregnancy loss or preterm birth, and statistics that account for repeated pregnancies in the same woman.\n- **Results:** of 19,332 pregnancy episodes, 13,809 in 11,998 women could be analysed; 1,678 (12.2%) ended in loss or preterm birth. Five rounds of design revision fixed 11 defects. Better case finding grew the usable population from 4,294 women to 13,809 episodes and lowered the recorded miscarriage rate from 26.9% to 11.2%, a sign of how much the case definitions shape the answer.\n- **Checks:** an audit against 100 methods papers found 22 known pitfalls; all were addressed. Fourteen research questions reached parity; three were dropped for lack of data.\n\n## Caveats\n- Preprint, not peer reviewed.\n- The abstract reports process and data-quality results, not the drug-safety findings themselves.\n- Two languages agreeing shows the code does what the plan says; it cannot catch a flawed plan.\n- One database in one country.\n\n## Key terms\n- **Pharmacoepidemiology:** the study of how medicines are used and what effects they have in large populations.\n- **Real-world evidence:** evidence drawn from routine care data rather than trials.\n- **ATC class:** a standard WHO grouping of drugs by organ system and action.\n- **Preterm birth:** birth before 37 weeks of pregnancy.",
+     "image": null,
+     "authors": [
+      "Alfredo Vannacci",
+      "Giada Crescioli",
+      "Costanza Cacini",
+      "Claudia Ravaldi",
+      "Elena Zanzottera Ferrari",
+      "Pasquale Palladino"
+     ]
+    },
+    {
+     "kind": "news",
+     "title": "FDA and pharma statisticians on AI in drug development: easy tasks adopted, trial design lagging, digital twins not replacing trials",
+     "url": "https://asabiopreport.substack.com/p/jsm-2026-late-breaking-session-ai",
+     "source": "ASA Biopharmaceutical Report",
+     "date": "2026-12-11",
+     "tldr": "A write-up of a Joint Statistical Meetings panel with FDA's Mark Levenson and Robert Califf finds pilots are fragmented, regulators want clear 'context of use', and most experts doubt digital twins can replace randomized trials.",
+     "summary_md": "## What happened\nThe American Statistical Association's Biopharmaceutical Section published, on 11 December 2026, a report on a late-breaking session from the Joint Statistical Meetings in Boston (3 August 2026). The session covered how AI is being used, and regulated, in drug and device development. Speakers included Mark Levenson, director of the Office of Biostatistics at FDA's drug centre (CDER), and former FDA Commissioner Robert Califf.\n\n## Why it matters\nStatisticians sign off on the evidence regulators rely on. Their view of where AI helps and where it is risky is a good guide to what reviewers will scrutinise in submissions that use AI-derived analyses.\n\n## Key details\n- **Adoption pattern:** low-risk tasks such as coding help are widely used; decision-driving work such as trial design lags. Many companies have scattered pilots that never scale.\n- **Barriers:** data privacy, system integration, talent, regulatory uncertainty and data quality.\n- **What regulators stress:** a clear \"context of use\" (exactly what question the AI answers and how much the decision depends on it), human oversight, fit-for-purpose validation and documented performance.\n- **FDA view:** Levenson noted a rise in CDER submissions with AI/ML components between 2016 and 2025 and discussed the January 2025 draft guidance, which uses a risk-based credibility framework.\n- **Digital twins:** most panelists doubted they could replace randomized trials; rare diseases were floated as a possible test bed.\n- **Examples:** AI-derived imaging features beat expert-designed ones in ophthalmology, and AI helped cut false-positive Phase 2 results that lead to failed Phase 3 trials.\n- **Close:** Califf urged statisticians to act as architects of responsible AI rather than bystanders.\n\n## Caveats\n- This is a summary of a panel held in August, not new guidance. The FDA's 2025 credibility guidance is still a draft.\n- The examples were described, not published with data in this report.\n\n## Key terms\n- **Context of use (COU):** the specific role and scope of a model in a regulatory decision.\n- **Credibility framework:** FDA's risk-based approach to deciding how much evidence a model needs.\n- **Digital twin:** a computer model of a patient used to predict outcomes, for example as a virtual control.\n- **CDER:** FDA's Center for Drug Evaluation and Research.",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "devices",
+   "name": "Medical Devices",
+   "color": "#10b981",
+   "items": [
+    {
+     "kind": "guidance",
+     "title": "MHRA opens consultation on 'predetermined change control plans' so UK AI device makers can pre-agree future updates",
+     "url": "https://www.gov.uk/government/news/mhra-seeks-views-on-software-and-ai-medical-devices-improvements",
+     "source": "MHRA (GOV.UK)",
+     "date": "2026-12-11",
+     "tldr": "Draft UK guidance would let makers of AI and software devices agree an 'envelope' of planned changes at certification, avoiding a new regulatory process for each update; comments close 12 February 2027.",
+     "summary_md": "## What happened\nOn 11 December 2026 the UK's Medicines and Healthcare products Regulatory Agency (MHRA) published draft guidance on predetermined change control plans (PCCPs) for AI-enabled and other software medical devices, and opened it for public comment until 17:30 on 12 February 2027.\n\n## Why it matters\nAI models need retraining and updates. Under traditional rules, many changes trigger a new notification or conformity assessment, which slows fixes and improvements. A PCCP lets a maker agree in advance which kinds of change are allowed and how they will be tested. The US FDA already uses PCCPs; this brings Great Britain closer to that model. It is also the first delivered recommendation of the UK's National Commission into the Regulation of AI in Healthcare, whose 44 recommendations the government accepted in October.\n\n## Key details\n- **Optional:** manufacturers can choose whether to use a PCCP.\n- **Agreed at certification:** the plan is agreed with an approved body (the UK equivalent of an EU notified body) when the device is certified.\n- **\"Envelope of change\":** instead of listing every future update, makers define what may change, how changes will be made and assessed, and what evidence, testing, controls and monitoring apply.\n- **Limits:** changes must stay within the device's intended purpose. Anything outside the agreed boundary follows the normal route.\n- **Status:** draft, not for use yet. It anticipates the proposed Medical Devices (Amendment and Transitional Provisions etc.) Regulations 2026 and may change when those are final.\n- **Scope:** Great Britain. Northern Ireland follows different arrangements under the Windsor Framework.\n- **Next:** a consultation in 2027 on how AI devices should be qualified and classified.\n\n## Caveats\n- Draft guidance; final details may change.\n- Approved bodies will need the skills and capacity to judge complex change plans, which is a known bottleneck.\n- A broad envelope still needs strong post-market monitoring to catch performance drift.\n\n## Key terms\n- **PCCP:** a pre-agreed plan describing which future changes a device may undergo and how they will be validated.\n- **Approved body:** an organisation designated to assess whether devices meet UK requirements.\n- **Conformity assessment:** the process showing a device meets regulatory requirements.\n- **Intended purpose:** what the manufacturer says the device is for; it sets the regulatory boundaries.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "FDA clears Riverain's ClearRead CT Aorta, which measures the aorta on CT scans ordered for other reasons",
+     "url": "https://www.auntminnie.com/clinical-news/ct/news/16581045/riverain-technologies-riverain-gets-fda-clearance-for-clearread-ct-aorta",
+     "source": "AuntMinnie",
+     "date": "2026-12-10",
+     "tldr": "The 510(k)-cleared software automatically reports maximum aortic diameters in three segments on routine chest, abdominal and pelvic CT, to flag incidental widening for the radiologist.",
+     "summary_md": "## What happened\nRiverain Technologies received FDA 510(k) clearance for ClearRead CT Aorta, AI software that automatically measures the aorta on CT scans. AuntMinnie reported the clearance on 10 December 2026.\n\n## Why it matters\nAn enlarged (dilated) aorta, an early stage of aneurysm, usually causes no symptoms until it tears or ruptures, which is often fatal. Many dilations are visible on CT scans done for other reasons, such as lung or abdominal imaging, but are not measured or reported. Automatic \"opportunistic\" measurement could catch more of them early, when surveillance or treatment can help. This is the same idea as opportunistic coronary calcium scoring on routine chest CT, which Riverain already offers.\n\n## How it works\n- Builds a \"straightened\" view of the aorta along its centreline (a curved planar reformation), which the company says reduces measurement error.\n- Reports the maximum diameter in the ascending, descending and abdominal aorta.\n- Works on standard and low-dose chest, abdominal and pelvic CT, with or without contrast.\n- Results appear inside the radiologist's normal workflow, with no separate viewer.\n- It measures and flags; it does not diagnose. The radiologist decides.\n- It joins Riverain's ClearRead CT suite, which includes lung-nodule detection and coronary calcium scoring on non-gated chest CT.\n\n## Caveats\n- The reports give no accuracy data (such as error in millimetres or sensitivity for dilation) and no study size; claims come from the company.\n- Diameter thresholds for flagging are not stated.\n- Opportunistic findings create follow-up work and patient anxiety; health systems need a plan for who acts on the flags.\n\n## Key terms\n- **510(k):** the FDA route for devices shown to be substantially equivalent to one already on the market.\n- **Aortic dilation:** widening of the body's main artery, which can progress to an aneurysm.\n- **Opportunistic screening:** using scans done for one reason to look for other conditions.\n- **Curved planar reformation:** an image that unrolls a curved vessel into a straight view for measurement.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Bipartisan Policy Center asks Congress for conditional approvals, real-world data powers and sandboxes for clinical AI",
+     "url": "https://bipartisanpolicy.org/report/modernizing-fda-oversight-of-clinical-ai-recommendations-for-congress-and-the-fda",
+     "source": "Bipartisan Policy Center",
+     "date": "2026-12-10",
+     "tldr": "A Washington think-tank report recommends time-limited FDA authorizations tied to post-market evidence, mandatory real-world performance data, and clearer rules on which generative AI tools count as devices.",
+     "summary_md": "## What happened\nOn 10 December 2026 the Bipartisan Policy Center (BPC), a Washington think tank, published a report by Allison Kwon and Maya Sandalow on modernising FDA oversight of clinical AI. It makes separate recommendations for Congress (which would need new law) and for the FDA (under its current powers).\n\n## Why it matters\nThe FDA's device rules were written for products that do not change after approval. AI tools update, drift and, in the case of generative AI, can behave unpredictably. BPC reports carry weight with lawmakers from both parties, so these proposals map out options Congress may actually consider. They sit alongside the UK's PCCP consultation and the FDA's own debate about post-market monitoring.\n\n## Key details\n**For Congress**\n- Let the FDA grant **conditional, time-limited** authorization tied to collecting post-market evidence, with clear withdrawal rules.\n- Let the FDA **require real-world performance data** from manufacturers, exempt from Paperwork Reduction Act review.\n- Allow **time-limited regulatory sandboxes** to test new oversight approaches.\n- Create a **risk-based pathway** to verify that screening and risk-flagging tools work as claimed, without full diagnostic review.\n- **Fund** FDA staff with AI expertise and the infrastructure to oversee adaptive, generative and autonomous AI.\n\n**For the FDA now**\n- Clarify which generative AI tools fall under device authority.\n- Expand predetermined change control plan (PCCP) resources, including generative AI examples.\n- Develop consensus standards for generative AI and consider accrediting third-party evaluators.\n- Build shared infrastructure with makers and health systems to track performance across sites.\n- Clarify how responsibility is split between manufacturers and the hospitals that deploy AI.\n\n## Caveats\n- These are recommendations, not law or guidance.\n- Conditional approvals depend on the FDA being willing and able to withdraw products, which has been hard in the past for drugs.\n- Third-party evaluators are contested; the FDA's technology lead has warned they must be objective and open to newcomers.\n\n## Key terms\n- **Conditional authorization:** permission to market that depends on later evidence and can be withdrawn.\n- **Regulatory sandbox:** a controlled setting where new products or rules are tested with relaxed requirements.\n- **Real-world performance data:** evidence on how a device works in routine use.\n- **PCCP:** a pre-agreed plan for future changes to a device.",
+     "image": null
+    }
+   ]
+  }
+ ]
+}
