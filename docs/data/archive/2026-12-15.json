@@ -1,0 +1,286 @@
+{
+ "date": "2026-12-15",
+ "generated": "2026-12-15T02:34:43-05:00",
+ "ai_news": [
+  {
+   "id": "agents",
+   "name": "AI Agents",
+   "items": [
+    {
+     "kind": "news",
+     "title": "Google's free Gemini agent handles errands from one long chat, starting in the US, Canada, Australia and South Korea",
+     "url": "https://tech-ish.com/2026/12/14/google-gemini-agent-launch-free/",
+     "source": "tech-ish",
+     "date": "2026-12-14",
+     "tldr": "Google's Gemini app now has an Agent tab that can draft emails, watch prices and even phone businesses for you, at no charge.",
+     "summary_md": "Google began rolling out a personal agent (an AI that carries out tasks, not just answers) inside the Gemini app on 14 December, on phones, web, macOS and Windows. It keeps everything in one ongoing conversation and can work across Gmail, Calendar, Drive and Photos, send a morning briefing, and phone shops to compare quotes or check stock. Canada is in the first wave and gets the calling feature, but paying through Google Pay works only in the US for now. Gemini asks for approval before it sends messages or buys anything.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "OpenAI's Skydive lets ChatGPT drive a Mac from live video instead of screenshots",
+     "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+     "source": "The Decoder",
+     "date": "2026-12-14",
+     "tldr": "ChatGPT can now watch your screen as a video stream and click, type and switch apps in real time.",
+     "summary_md": "Earlier computer-use tools took a screenshot, acted, then took another. Skydive streams the whole desktop as video along with your spoken instructions, and OpenAI says it is more than 10 times as fast overall. On OSWorld 2.1, a test of everyday computer tasks, OpenAI reports about 2 minutes per task, down from 11. It is available in the macOS app for Business Premium users worldwide and for Pro subscribers outside the EEA, Switzerland and the UK. Weekly limits are tight: about 5 hours on the Pro 100 plan. The speed figures are OpenAI's own.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Meta's PSIVal test: its best personal agent passes 27.6% of months-long tasks, and rarely succeeds every time",
+     "url": "https://www.i-scoop.eu/meta-psival-personal-agents/",
+     "source": "i-SCOOP",
+     "date": "2026-12-14",
+     "tldr": "A new benchmark simulates weeks or months of someone's life and finds that AI agents often succeed once but seldom reliably.",
+     "summary_md": "PSIVal has 37 simulated scenarios, such as running a youth football season or coordinating care for an elderly parent. Meta's strongest model, Muse Wonder Full, passed 27.6% of runs at about $23 each. It passed at least once in five tries on about half the scenarios, but passed all five tries on only 2 of 37. Typical mistakes included treating silence as consent and dropping follow-ups. Meta tested only its own models and has not released the data or code, so outsiders cannot check the results.",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "models",
+   "name": "New Models",
+   "items": [
+    {
+     "kind": "news",
+     "title": "DeepSeek's V4.1-Flash-1214 update runs several tools at once and keeps its low price",
+     "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
+     "source": "The Decoder",
+     "date": "2026-12-14",
+     "tldr": "DeepSeek's open model now calls tools in parallel and scores much higher on coding tests than its October version.",
+     "summary_md": "DeepSeek updated its open-weight Flash model, meaning anyone can download and run it, here under the permissive MIT licence. It can now make parallel tool calls: using several tools at the same time instead of one after another. On Terminal-Bench 4.1, a test of command-line work, DeepSeek reports 61.1, up from 39.2 for the October version. Off-peak prices stay at $0.15 per million input tokens (chunks of text) and $0.60 per million output tokens. The scores come from DeepSeek itself, and the article says the model still trails the best closed models overall.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "ByteDance's Seed3D 3.0 turns one to six photos into detailed, editable 3D objects",
+     "url": "https://the-decoder.com/bytedances-seed3d-3-0-generates-3d-objects-with-4k-geometry-and-8k-textures/",
+     "source": "The Decoder",
+     "date": "2026-12-14",
+     "tldr": "The model builds 3D objects split into separate parts, ready for 3D printing or robot simulation.",
+     "summary_md": "Seed3D 3.0 takes one to six reference images and produces a 3D object at one of five detail levels, from rough sketch to printable model. It splits complex objects into sealed parts that can be edited separately. AI agents can then add mass, friction and joints so the object behaves realistically in robot testing. ByteDance says it beat rival models in an internal test with 120 professionals, but gives few details. It still struggles with faces and very small text, and no official price has been announced.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Grafana releases O11y-1 Flash, an open 27-billion-parameter model for troubleshooting software systems",
+     "url": "https://grafana.com/whats-new/2026-12-10-introducing-grafana-o11y-1-flash--an-open-weight-model-for-observability",
+     "source": "Grafana Labs",
+     "date": "2026-12-10",
+     "tldr": "A specialised open model helps AI agents find out why a computer system is misbehaving.",
+     "summary_md": "Grafana Labs, which makes dashboards for monitoring software, tuned this model for observability: working out what a running system is doing from its logs and measurements. It helps an agent pick the right data source, read tool results and recover when a tool call fails. The weights (the model's learned numbers) are open under the Apache 2.0 licence, and you have to host it yourself. Grafana labels it for research and development, and advises checking its output before acting on it.",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "fun",
+   "name": "Fun AI News",
+   "items": [
+    {
+     "kind": "news",
+     "title": "A developer talked his hometown into a 144 km² video game through a 10-year-old Echo Dot",
+     "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+     "source": "Quesma Blog",
+     "date": "2026-12-10",
+     "tldr": "Bartosz Kotrys built a playable version of his Polish spa town in three weeks of spare time, mostly by talking to an old smart speaker.",
+     "summary_md": "Kotrys rebuilt Kudowa-Zdrój, near the Czech border, as a browser game by giving spoken instructions to an old Echo Dot wired up to OpenAI's Codex coding agent. Players can paraglide from the spa park or fly a sailplane, and a local mountain spirit turns up on a swing. When an exercise trail was missing from the map, the agent found its blueprints on a public procurement website. About 1,000 people played in the first week, and his daughters walked to their grandparents' house inside the game.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "A historian let GPT-6.3 Astra run a microfilm scanner, and it learned the controls in 20 minutes",
+     "url": "https://explainx.ai/blog/gpt-6-3-astra-microfilm-scanner-humphries-20-minutes-december-2026",
+     "source": "explainx.ai",
+     "date": "2026-12-13",
+     "tldr": "An AI model operated a robotic microfilm reader for a historian, at about 3.7 seconds a page.",
+     "summary_md": "Historian Mark Humphries connected a robotic microfilm scanner to a computer and asked the model to save one sharp image per page, checking focus, zoom and page edges. It learned the software in about 20 minutes and then wrote itself a reusable how-to file. He estimates about 50 cents per reel. For comparison, an earlier project digitised some 10 million pages of First World War pension files largely by hand. It is one test on one reel, and a human still had to load the film.",
+     "image": null
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "cardiac",
+   "name": "AI in Cardiac Surgery, Robotics & AI Models",
+   "color": "#e11d48",
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Motion-capture AI turns 78,113 heart MRI scans into 3D movies and links heart movement to 39 new DNA regions",
+     "url": "https://www.eurekalert.org/news-releases/1155672",
+     "source": "Nature Communications (via EurekAlert)",
+     "date": "2026-12-14",
+     "tldr": "Tracking how every part of the heart wall moves shows risk and genetic signals that the usual pumping measure misses.",
+     "summary_md": "## What happened\nResearchers at the MRC Laboratory of Medical Sciences and Imperial College London analysed heart MRI scans from 78,113 UK Biobank volunteers. With a UK visual effects company, they adapted film-style motion capture to follow the left ventricle, the heart's main pumping chamber, through each beat. The paper appeared in *Nature Communications* on 14 December 2026.\n\n## Why it matters\nDoctors often summarise heart function with one number, the ejection fraction. That number can look normal while parts of the wall move abnormally. Here, about two-thirds of the new genetic signals would have been missed by conventional measures. For imaging AI, the lesson is that a full motion pattern holds information that a single summary number throws away.\n\n## How it works\n- **Tracking:** the method follows 1,200 points on the heart across 50 images per heartbeat, about 4.7 billion tracked points in total.\n- **Analysis:** AI looks for patterns in the resulting 3D animations, and the team compares them with genetic and health data.\n- **Genetics:** the study found 39 DNA regions newly linked to heart movement. Many of the genes involved are active outside heart muscle, in nerve, immune and scar-forming cells. Three independent genetic resources supported the links.\n- **Outcomes:** certain motion patterns were linked to a higher risk of heart attack, stroke or cardiovascular death over five years.\n- **Lifestyle:** smoking, air pollution, coffee, alcohol and weekly phone use were each associated with differences in motion.\n\n## Caveats\n- This summary relies on the press release; the full paper could not be opened. The release gives no effect sizes, so the strength of the risk link cannot be judged here.\n- The lifestyle links are correlations. Phone use probably stands in for other habits.\n- UK Biobank volunteers tend to be healthier than the general population, so results may not transfer directly to clinic patients.\n- Bayer part-funded the work and is discussing the DNA regions as drug targets.\n\n## Key terms\n- **Cardiac MRI:** a scan that films the beating heart without X-rays.\n- **Ejection fraction:** the share of blood the ventricle pushes out with each beat.\n- **Left ventricle:** the chamber that pumps blood to the body.\n- **UK Biobank:** a long-running research resource holding health, genetic and imaging data from volunteers.",
+     "image": null,
+     "authors": [
+      "Soodeh Kalaie",
+      "Declan P. O'Regan"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "GARY Score II: a TAVI risk score that adds patients' own health ratings beats older scores in 20,683 German patients",
+     "url": "https://research.draconitic.com/paper/c3vtx1psz88mz",
+     "source": "npj Digital Medicine (via Draconitic Research)",
+     "date": "2026-12-06",
+     "tldr": "A simple model with a bedside app predicts death in hospital after catheter valve replacement better than three older scores, though only moderately well.",
+     "summary_md": "## What happened\nA German team built and tested a score that estimates the risk of dying in hospital after TAVI, a procedure that replaces the aortic valve through a catheter. They published it in *npj Digital Medicine* on 6 December 2026, together with a decision-support app for use at the point of care.\n\n## Why it matters\nMany risk scores used for TAVI were built on surgical patients or on older procedures. They also rarely ask patients how they feel. The new score uses recent data and includes a short quality-of-life questionnaire. A better estimate can help a heart team discuss risk with a patient and plan care.\n\n## How it works\n- **Data:** 20,683 patients treated at 88 German centres between 2018 and 2022, from the German Aortic Valve Registry. They were split at random, half to build the score and half to check it.\n- **Inputs:** routine items such as age, sex, kidney function, lung disease, pumping function and emergency treatment, plus the EQ-5D index reported by the patient.\n- **Model:** multivariable logistic regression, a classic statistical method. This makes it easier to inspect than deep learning.\n- **Accuracy:** the AUC was 0.775 in the building group and 0.745 in the checking group. On the same data, STS scored 0.673, logiAKL 0.669 and FRANCE-2 0.649.\n- **Output:** four risk categories. The app accepts typed data or pulls from an internal TAVI database.\n\n## Caveats\n- An AUC near 0.75 is moderate. The score sorts groups of patients, and it cannot say what will happen to one person.\n- The checking group came from the same registry. Testing outside Germany is still needed.\n- It covers death in hospital only, not later survival or quality of life.\n- Automatic links to hospital record systems are planned, not built, and no forward-looking trial has been done.\n- News coverage reports that several authors have a patent application pending.\n\n## Key terms\n- **TAVI:** replacing the aortic valve through a blood vessel instead of open surgery (also called TAVR).\n- **AUC:** how well a model ranks higher-risk above lower-risk patients; 0.5 is chance, 1.0 is perfect.\n- **EQ-5D:** a short questionnaire on mobility, self-care, daily activities, pain and mood.\n- **Logistic regression:** a method that combines several factors into one probability.\n- **Calibration:** whether predicted risks match what actually happens.",
+     "image": null,
+     "authors": [
+      "Maria Zisiopoulou",
+      "Alexander Berkowitsch",
+      "Philipp Seppelt",
+      "Ralf Neuber",
+      "Bahman Darvishi",
+      "Lars Maier"
+     ],
+     "pdf_url": "https://www.nature.com/articles/s41746-026-03504-6.pdf"
+    },
+    {
+     "kind": "news",
+     "title": "Harvard, UC San Diego and Anthropic will build an AI 'supervisor' to check heart-failure AI advice",
+     "url": "https://www.news-medical.net/news/20261214/New-AI-supervisory-system-aims-to-improve-heart-failure-management.aspx",
+     "source": "News-Medical (Harvard Medical School)",
+     "date": "2026-12-14",
+     "tldr": "A US-funded project will build a second AI system whose job is to check the first one's heart-failure recommendations in real time.",
+     "summary_md": "## What happened\nHarvard Medical School announced its role in ADVOCATE, a programme run by the US health research agency ARPA-H. Working with UC San Diego Health and Anthropic, the team will build a supervisory system that checks an AI agent caring for people with heart failure. Harvard's part is worth up to $5.4 million. The whole programme is worth up to $62.7 million over four years, spread across many institutions.\n\n## Why it matters\nADVOCATE aims for an FDA-authorized AI agent that can support heart-failure patients around the clock. One of the hardest safety questions is who checks the agent while it is talking to a patient. Having one system watch another is one possible answer. If it works, it could shape what regulators expect from other clinical agents.\n\n## Key details\n- **The job:** check that each recommendation is accurate, safe and consistent with current evidence, quickly enough to matter during the conversation.\n- **The method:** \"constitutional AI\", in which a written set of values and rules guides the system. Here, the team will draft a \"clinical constitution\".\n- **Harvard's tasks:** core engineering, drafting the constitution and engaging with the FDA. Arjun Manrai leads the group.\n- **UC San Diego's plan:** a separate announcement describes three years of work. The first tests safety and accuracy, the second adds physician interaction, and the third puts the system into practice and studies it.\n- **Timeline:** Harvard expects the project to take 39 months, with benchmarks along the way.\n\n## Caveats\n- This is a funding announcement. There are no results, and FDA authorization is a goal.\n- An AI supervisor can share blind spots with the AI it checks. The announcement does not say how the supervisor itself will be validated.\n- The article does not spell out Anthropic's exact role.\n- It is a university release, so expect an optimistic tone.\n\n## Key terms\n- **Heart failure:** a condition in which the heart cannot pump enough blood for the body's needs.\n- **AI agent:** software that carries out multi-step tasks with some independence.\n- **Constitutional AI:** training or steering an AI with a written set of principles.\n- **ARPA-H:** a US agency that funds high-risk health research.",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "health-mgmt",
+   "name": "AI in Healthcare Management",
+   "color": "#0ea5e9",
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Two ambient AI scribes in 84 clinicians: less mental load in both groups, but only one group saved documentation time",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13862509",
+     "source": "ACI Open",
+     "date": "2026-12-11",
+     "tldr": "At a large academic health system, clinicians felt less burdened with AI scribes, but time savings depended on the group and were self-reported.",
+     "summary_md": "## What happened\nA team led from Johns Hopkins reported a pilot of two ambient AI scribes, tools that listen to a visit and draft the clinical note. The study covered 84 outpatient doctors and advanced practice providers in spring 2024. It was published in *ACI Open* on 11 December 2026.\n\n## Why it matters\nHospitals choosing a scribe want to know whether the product matters or whether any scribe will do. This study shows why that is hard to answer. One group did much better than the other, but the groups also differed in specialty and in experience with scribes.\n\n## How it works\n- **Cohort 1 (39 clinicians):** a month with a scribe built into the health record (Vendor B), then a month with a standalone phone app (Vendor A).\n- **Cohort 2 (45 clinicians):** a month with no scribe, then a month with Vendor B only.\n- **Measures:** the NASA-TLX workload survey, self-reported documentation time and patient-experience scores.\n- **Documentation time:** Cohort 1 went from 5.4 to 2.7 hours a day. Cohort 2 went from 5.2 to 4.5, a change that could be due to chance.\n- **Workload:** mental demand fell in both groups, from 13.7 to 4.9 and from 14.8 to 9.1.\n- **Burnout:** it fell slightly in Cohort 1 and did not change in Cohort 2.\n- **Patients:** experience scores stayed above 4.8 out of 5, with no significant change.\n\n## Caveats\n- Clinicians were not randomly assigned. Primary care made up 49% of Cohort 1 but 20% of Cohort 2.\n- Time was self-reported, not taken from record-system logs, and nobody formally checked note quality.\n- Cohort 1 used two products in a row, so practice alone may explain part of its gain.\n- The data date from 2024, and both products have probably changed since.\n\n## Key terms\n- **Ambient AI scribe:** software that turns a recorded conversation into a draft clinical note.\n- **NASA-TLX:** a survey that rates how demanding a task feels.\n- **EHR:** electronic health record, the hospital's digital chart.\n- **Confounding:** when another difference between groups could explain a result.",
+     "image": null,
+     "authors": [
+      "Tej D. Azad",
+      "A. K. Menta",
+      "J. A. Riddler"
+     ]
+    },
+    {
+     "kind": "news",
+     "title": "Canadian Medical Association opens a $10M lab to test AI tools used in primary care",
+     "url": "https://digitaljournal.com/article/canadas-doctors-put-10-million-into-testing-ai-tools",
+     "source": "Digital Journal",
+     "date": "2026-12-14",
+     "tldr": "Canada's doctors will fund independent checks of AI tools, after an Ontario audit found that approved scribes often got drugs wrong.",
+     "summary_md": "## What happened\nThe Canadian Medical Association (CMA) launched the Health AI Evaluation Lab on 14 December 2026. The CMA Foundation is providing $10 million over five years. Women's College Hospital in Toronto hosts the lab through its virtual-care research institute, and Dr. Onil Bhattacharyya directs it.\n\n## Why it matters\nClinics are buying AI tools faster than regulators and professional bodies can assess them. Many tools are built outside Canada. An independent lab could give family doctors evidence that does not come from the seller. It starts in Ontario and plans to expand to Quebec and British Columbia.\n\n## Key details\n- **Scope:** AI and digital health tools used in primary care. The lab will also look at long-term viability and environmental impact.\n- **Who helps:** patients and healthcare partners will help design the evaluations.\n- **Track record:** the host institute has done more than 18 provincial and national digital health evaluations in three years.\n- **Demand:** in an October 2026 OntarioMD survey of over 1,600 respondents, 58% had used an AI scribe. About 72% look to provincial associations to check safety and effectiveness.\n- **The warning sign:** Ontario's auditor general reviewed how the province approved scribe vendors. In tests with two simulated visits, 12 of 20 approved systems recorded a different drug from the one prescribed, and 9 invented information. Accuracy of notes counted for only 4% of a vendor's score.\n\n## Caveats\n- The lab is new and has no findings yet.\n- The article gives no dates for first reports or for the move into other provinces.\n- The audit used only two simulated visits, so its counts show a problem exists but do not give real-world error rates.\n- Nothing in the article says the lab can stop a tool from being sold.\n\n## Key terms\n- **Primary care:** first-contact care, such as a family doctor.\n- **AI scribe:** software that drafts visit notes from a conversation.\n- **Auditor general:** an independent officer who checks how a government spends money and runs programmes.\n- **Hallucination:** when an AI states something that was never said or is not true.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Academic leaders say every hospital AI tool needs a named owner, a monitoring budget and a pre-agreed off switch",
+     "url": "https://healthcareitnews.com/news/amc-leaders-make-case-tougher-hospital-ai-oversight",
+     "source": "Healthcare IT News",
+     "date": "2026-12-11",
+     "tldr": "Experts from Stanford, Columbia and UC San Diego explain how hospitals should watch AI after it goes live, and when to suspend it.",
+     "summary_md": "## What happened\n*Healthcare IT News* interviewed three academic leaders about overseeing AI in hospitals: Nigam Shah (Stanford), Shalmali Joshi (Columbia) and Karandeep Singh (UC San Diego Health). Their shared message is that approving a tool is only the start. Tools can get worse over time, and someone must be responsible for noticing.\n\n## Why it matters\nMany hospitals review an AI tool once, at purchase. But patients, equipment and clinical habits change, and a model trained on old data can drift. Without an owner and a budget for monitoring, a failing tool may go unnoticed. The advice here is concrete enough to turn into a policy.\n\n## Key details\n- **Split the responsibility three ways (Shah):** IT answers for the system working, the vendor for technical performance, and clinical leaders for patient outcomes. Each part needs a named person.\n- **Use a standing committee (Joshi):** modelled on the pharmacy and therapeutics committee that oversees drugs. It should have the power to suspend a tool, on terms agreed in advance.\n- **Know the triggers (Singh):** lasting changes in alert numbers or override rates, falling accuracy, gaps between patient groups, or staff concerns.\n- **Make reporting easy:** front-line staff need a quick way to flag odd behaviour.\n- **Fund it every year:** monitoring is a running cost, not a one-off project.\n- **Help small hospitals:** share evaluation teams across a region, or let academic centres monitor on their behalf.\n\n## Caveats\n- These are expert opinions. The article offers no data showing that this approach improves safety.\n- All three work at large academic centres with more resources than most hospitals.\n- Retraining is not a simple fix, because a tool in use changes the outcomes it later learns from.\n\n## Key terms\n- **Model drift:** loss of accuracy as real-world data move away from the training data.\n- **Override rate:** how often clinicians dismiss an AI alert.\n- **Pharmacy and therapeutics committee:** the hospital group that decides which drugs are used and how.\n- **Hub-and-spoke:** a large centre supporting several smaller sites.",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "pharma-reg",
+   "name": "Pharmaceutical Regulation",
+   "color": "#8b5cf6",
+   "items": [
+    {
+     "kind": "paper",
+     "title": "LEXI: an AI tool triaged generic-drug files for two African regulators with 92% accuracy, in 1.5 hours instead of 16",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13250854/",
+     "source": "Frontiers in Medicine",
+     "date": "2026-05-27",
+     "tldr": "A small language model run on local computers sorted generic-medicine applications by quality risk nearly as well as expert assessors in South Africa and Botswana.",
+     "summary_md": "## What happened\nResearchers, working with staff of SAHPRA, South Africa's medicines regulator, built a tool called LEXI. It reads generic-medicine application files and sorts them into high or low quality risk. They tested it on files from SAHPRA and from BoMRA, Botswana's regulator. The study came out in May 2026.\n\n## Why it matters\nMany regulators have more applications than assessors. Risk-based review means spending the most expert time on the riskiest files, but the sorting itself is slow. If a tool can do a reliable first pass, scarce reviewers can focus on judgement. It is also a rare example of regulatory AI tested with African data.\n\n## How it works\n- **Model:** Llama 3.1 (8B), an open model small enough to run on local computers. It looks up facts before answering, using sources such as WHO Prequalification and DrugBank.\n- **Task:** score 15 critical quality attributes for each file.\n- **Development:** 210 past SAHPRA files.\n- **Test:** 60 separate files, 30 from each regulator. Two SAHPRA assessors judged each one without seeing LEXI's answer.\n- **Accuracy:** 55 of 60 files correct (91.7%; 95% CI 81.6–97.2%).\n- **Errors:** it caught 31 of 32 high-risk files, and wrongly flagged 4 of 28 low-risk files.\n- **Time:** about 1.5 hours per file, against about 16 by hand.\n\n## Caveats\n- Sixty files is a small test, and the tool is a proof of concept.\n- The one missed high-risk file matters more than the four false alarms, but the pass mark treated all errors alike.\n- The model handled calculation-based criteria poorly.\n- It gives no confidence score, and drift monitoring is not in place yet.\n- Training data included no fixed-dose combinations, and messy file naming hurt performance.\n- The authors say final decisions must stay with human assessors.\n\n## Key terms\n- **Generic medicine:** a copy of an original drug with the same active ingredient.\n- **Dossier:** the full file of evidence a company submits for approval.\n- **Critical quality attribute:** a property that must stay within limits for a drug to be safe and effective.\n- **Retrieval-augmented generation:** having an AI look up documents before it answers.\n- **Sensitivity:** the share of truly high-risk files the tool catches.",
+     "image": null,
+     "authors": [
+      "Lorraine Danks",
+      "Boitumelo Semete-Makokotlela",
+      "Christelna Reynecke",
+      "Seima Dijeng",
+      "Bathusi Kgosietsile",
+      "Japie van Tonder"
+     ]
+    },
+    {
+     "kind": "news",
+     "title": "When AI agents enter drug factories, the key question is what they are allowed to decide",
+     "url": "https://www.pharmtech.com/view/pharmas-next-ai-problem-is-authority",
+     "source": "Pharmaceutical Technology",
+     "date": "2026-08-27",
+     "tldr": "A commentary argues that drug makers must set written limits on what AI agents may do, because checking the final output is not enough.",
+     "summary_md": "## What happened\nIn *Pharmaceutical Technology*, Brian Drapeau argues that AI governance in drug manufacturing is asking the wrong question. Most rules ask whether an AI's output is correct and whether a person reviewed it. AI agents, which plan and carry out several steps on their own, raise another question: what are they authorised to decide?\n\n## Why it matters\nFDA has already acted on weak oversight. In an April 2026 warning letter to Purolea Cosmetics Lab, it criticised the firm for using AI agents to write specifications, procedures and batch records without proper review. FDA said a person authorised by the quality unit must review and clear AI output used for manufacturing compliance. The same principle will apply as agents do more.\n\n## Key details\n- **Existing rules:** the article points to 21 CFR 211.22 (powers of the quality unit) and 211.68 (control of automated systems), plus the EU's draft Annex 22 on AI.\n- **Authority envelope:** write down what the agent may observe, interpret, recommend, decide and execute, and where a human must approve.\n- **Least privilege:** give it only the access that the task needs.\n- **Start narrow:** ask for more evidence before widening its role.\n- **Track the path:** record inputs, exclusions and intermediate steps. An agent that quietly leaves out a data set can distort a report that looks fine.\n- **Keep checks independent:** a second agent on the same underlying model may repeat the same mistake.\n- **Name an owner:** set acceptance criteria and clear conditions for stopping.\n\n## Caveats\n- This is one author's opinion from August 2026, not official guidance.\n- He says himself that manufacturing rules have no framework written for agents, and that some of his points are inferences.\n- Annex 22 was still a draft when he wrote, so its wording may change.\n\n## Key terms\n- **GMP:** good manufacturing practice, the quality rules for making medicines.\n- **Quality unit:** the group in a drug company with the power to approve or reject products and records.\n- **Batch record:** the documented history of how one batch was made.\n- **Segregation of duties:** splitting tasks so that nobody approves their own work.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "ISPE author: training staff to use AI should count as a manufacturing quality control, not an optional extra",
+     "url": "https://ispe.org/pharmaceutical-engineering/ispeak/artificial-intelligence-ai-upskilling-now-good-manufacturing",
+     "source": "ISPE iSpeak",
+     "date": null,
+     "tldr": "A post from the pharmaceutical engineering society sets out a five-level plan for teaching factory staff to use AI and check its work.",
+     "summary_md": "## What happened\nAbhinav Arora, writing on the blog of ISPE (the International Society for Pharmaceutical Engineering), argues that drug makers should train their people before they scale up AI. He treats AI skills as part of good manufacturing practice (GMP), the quality rules for making medicines. The page shows no date, but its sources run to May 2026.\n\n## Why it matters\nA rule that \"a human must review the output\" only works if that person can spot a wrong answer. AI text reads smoothly even when it is false. In a drug factory, an unchecked error can end up in a procedure, an investigation or a batch record. Inspectors already expect staff to be trained for their tasks, so AI use is a natural extension.\n\n## Key details\n- **The gap:** he cites a 2025 McKinsey report in which 92% of companies plan to spend more on AI, but only 1% of leaders call their company mature in using it.\n- **The warning:** FDA's April 2026 letter to Purolea criticised AI-made documents that qualified staff had not properly reviewed.\n- **The roadmap:** five levels, running from awareness, safe use and functional application to governance and transformation led by internal champions.\n- **The method:** hands-on exercises on real work, such as rewriting a deviation report and checking it against source records.\n- **For leaders:** separate training on choosing uses, governance and preventing \"shadow AI\".\n- **Measuring success:** track documentation rework, review cycles and CAPA acceptance, not attendance.\n\n## Caveats\n- This is a blog opinion, not an ISPE standard or a regulator's requirement.\n- The workshop feedback it cites gives no number of participants.\n- It offers no data showing that training reduces AI-related errors.\n\n## Key terms\n- **Deviation:** a recorded departure from an approved procedure.\n- **CAPA:** corrective and preventive action, the formal process for fixing a problem and stopping it from recurring.\n- **Shadow AI:** staff using AI tools that the company has not approved.\n- **ICH Q9(R1):** the international guideline on managing quality risk in medicines.",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "devices",
+   "name": "Medical Devices",
+   "color": "#10b981",
+   "items": [
+    {
+     "kind": "news",
+     "title": "FDA clears Hemotag Vitals, a 30-second chest test that times how the heart's valves open and close",
+     "url": "https://cardiovascularbusiness.com/topics/clinical/heart-failure/fda-clears-ai-enabled-device-and-software-measuring-cardiac-timing-intervals",
+     "source": "Cardiovascular Business",
+     "date": "2026-12-10",
+     "tldr": "A small sensor system and phone app can now be used in the US to measure the heart's mechanical timing in people with heart failure.",
+     "summary_md": "## What happened\nAventusoft, a company in Boca Raton, Florida, received FDA 510(k) clearance for Hemotag Vitals and its analysis software. The system measures cardiac timing intervals, the tiny gaps between steps of a heartbeat, in people with heart failure. *Cardiovascular Business* describes it as AI-enabled.\n\n## Why it matters\nAn ECG shows the heart's electrical signal but not how well the heart moves. Echocardiography shows movement but needs a trained operator. A 30-second test that can be repeated at home could help care teams follow patients between visits, when many get worse unnoticed.\n\n## How it works\n- **Sensors:** three chest sensors pick up vibrations from the heart, alongside a single-lead ECG.\n- **Software:** a phone app works out when the mitral and aortic valves open and close.\n- **Output:** intervals such as left ventricular ejection time and systolic time ratio. Clinicians can follow trends by fixed threshold, percentage change or change from a rolling daily average.\n- **Where:** the company says it can be used in hospital, in clinics, on home visits and at home.\n- **Evidence cited:** a prospective randomized study at Memorial Healthcare System in Florida. Checks during the move from hospital to home reportedly helped reduce early heart-failure readmissions compared with usual care.\n\n## Caveats\n- The coverage gives no sample size or effect size for that study.\n- The company says the device could show decline hours to weeks before an event. The article cites no independent evidence for this.\n- The article does not explain what the AI part does, or whether the software may be updated under a pre-agreed plan.\n- A 510(k) shows similarity to an existing device. It does not prove that patients live longer or stay out of hospital.\n\n## Key terms\n- **510(k):** the FDA route for devices that are substantially equivalent to one already on the market.\n- **Systolic time ratio:** the time the heart spends building pressure divided by the time it spends ejecting blood; it tends to rise when pumping weakens.\n- **Single-lead ECG:** a heart electrical recording from one viewpoint.\n- **Readmission:** returning to hospital soon after discharge.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Synaptiq wins an EU CE mark for AI that outlines both tumours and healthy organs for radiotherapy",
+     "url": "https://www.artiverse.ca/synaptiqs-ai-platform-wins-european-clearance-for-radiotherapy-planning/",
+     "source": "Artiverse",
+     "date": "2026-11-26",
+     "tldr": "A Romanian start-up's software can now be sold in Europe to draft the outlines that guide radiation treatment, with doctors approving each one.",
+     "summary_md": "## What happened\nSynaptiq, a start-up founded in Cluj-Napoca, Romania, in 2021, announced a Class IIa CE mark for tumour contouring in its Mediq RT platform. The mark falls under the EU Medical Device Regulation (MDR). The company announced it on 18 November 2026.\n\n## Why it matters\nBefore radiotherapy, someone must outline the tumour and the nearby organs on each scan. This is slow, and experts often draw slightly different lines. Software that drafts healthy organs is already common. Tumours are harder, because they vary so much in shape and position. Synaptiq claims to be the first European product cleared to do both in one workflow.\n\n## How it works\n- **Input:** CT and MRI scans.\n- **Output:** draft outlines of the tumour and the organs at risk.\n- **Human check:** radiation oncologists and medical physicists review and approve every outline.\n- **Time saved:** the company reports an average 92.6% cut in CT contouring time, including the time spent on review.\n- **Assessment:** TÜV Rheinland reviewed technical documents, software development, risk management, usability, clinical evaluation, post-market surveillance and the ISO 13485 quality system. Synaptiq says the final audit closed with no nonconformities.\n\n## Caveats\n- The time saving is the company's own figure. The article cites no peer-reviewed study and gives no figure for MRI.\n- Speed is not accuracy. The article does not report how closely the outlines match expert ones.\n- Fast drafts can encourage automation bias, where reviewers accept a suggestion too easily.\n- The article is unclear on whether the new certificate covers organs as well as tumours.\n- The site says its content is largely AI-generated, so check the details with the company.\n\n## Key terms\n- **CE mark:** the label showing that a product meets EU requirements and can be sold there.\n- **Class IIa:** a medium-low risk class under EU device rules.\n- **Contouring:** drawing the borders of a tumour or organ on a scan.\n- **Organs at risk:** healthy organs that radiation should avoid.\n- **ISO 13485:** the international quality-management standard for medical devices.",
+     "image": null
+    },
+    {
+     "kind": "paper",
+     "title": "Accurate is not the same as useful: Berkeley statisticians propose how to test whether an AI device improves treatment",
+     "url": "https://arxiv.org/abs/2608.19501",
+     "source": "arXiv",
+     "date": null,
+     "tldr": "A new framework separates 'does this AI result tell us who benefits?' from 'does acting on it lead to better outcomes?'",
+     "summary_md": "## What happened\nThree biostatisticians at the University of California, Berkeley, posted a framework for judging diagnostic tests and AI-enabled medical devices. It looks past accuracy and asks whether the device's output leads to better treatment decisions. The arXiv number places it in August 2026.\n\n## Why it matters\nMost AI devices are judged on sensitivity and specificity. A tool can score well on both and still change nothing for patients, for example because doctors already had the same information. Regulators and payers increasingly want evidence of benefit. This paper gives that idea a precise definition and a way to estimate it.\n\n## How it works\n- **Question 1, explanatory:** does the test result help explain why a treatment works better in some patients, beyond what age, sex and other basics already show?\n- **Question 2, pragmatic:** if we choose treatments with the best possible rule, do outcomes improve when the rule can use the test result?\n- **Estimation:** the authors use targeted learning, a method that combines machine learning with valid error bars. Rules are learned on one part of the data and checked on another.\n- **Simulation:** with 2,000 patients, the pragmatic estimate matched the true value (0.314). Error bars covered the truth 96.4% of the time, against a 95% target. With 250 patients, coverage fell to 91.4%.\n- **Example:** in synthetic colorectal cancer data, knowing a tumour's KRAS gene status added about 8 to 13 days of average survival. The uncertainty ranges included zero.\n\n## Caveats\n- It has not been tested on a real AI device. The cancer example uses synthetic data.\n- The results hold only if all factors affecting both treatment and outcome were measured, and if every type of patient could have received either treatment.\n- Small studies may give error bars that are too narrow.\n- The paper is a preprint, so this version may not have been peer reviewed.\n\n## Key terms\n- **Causal inference:** methods for estimating what an action changes, not just what it is linked to.\n- **Treatment-effect heterogeneity:** when a treatment helps some people more than others.\n- **Treatment rule:** a recipe that assigns a treatment based on patient information.\n- **Confidence interval coverage:** how often the error bars contain the true value.",
+     "image": null,
+     "authors": [
+      "Wenxin Zhang",
+      "Rachael Phillips",
+      "Mark van der Laan"
+     ],
+     "pdf_url": "https://arxiv.org/pdf/2608.19501"
+    }
+   ]
+  }
+ ]
+}
