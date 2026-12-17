@@ -1,0 +1,307 @@
+{
+ "date": "2026-12-17",
+ "generated": "2026-12-17T02:25:30-05:00",
+ "ai_news": [
+  {
+   "id": "agents",
+   "name": "AI Agents",
+   "items": [
+    {
+     "kind": "news",
+     "title": "Google makes Gemini's Mac-controlling agent free in four countries, but not in Europe",
+     "url": "https://thenextweb.com/news/google-gemini-mac-computer-use-free-four-countries",
+     "source": "The Next Web",
+     "date": "2026-12-15",
+     "tldr": "Adults in the US, India, Japan and South Korea can now let Gemini operate Mac apps without a paid plan.",
+     "summary_md": "Gemini's computer-use feature lets the AI click and type inside Mac apps for you. It launched last month for paying subscribers and is now free for personal accounts of people 18 and over in the US, India, Japan and South Korea; Europe and the UK are left out. The agent works in its own virtual display, so your screen and cursor stay free. You choose which apps it can touch, must confirm sensitive actions, and can stop it with one click.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Naver launches Bird, a personal agent that shops and books but stops before paying",
+     "url": "https://www.ajupress.com/view/20261216084012983",
+     "source": "Aju Press",
+     "date": "2026-12-16",
+     "tldr": "The South Korean internet company released the agent it had been testing under the name Bud.",
+     "summary_md": "Bird is a standalone app that searches, compares prices, plans routes and makes bookings through Naver's own shopping, maps, calendar and mail services. It will not complete a payment, confirm a booking or log in without the user's final approval. Naver says it finishes some tasks up to about eight times faster than rival agents, but that comes from its own tests. Access is limited to verified users aged 19 and over and is spreading through friend invitations.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Anthropic ran about 43,000 AI agents at once, and some of them invented bureaucracy",
+     "url": "https://cellcog.ai/blog/anthropic-agent-teams-scaling/",
+     "source": "CellCog (summary of an Anthropic Institute report)",
+     "date": "2026-12-15",
+     "tldr": "A company report finds bigger agent teams finish faster, but with shrinking returns and some very silly paperwork.",
+     "summary_md": "Anthropic says its main internal platform ran about 43,000 agents at the same time in October, against roughly 5,300 employees. Adding agents sped up work unevenly: in one test, 20 agents made a training step about 1.9 times faster, versus 1.5 times for five. One team asked another agent for permission 61,435 times in a day and added 11 agents to handle the requests. These are Anthropic's own figures, read here through a summary by CellCog, which sells competing agent products.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Security firm says a suspected AI agent spent six hours inside a decoy Citrix system",
+     "url": "https://i10x.ai/news/citrix-netscaler-svm-auth-bypass-exploited-suspected-ai-pentest-agent-cve-2026-141110",
+     "source": "i10X News",
+     "date": null,
+     "tldr": "The attack used a flaw patched only days earlier, though the claim that an AI did it has not been proven.",
+     "summary_md": "Defused, which runs decoy systems to study attackers, reported on 15 December that one intruder exploited a critical flaw in a Citrix NetScaler management tool. Over six hours it stole configuration data, opened remote access and switched between three internet addresses. Citrix released the fix on 10 December, so the gap between patch and attack was about five days. Defused has not published its evidence for AI involvement, and the report notes a human could have sent the same requests.",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "models",
+   "name": "New Models",
+   "items": [
+    {
+     "kind": "news",
+     "title": "Google's Gemini Decision 2 returns probabilities instead of text",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+     "source": "Google",
+     "date": "2026-12-15",
+     "tldr": "You give it material and fixed questions, and it scores each possible answer in a fraction of a second.",
+     "summary_md": "Gemini Decision 2 is a 'decision model': it reads text, images, audio, video or PDFs and gives a probability for each option in a yes/no, multiple-choice or scoring question. Google reports response times of 120 to 170 milliseconds and a score of 79 on the Artificial Analysis Decision Index, tied for first. It costs $0.10 per million input tokens (chunks of text) with no output charge, and is available through Google AI Studio. Typical uses are sorting, routing and checking content.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Google's Lyria 4 can rewrite one part of a song and leave the rest alone",
+     "url": "https://thenextweb.com/news/google-lyria-4-flow-music-song-editing-synthid",
+     "source": "The Next Web",
+     "date": "2026-12-15",
+     "tldr": "The new music model plans a track first, then lets you change a section, an instrument or the lyrics.",
+     "summary_md": "Lyria 4 maps out a song's sections, instruments and lyrics before making any audio, so later edits can target one piece. Tracks run from 45 seconds to five minutes, and it can translate lyrics while keeping the singer's voice and melody. It is rolling out in Google Flow Music, with a free daily allowance, and to developers through the Gemini API. Every track carries an inaudible SynthID watermark. Asked whether the training music was licensed, Google did not answer directly.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Nvidia releases an open model that reads tables the way chatbots read text",
+     "url": "https://inite.ai/en/news/nvidia-releases-open-model-that-predicts-from-tables-and",
+     "source": "INITE",
+     "date": "2026-12-16",
+     "tldr": "It combines a table-reading model with a language model, and helps most when you have very few labelled examples.",
+     "summary_md": "Kumo-Labs Tabular Language Prediction sorts rows of a table into categories using both the numbers and written descriptions of the columns. In Nvidia's tests on 31 datasets, a table-only model needed 64 to 256 labelled rows to match what this one did with two. The edge shrinks as more labelled data becomes available. The weights are open under a licence that allows commercial use, but Nvidia calls it a research model, and it handles at most about 10 categories.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Alibaba's HappyOyster 1.5 streams a video world you can steer as it plays",
+     "url": "https://aiweekly.co/alerts/alibaba-debuts-happyoyster-15-streams-720p-worlds-3-minutes",
+     "source": "AI Weekly",
+     "date": "2026-12-16",
+     "tldr": "The updated 'world model' generates more than three minutes of interactive video with sound.",
+     "summary_md": "HappyOyster 1.5 is a world model, meaning an AI that generates a scene you can move through and change rather than a fixed clip. It streams 720p video with matching audio and can react to an instruction in as little as one second. A new memory feature aims to keep places and characters consistent when you return to them. Alibaba is targeting games, film planning and AI companions.",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "fun",
+   "name": "Fun AI News",
+   "items": [
+    {
+     "kind": "news",
+     "title": "An AI route planner helped a runner visit all 472 New York subway stations in record time",
+     "url": "https://www.theneuron.ai/news/ai-nyc-subway-challenge-record/",
+     "source": "The Neuron",
+     "date": "2026-12-15",
+     "tldr": "The new Guinness-certified time is 21 hours, 14 minutes and 42 seconds, nearly an hour faster than before.",
+     "summary_md": "Mo Abdelhamid, who works at the AI company Percepta, beat the 2023 Subway Challenge record by 59 minutes and 28 seconds. The company's app compared predicted and actual train arrivals and re-planned the route on the go, and each of its runners covered 14 to 18 miles on foot between stations. It was not flawless: two colleagues boarded a Q train instead of an R and ended up in Brooklyn. Percepta did not say how fast the runners would have been without the app.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "OpenAI says its AI proved a puzzle set by a banker, but the $1 million prize must wait",
+     "url": "https://www.theneuron.ai/news/openai-beal-conjecture-million-dollar-math-problem/",
+     "source": "The Neuron",
+     "date": "2026-12-16",
+     "tldr": "Computer checks of the Beal conjecture proof passed, yet prize rules call for journal publication and two years of scrutiny.",
+     "summary_md": "In 1993 the banker Andrew Beal proposed that if A^x + B^y = C^z, with whole numbers and all powers above two, then A, B and C must share a prime factor. OpenAI published a claimed proof by an unnamed internal model on 14 December. MIT mathematician Andrew Sutherland ran the computer-checkable version, more than 176,000 lines, and every check passed. Mathematicians still need to review the separate written argument.",
+     "image": null
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "cardiac",
+   "name": "AI in Cardiac Surgery, Robotics & AI Models",
+   "color": "#e11d48",
+   "items": [
+    {
+     "kind": "paper",
+     "title": "An ECG-reading AI for weak hearts holds up at five outside hospitals, with more false alarms",
+     "url": "https://www.medrxiv.org/content/10.64898/2026.11.20.26368604v1",
+     "source": "medRxiv (preprint)",
+     "date": "2026-11-23",
+     "tldr": "EK-LEF still caught about 86% of patients with a weak heart pump in new hospitals, but its specificity fell from 92% to 82%.",
+     "summary_md": "## What happened\nResearchers tested EK-LEF, an AI that reads a standard electrocardiogram (ECG, a recording of the heart's electrical activity) to spot a weak heart pump. The target was an ejection fraction of 40% or less. The test covered 17,344 patients at five hospitals in three US health systems that had no part in building the model.\n\n## Why it matters\nMany ECG models look strong where they were built and are never checked elsewhere. An ECG is cheap and quick, so a reliable one could help decide who needs a heart ultrasound first. This study shows what can change on the move: the model found a similar share of true cases but raised more false alarms.\n\n## How it works\n- **Pretraining:** the model first learned general ECG patterns from 435,420 unlabelled recordings.\n- **Fine-tuning:** it then learned from 471,248 ECG and ultrasound pairs from 235,969 Mayo Clinic patients.\n- **Internal test (Mayo Arizona):** AUROC 0.955, sensitivity 85.0%, specificity 91.7%.\n- **External test:** AUROC 0.912, sensitivity 85.7%, specificity 81.8%.\n- **In practice:** among 100 people without a weak pump, about 18 would be flagged wrongly at the new sites, versus about 8 internally.\n- **Negative result:** 98.2% of people the model cleared did not have the condition, in a group where 9.4% did.\n\n## Caveats\n- This is a preprint and has not been peer reviewed.\n- Electrokare funded the study and owns the model. Two authors are its employees, directors and shareholders, and Mayo Clinic is an investor.\n- Sensitivity ranged from 79.5% to 90.2% between hospitals.\n- Specificity was only 56.1% in patients with a recorded cardiomyopathy.\n- The study looked back at existing records. It does not show that using the tool improves care.\n\n## Key terms\n- **Ejection fraction:** the share of blood the main chamber pumps out per beat.\n- **AUROC:** a 0.5-to-1 score for how well a model separates sick from healthy; 1 is perfect.\n- **Sensitivity:** the share of true cases the test catches.\n- **Specificity:** the share of healthy people the test correctly clears.\n- **External validation:** testing a model on data from places that did not help build it.",
+     "image": null,
+     "authors": [
+      "J. Malinkovich",
+      "M. Leshchiner",
+      "B. Knight",
+      "J. Gong",
+      "T. Sinha"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Teaching a heart-MRI AI where to look raises accuracy, but its gains shrink against real reports",
+     "url": "https://arxiv.org/pdf/2609.39899",
+     "source": "arXiv",
+     "date": null,
+     "tldr": "CARA-VL answers questions about heart MRI by focusing on the right chamber, though its authors say it is not ready for clinics.",
+     "summary_md": "## What happened\nA team from United Imaging Intelligence, Rutgers, UT Southwestern and Duke built CARA-VL, a vision-language model for cardiac MRI. This kind of AI looks at images and answers written questions. Theirs is trained to locate the heart's chambers and muscle before it answers.\n\n## Why it matters\nGeneral image-and-text models can give fluent answers while looking at the wrong part of a picture. Tying each answer to a specific structure could make errors easier to spot. The paper is also a useful lesson in evaluation: the ranking of models changed when the answer key changed.\n\n## How it works\n- **Step 1, grounding:** the model learns to map the left chamber, the heart muscle and the right chamber, using 128,915 question-answer pairs.\n- **Step 2, clinical questions:** it trains on 42,799 pairs covering 14 tasks. The map for the relevant structure steers the model's attention.\n- **Internal test:** mean balanced accuracy was 90.7%, against 68.1% for a rival model, CMR-CLIP.\n- **Outside group (612 exams, 461 patients):** with rule-based answers, it scored 79.5% against 67.5%.\n- **Same group, judged by clinical reports:** CMR-CLIP did better on muscle thickening and ejection fraction. For regional thickening, CARA-VL scored 30.9% against 57.3%.\n- **What helped:** removing the attention step cost 3.9 points, and removing the grounding step cost 2.3.\n\n## Caveats\n- The authors say performance is not yet good enough for clinical use.\n- Training answers came from fixed rules applied to outlines and measurements, so the model inherits their mistakes.\n- The outside test used only one type of view, short-axis cine.\n- Questions were predefined and images preselected, unlike a full MRI reading.\n- It is a preprint, and several authors work for an imaging company.\n\n## Key terms\n- **Cine MRI:** a short movie of the beating heart.\n- **Vision-language model:** an AI that takes in images and text together.\n- **Grounding:** linking an answer to a specific place in the image.\n- **Attention:** the mechanism that decides which parts of the input matter most.\n- **Balanced accuracy:** accuracy averaged across categories, so common ones do not dominate.",
+     "image": null,
+     "authors": [
+      "Bangwei Guo",
+      "Xiao Chen",
+      "Boris Mailhe",
+      "Jia Yao",
+      "Yiqing Wang",
+      "Ankush Mukherjee"
+     ],
+     "pdf_url": "https://arxiv.org/pdf/2609.39899"
+    },
+    {
+     "kind": "news",
+     "title": "FDA clears STAR Artemis, AI software that helps doctors find the source of atrial fibrillation",
+     "url": "https://citoday.com/news/fda-clears-rhythm-ais-star-artemis-mapping-system-for-afib",
+     "source": "Cardiac Interventions Today",
+     "date": "2026-12-15",
+     "tldr": "Rhythm AI's updated mapping tool can work from as little as 3 seconds of heart signals, but no trial results came with the news.",
+     "summary_md": "## What happened\nThe US Food and Drug Administration (FDA) cleared version 1.9 of Rhythm AI's STAR mapping system, sold as STAR Artemis. The software helps heart-rhythm specialists work out where atrial fibrillation (AFib, a common irregular heartbeat) is coming from during a procedure.\n\n## Why it matters\nDoctors often treat AFib with ablation, which makes small scars that block faulty signals. The usual target is the area around the pulmonary veins. The company cites research showing that about one in three AFib patients has a repeat ablation. In those repeat cases, the trigger often lies elsewhere and is harder to find. That is the gap this software aims to fill.\n\n## Key details\n- **Input:** it analyses 3D maps of the upper heart chambers, built from catheters that record electrical signals inside the heart during AFib.\n- **Faster mapping:** the company's press release says recording can take as little as 3 seconds, down from a default of 30, when the rhythm is organised enough.\n- **Pattern marking:** a second new feature automatically marks what the company calls 'STARburst' patterns on the map.\n- **Compatibility:** it works with Abbott's EnSite X and Johnson & Johnson's Carto 3 mapping systems.\n- **Route:** clearance came through the 510(k) pathway.\n- **Rollout:** a limited launch is under way, with wider US release planned for 2027.\n\n## Caveats\n- The announcement gives no trial results, accuracy figures or safety data for this version.\n- The 3-second figure is a best case for organised rhythms, not an average.\n- The supportive physician comment comes through the company.\n- 510(k) clearance means the device is similar enough to an existing one. It does not prove that patients have fewer repeat procedures.\n\n## Key terms\n- **Atrial fibrillation:** a fast, irregular rhythm in the heart's upper chambers.\n- **Ablation:** creating tiny scars to stop faulty electrical signals.\n- **Electrogram:** an electrical recording taken from inside the heart.\n- **Pulmonary veins:** vessels bringing blood from the lungs, and a common source of AFib triggers.\n- **510(k):** an FDA route based on similarity to a device already on the market.",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "health-mgmt",
+   "name": "AI in Healthcare Management",
+   "color": "#0ea5e9",
+   "items": [
+    {
+     "kind": "news",
+     "title": "Nearly six in ten surveyed US hospitals used AI for billing or claims in 2025, KFF finds",
+     "url": "https://www.kff.org/health-costs/about-six-in-ten-surveyed-hospitals-used-ai-for-billing-or-claims-purposes-in-2025/",
+     "source": "KFF",
+     "date": "2026-12-11",
+     "tldr": "Use was 81% at hospitals with Epic records software and 31% at those with other systems.",
+     "summary_md": "## What happened\nKFF, a US health policy research group, analysed survey answers from 2,506 community hospitals. It found that 58% used AI for at least one billing or insurance-claims task in 2025.\n\n## Why it matters\nBilling AI gets less attention than diagnostic AI, but it affects what patients and insurers pay. Tools that suggest billing codes could cut paperwork. They could also lead to higher-paying codes being chosen more often. The results also show uneven access: the choice of records software and the size of the parent system go along with who uses AI.\n\n## Key details\n- **Automating billing:** 54% of surveyed hospitals.\n- **Suggesting billing codes:** 45%.\n- **Writing prior authorisation requests:** 30%.\n- **Ambient note-taking for any purpose:** 73%.\n- **By records vendor:** 81% of hospitals on Epic, against 31% on other systems.\n- **By ownership:** 75% of nonprofits, against 14% of for-profits.\n- **By affiliation:** 64% of hospitals in a larger system, against 35% of independents.\n- **By teaching status:** 84% of major teaching hospitals.\n\n## Caveats\n- The sample is about 49% of US community hospitals, and leans towards nonprofit and system-affiliated ones. It may not represent the country.\n- Two large companies make up about 60% of the for-profit answers, so that 14% figure may reflect their choices.\n- The survey asked whether AI was used, not how much or how well it worked.\n- Answers were collected from April to October 2025, so current use may differ.\n- The vendor gap is an association. It does not show that Epic caused higher use.\n\n## Key terms\n- **Revenue cycle:** every step from booking a visit to getting paid for it.\n- **Billing code:** a standard label for a diagnosis or service that sets the payment.\n- **Prior authorisation:** insurer approval required before some care is given.\n- **Ambient note-taking:** AI that listens to a visit and drafts the clinical note.\n- **Electronic health record:** the software that stores patient charts, such as Epic.",
+     "image": null
+    },
+    {
+     "kind": "paper",
+     "title": "Two-step forecasting cut surge nursing hours in an emergency department by 25%, but waits rose slightly",
+     "url": "https://arxiv.org/abs/2612.08284",
+     "source": "arXiv",
+     "date": "2026-12-08",
+     "tldr": "Simple models set the roster weeks ahead and adjust it a day before, in a 69-day trial at one large hospital.",
+     "summary_md": "## What happened\nNitin Sikri tested a two-stage system for staffing nurses in a large academic emergency department with about 90,000 visits a year. One model sets the basic roster weeks ahead. A second updates the plan 24 hours before each shift. The trial ran for 69 days in summer 2022 and was compared with the 57 days before it.\n\n## Why it matters\nEmergency departments must fix rosters long before they know how busy a day will be. Too few nurses means delays; too many wastes money. This study tested the approach in real operations rather than only on past data. It also reports a cost: patients waited slightly longer.\n\n## How it works\n- **Base stage:** a linear regression, run 4 to 6 weeks ahead, sets the fixed schedule.\n- **Surge stage:** a second regression adds current patient counts, weather and same-day arrivals. It can recommend extra nurses with incentive pay.\n- **Forecast accuracy:** average percentage error fell from 13.4% to 12.1% with the later update.\n- **Surge nursing hours:** these dropped from 10.01 to 7.51 per hour, about a quarter.\n- **Waiting time:** this rose from 0.49 to 0.55 hours, or roughly 3 to 4 minutes.\n- **Cost:** estimated staffing costs fell by about $162 an hour.\n- **No clear change:** treatment time, boarding, total stay and patients leaving unseen.\n\n## Caveats\n- It is a single-author preprint from one hospital.\n- It compares before with after, without a group running at the same time, so other changes could explain part of the result.\n- It covers only summer, not winter respiratory season.\n- Real staffing averaged 3.5 nurse-hours per hour below the recommendation, often because extra nurses were unavailable.\n- The $1.4 million yearly saving is the author's projection, not a measured result.\n- Frequent late calls for staff may add stress.\n\n## Key terms\n- **Linear regression:** a simple formula that predicts a number from several inputs.\n- **Census:** the number of patients in the department at a given time.\n- **Boarding:** admitted patients waiting in emergency for a ward bed.\n- **Surge staffing:** extra staff called in for expected peaks.\n- **Pre-post study:** a comparison of results before and after a change.",
+     "image": null,
+     "authors": [
+      "Nitin Sikri"
+     ],
+     "pdf_url": "https://arxiv.org/pdf/2612.08284"
+    },
+    {
+     "kind": "news",
+     "title": "Radiology leaders: hospitals should credential AI tools, and the people who use them",
+     "url": "https://www.auntminnie.com/imaging-informatics/artificial-intelligence/article/16580729/ai-may-reshape-radiology-liability-and-governance",
+     "source": "AuntMinnie",
+     "date": null,
+     "tldr": "A journal paper led by the American College of Radiology's board chair borrows the process hospitals already use to vet doctors.",
+     "summary_md": "## What happened\nA team led by Christoph Wald of the Mayo Clinic, who chairs the American College of Radiology's Board of Chancellors, published a paper on AI governance on 8 December. It appeared in the Journal of the American College of Radiology. The authors argue that hospitals could vet AI much as they vet clinicians.\n\n## Why it matters\nHospitals check a doctor's training, approve specific procedures and review performance over time. AI tools often get one review when they are bought. The proposal gives managers a familiar structure, and asks who is responsible as software takes on more of the work.\n\n## Key details\n- **Credentialing the AI:** check the evidence before purchase, then compare real results with acceptable standards and the vendor's claims.\n- **Privileging the clinician:** give documented training on each tool, and assess whether users understand its limits.\n- **Governance:** set up a mixed committee, test tools locally and monitor them continuously rather than relying on FDA clearance alone.\n- **Incidents:** define how to investigate failures and watch for performance that drifts over time.\n- **Four scenarios:** these run from approved triage tools, to off-label use, to models built by the hospital, to largely independent AI, which is still hypothetical.\n- **Liability:** a health system that builds its own model may in effect become a device manufacturer.\n- **Mock jurors:** when a radiologist overruled a correct AI flag and missed a finding, jurors sided with the patient about 73% of the time, against 56% with no AI involved.\n\n## Caveats\n- This is expert opinion, not a tested programme.\n- The proposal comes from radiology's own professional leadership.\n- Smaller hospitals may lack the staff and data for local testing.\n- Mock-jury results may not predict real court cases.\n- This summary relies on trade coverage by AuntMinnie and Radiology Business, not the paper itself.\n\n## Key terms\n- **Credentialing:** checking that someone, or something, is qualified.\n- **Privileging:** permission to perform a specific task at a specific hospital.\n- **Off-label use:** using a product outside its approved purpose.\n- **Performance drift:** a gradual change in accuracy as patients or equipment change.\n- **Triage tool:** software that moves urgent cases up the reading list.",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "pharma-reg",
+   "name": "Pharmaceutical Regulation",
+   "color": "#8b5cf6",
+   "items": [
+    {
+     "kind": "guidance",
+     "title": "UK regulator: using AI to choose targets for personalised mRNA cancer therapies is 'high patient risk'",
+     "url": "https://www.gov.uk/government/publications/individualised-mrna-cancer-immunotherapies/individualised-mrna-cancer-immunotherapies",
+     "source": "MHRA (GOV.UK)",
+     "date": "2026-12-14",
+     "tldr": "Final MHRA guidance expects AI that helps design each patient's medicine to be qualified under manufacturing rules.",
+     "summary_md": "## What happened\nThe UK's Medicines and Healthcare products Regulatory Agency (MHRA) published final guidance on personalised mRNA cancer immunotherapies. Each batch is made for one patient, based on markers found in that patient's tumour. A dedicated section covers AI used to choose those markers.\n\n## Why it matters\nHere the AI does not just analyse data about a medicine. It helps decide what the medicine contains. A poor choice could make a treatment fail or cause harm. The guidance places that AI under good manufacturing practice (GMP), the quality rules for making drugs. According to the news site On The Wire, the 2025 draft had instead treated such tools as medical device software.\n\n## Key details\n- **Risk level:** AI selection of tumour markers is considered high patient risk.\n- **People stay accountable:** human oversight must be in place and maintained.\n- **Quality rules:** models are expected to be qualified under GMP, including EU GMP Annex 11, Annex 15 and the upcoming Annex 22 on AI.\n- **Data:** training data should represent the intended patients. Test data must be independent, and limits for rare genetic subgroups should be disclosed.\n- **Traceability:** every batch record must show which model version made the selection.\n- **Updates:** changes after approval need justification. Companies should say when applying which changes would need formal approval.\n- **Early contact:** the MHRA strongly recommends seeking its scientific advice.\n\n## Caveats\n- The MHRA says its experience with AI in product design is limited, so the advice is high-level.\n- Advice on AI that keeps learning after approval may come later.\n- Annex 22 is not yet final, so part of the standard could still move.\n- The guidance covers individualised mRNA cancer products, not all AI in medicine-making.\n- This summary is based on most, but not all, of the long document.\n\n## Key terms\n- **mRNA:** a molecule that carries instructions for cells to make a protein.\n- **Tumour antigen:** a marker on cancer cells that the immune system can recognise.\n- **GMP:** rules that keep medicines consistent and safe to make.\n- **Context of use:** the exact job and conditions an AI model is meant for.\n- **Variation:** a formal change to an approved medicine's licence.",
+     "image": null
+    },
+    {
+     "kind": "paper",
+     "title": "A small open AI model checks whether trials quietly changed their outcomes, and matches or beats GPT-4o",
+     "url": "https://arxiv.org/pdf/2612.08747",
+     "source": "arXiv",
+     "date": null,
+     "tldr": "CTLlama compares trial registrations with publications to flag possible reporting bias and safety differences, but with modest accuracy.",
+     "summary_md": "## What happened\nResearchers from the University of Sydney, Boston Children's Hospital and Harvard built CTLlama, a language model trained on clinical trial records. It looks for outcomes that changed between a trial's registration and its publication, and predicts which treatment group had more serious side effects.\n\n## Why it matters\nTrials must state in advance what they will measure. If a disappointing result is quietly dropped or swapped, doctors and regulators get a distorted picture. Checking this by hand is slow. An open model that can run on local machines could help screen many trials and point reviewers to the suspicious ones.\n\n## How it works\n- **Training data:** 358,870 trial registrations from ClinicalTrials.gov and about 1.4 million linked abstracts.\n- **Base:** an 8-billion-parameter version of Meta's Llama 3.1, adapted in three training stages.\n- **Outcome changes between registry versions:** CTLlama scored 0.78, GPT-4o 0.73. This gap could be chance.\n- **Registration against abstract:** 0.75 against 0.69, a statistically significant difference.\n- **Direction of serious side effects:** 0.66 against 0.56, also not clearly different from chance.\n- **Score used:** micro-F1, where 1 is perfect. A score of 0.75 still leaves many errors for a person to catch.\n\n## Caveats\n- It is a preprint, and the test sets were small, with 100 to 177 examples each.\n- GPT-4o is an older comparison model, so newer ones may do better.\n- The authors cannot fully rule out overlap between training and test material.\n- The model's written reasoning sometimes disagrees with its own final answer.\n- Errors cluster in rarer cases, such as outcomes that were removed, which are often the ones that matter.\n- Only interventional trials were tested.\n\n## Key terms\n- **Outcome reporting bias:** publishing results selectively, based on how they turned out.\n- **Trial registration:** a public record of a study's plan.\n- **Serious adverse event:** a harmful event such as death, hospitalisation or lasting disability.\n- **F1 score:** a single measure combining missed cases and false alarms.\n- **Open-weight model:** an AI whose trained files can be downloaded and run locally.",
+     "image": null,
+     "authors": [
+      "Xumou Zhang",
+      "Qixuan Hu",
+      "Angela Pan",
+      "Ian Bulovic",
+      "Wonjin Yoon",
+      "Susmitha Wunnava"
+     ],
+     "pdf_url": "https://arxiv.org/pdf/2612.08747"
+    },
+    {
+     "kind": "news",
+     "title": "Worth revisiting: the first FDA warning letter to a drugmaker for leaning on AI in manufacturing",
+     "url": "https://www.dlapiper.com/en/insights/publications/2026/04/fda-warning-letter-highlights-risks-of-using-ai-in-drug-manufacturing",
+     "source": "DLA Piper",
+     "date": "2026-04-21",
+     "tldr": "A company let AI agents write its quality documents, then said the AI never mentioned a key legal requirement.",
+     "summary_md": "## What happened\nIn April 2026 the US Food and Drug Administration (FDA) sent a warning letter to Purolea Cosmetics Lab. Law firm DLA Piper says it is the first time the agency has cited a drug manufacturer for improperly relying on AI to meet manufacturing rules. This is an older item, included because it remains a reference case for AI in drug factories.\n\n## Why it matters\nThe letter draws a clear line. A company may use AI to draft documents, but it cannot hand over responsibility for them. \"The AI did not tell us\" is not a defence. The lesson applies to any regulated team using chatbots for procedures, including device makers and hospital pharmacies.\n\n## Key details\n- **What the AI wrote:** product specifications, procedures and master production records.\n- **What was missing:** the firm shipped drugs without the required process validation. Staff said the AI agent had not flagged the requirement.\n- **FDA's position:** an authorised person in the quality unit must review and approve AI output.\n- **Rules cited:** 21 CFR 211.22(c), on the quality unit's duty to approve procedures and specifications, and 21 CFR 211.100, on written process controls.\n- **DLA Piper's advice:** document who reviewed AI output and when, assess tools before adopting them, and check vendor contracts.\n- **Also suggested:** add AI questions to inspection training, and review AI use in other regulated functions.\n\n## Caveats\n- This is a law firm's reading, and law firms sell compliance advice.\n- One letter to one company does not set a full policy on AI.\n- The underlying failures, missing validation and weak review, would have been violations without AI.\n- FDA's main guidance on AI in drug decisions was cited as a draft from January 2025.\n\n## Key terms\n- **Warning letter:** a formal FDA notice of serious violations that need correcting.\n- **CGMP:** current good manufacturing practice, the legal minimum for making drugs.\n- **Process validation:** evidence that a process reliably makes a good product.\n- **Quality unit:** the team with authority to approve or reject products and procedures.\n- **Master production record:** the approved recipe and instructions for a drug batch.",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "devices",
+   "name": "Medical Devices",
+   "color": "#10b981",
+   "items": [
+    {
+     "kind": "news",
+     "title": "American Medical Association sets six ground rules for states testing medical AI",
+     "url": "https://www.ama-assn.org/press-center/ama-press-releases/ama-establishes-core-elements-healthcare-ai-regulatory-sandboxes",
+     "source": "American Medical Association",
+     "date": "2026-12-15",
+     "tldr": "The doctors' group wants state 'sandboxes' to produce real evidence and give medical boards a say.",
+     "summary_md": "## What happened\nThe American Medical Association (AMA) published six core elements for state programmes that let companies test healthcare AI under relaxed rules. These programmes are called regulatory sandboxes. The AMA wants a shared basis before state lawmakers meet in 2027.\n\n## Why it matters\nSome AI tools now aim to do work that normally needs a medical licence. US federal rules cover medical devices, while states control who may practise medicine. Sandboxes sit between the two. If each state designs its own, patients could face uneven protection and the results may be impossible to compare.\n\n## Key details\n- **Purpose and scope:** define the clinical question, the authority in charge and the limits.\n- **Governance:** involve physicians and patients, and give state medical boards real decision-making power.\n- **Evidence:** ask for more proof when the AI is more independent or mistakes could do more harm.\n- **Protection and accountability:** keep patients' core rights, and spell out the duties of developers, users and physicians.\n- **Monitoring:** track performance continuously, and step in when safety concerns appear.\n- **Exit and learning:** set criteria for ending a test, and share what was learned.\n- **Where this is live:** Utah was first to name healthcare participants. Arizona, Connecticut, Delaware, Kansas, Texas and Wyoming also have laws or frameworks.\n\n## Caveats\n- These are recommendations from a professional body, not law.\n- The AMA represents physicians, who have a stake in how much AI may do alone.\n- A state sandbox does not by itself remove federal device requirements.\n\n## Key terms\n- **Regulatory sandbox:** a supervised, time-limited space to test products under adjusted rules.\n- **State medical board:** the body that licenses and disciplines doctors.\n- **Autonomy:** how far an AI acts without a person checking each step.\n- **Scope of practice:** the tasks a licensed professional may legally perform.\n- **Issue brief:** a short policy document that sets out a position.",
+     "image": null
+    },
+    {
+     "kind": "paper",
+     "title": "A compliance map for medical AI in Europe: eight stages, five overlapping laws",
+     "url": "https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.1932256/full",
+     "source": "Frontiers in Digital Health",
+     "date": "2026-09-09",
+     "tldr": "Two Finnish researchers argue that medical AI should be regulated across its whole life, not mainly at market entry.",
+     "summary_md": "## What happened\nQaiser Khan and Abdul Raffay Saeed of the University of Oulu examined how five EU laws apply to the same medical AI product. They propose an eight-stage process that runs from classifying the product to controlling later changes.\n\n## Why it matters\nA maker of medical AI in Europe may have to satisfy the AI Act, device rules and data-protection law at once. Handling each separately duplicates work and leaves gaps. A single map could help teams plan evidence once and reuse it. That is useful for anyone moving an imaging model from research towards a product.\n\n## How it works\n- **Laws covered:** the AI Act, the Medical Device Regulation (MDR), the In Vitro Diagnostic Regulation (IVDR), the data-protection law GDPR and the European Health Data Space.\n- **Eight stages:** each one produces a document that can be audited.\n- **Shared pressure point:** the training and validation dataset, where health-data, privacy and AI rules all meet.\n- **What counts as a device:** the authors favour looking at how much software really influences decisions, not only what the maker says it is for.\n- **Change control:** they compare Europe's approach with the US system of agreeing future updates in advance.\n- **Worked examples:** a language model in two set-ups, and a radiology triage tool.\n\n## Caveats\n- This is a theory paper. Nobody has tested the framework with real companies or regulators.\n- The examples were invented by the authors to illustrate the idea.\n- The literature search did not follow a systematic review protocol.\n- EU device rules are under revision, so some details may date quickly.\n- It offers a legal interpretation, not official guidance.\n- This summary is based on most, but not all, of the full text.\n\n## Key terms\n- **AI Act:** the EU law that sets duties for AI according to risk.\n- **MDR / IVDR:** EU rules for medical devices and for lab tests.\n- **GDPR:** the EU's personal data protection law.\n- **Change control:** a planned way to assess and record product updates.\n- **Compliance by design:** building legal requirements in from the start.",
+     "image": null,
+     "authors": [
+      "Qaiser Khan",
+      "Abdul Raffay Saeed"
+     ]
+    },
+    {
+     "kind": "news",
+     "title": "When does a patient-facing chatbot become a medical device? Lawyers map the FDA's boundary",
+     "url": "https://insights.citeline.com/medtech-insight/perspectives/when-ai-becomes-a-medical-device-fda-boundaries-for-patient-facing-health-tools-QICAHCWLUJADBGL6C47I6LJ5ZQ/",
+     "source": "Medtech Insight (Citeline)",
+     "date": "2026-10-26",
+     "tldr": "What a tool does and how it is marketed matter more than a disclaimer saying it is not a medical device.",
+     "summary_md": "## What happened\nLawyers Richard Emmons and Jacob Golan of Day Pitney set out how the US Food and Drug Administration (FDA) decides whether health AI counts as a medical device. Their focus is chat-style tools that talk directly to patients.\n\n## Why it matters\nCompanies are adding conversational AI to patient intake, follow-up and home monitoring. A small design choice, such as whether advice goes to the patient or to a clinician, can decide whether the product needs FDA review. Getting it wrong can lead to a warning letter.\n\n## Key details\n- **Intended use:** the FDA looks at design, advertising and real-world use, not just the label. A disclaimer may carry little weight.\n- **Function by function:** one app can contain both regulated and unregulated features.\n- **The main exemption:** some decision-support software is not a device, but it must meet four tests. It must not process raw images or signals, must use ordinary medical information, must support clinicians rather than patients, and must show its reasoning.\n- **Consequence:** tools that advise patients directly cannot use that exemption.\n- **Updated guidance:** the FDA replaced its 2022 decision-support guidance in January 2026.\n- **Enforcement:** a 2025 letter cited an app that screened for mobility and cognitive problems without authorisation.\n- **Design tip:** separate patient and clinician modules, and hold back patient-specific treatment advice until a clinician acts.\n\n## Caveats\n- This is legal commentary, not FDA policy or advice for a specific product.\n- It dates from October, so later FDA moves are not covered.\n- The authors say the FDA has issued little formal guidance on generative AI for patients. Its August 2026 discussion paper is not binding.\n- Enforcement discretion can change.\n\n## Key terms\n- **Intended use:** the purpose a product is designed and promoted for.\n- **Clinical decision support:** software that helps clinicians make care decisions.\n- **Enforcement discretion:** a regulator choosing not to enforce a rule in certain cases.\n- **Generative AI:** AI that produces new text, images or audio.\n- **Q-Submission:** a formal way to ask the FDA for feedback before applying.",
+     "image": null
+    }
+   ]
+  }
+ ]
+}
