@@ -1,0 +1,288 @@
+{
+ "date": "2026-12-18",
+ "generated": "2026-12-18T02:23:46-05:00",
+ "ai_news": [
+  {
+   "id": "agents",
+   "name": "AI Agents",
+   "items": [
+    {
+     "kind": "news",
+     "title": "Google will require outside AI agents to reach Gmail and Drive through its MCP servers from February 1",
+     "url": "https://www.techradar.com/pro/google-is-tightening-the-rules-on-third-party-ai-agents-connecting-to-gmail-and-drive-heres-what-you-need-to-know",
+     "source": "TechRadar",
+     "date": "2026-12-17",
+     "tldr": "From February 1, 2027, third-party AI agents must connect to Google Workspace apps through Google's own MCP servers or command-line tool instead of the usual APIs.",
+     "summary_md": "MCP (Model Context Protocol) is a standard way for AI agents to plug into apps and data. Under Google's new terms, outside agents also may not keep certain Workspace data for more than 30 days, and Workspace data may not be used to train models. Companies can still use the regular APIs for their own internal agents. Google did not say whether current ChatGPT or Claude integrations already meet the rules.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "OpenAI says big websites now block its ChatGPT agents half as often",
+     "url": "https://thenextweb.com/news/openai-chatgpt-agents-website-bot-blocking-halved",
+     "source": "The Next Web",
+     "date": "2026-12-16",
+     "tldr": "OpenAI reports that blocking of its ChatGPT agents across the top 1,000 websites fell by more than half over a couple of weeks in November.",
+     "summary_md": "OpenAI did not publish the actual blocking rates. Amazon, eBay and United Airlines still ban third-party AI agents outright. OpenAI is building a way for sites to confirm that an agent acts for a real ChatGPT user, and its cloud browser can already be verified through Cloudflare and Vercel. It is also talking with Shopify about how shoppers approve agent checkouts.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Replit acquires Cline, the open-source AI coding agent",
+     "url": "https://www.unite.ai/replit-acquires-cline-to-expand-enterprise-ai-deployment-options/",
+     "source": "Unite.AI",
+     "date": "2026-12-16",
+     "tldr": "Replit bought the Cline coding agent and its whole team in its largest acquisition so far.",
+     "summary_md": "Cline has been downloaded more than 15 million times and has over 100,000 daily users. The price was not disclosed in this report. The open-source code stays under the Apache 2.0 license, but Cline has closed new sign-ups and its paid plans end on January 15, 2027. In Replit's own test, changing only the agent harness (the software wrapped around a model) raised an open-weight model's Terminal-Bench 2.1 score from 77.5% to 88.8%.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "GCPU runs AI agents, their files and a Python interpreter entirely inside an Nvidia GPU",
+     "url": "https://hwbusters.com/news/gcpu-runs-ai-agents-their-files-and-a-python-interpreter-entirely-inside-an-nvidia-gpu/",
+     "source": "Hardware Busters",
+     "date": "2026-12-17",
+     "tldr": "An open-source project keeps an agent's model, files and tools such as Bash, Git and Python in GPU memory so the CPU barely takes part.",
+     "summary_md": "Its developers report 1,000 sandboxed tool calls in 0.72 seconds on an A100 GPU, versus 94 seconds with normal CPU sandboxes. That 130x figure mostly reflects the cost of starting a fresh CPU sandbox for each tiny command. The project is early: it was tested mainly on the A100, it handles heavy builds poorly, and agents that share one GPU can all crash together.",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "models",
+   "name": "New Models",
+   "items": [
+    {
+     "kind": "news",
+     "title": "Google introduces Gemini Titanium, a restricted model for cyber defense",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+     "source": "Google Blog",
+     "date": "2026-12-16",
+     "tldr": "Google's new security model finds and patches software flaws, but only vetted partners can use it for now.",
+     "summary_md": "Access goes through a new Fairwind Beacon tier for approved infrastructure operators, allied governments and security researchers. Pricing is $6 per million input tokens and $30 per million output tokens. Google says the model found 140 previously unknown Chrome vulnerabilities, and that five outside testers reported more than 100 zero-days (flaws with no fix yet) in 48 hours. All benchmark figures come from Google.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Google launches Gemini Live 1 and Gemini Live Duplex 1 voice models",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+     "source": "Google Blog",
+     "date": "2026-12-16",
+     "tldr": "Google released a voice model that can listen, watch and speak at the same time, plus a production voice model for 70+ languages.",
+     "summary_md": "Full-duplex means the model keeps listening while it talks, so people can interrupt it the way they would a person. Duplex 1 is tuned mainly for English and scores 88.4% on Full-Duplex-Bench v1.5. Gemini Live 1 completes 88.0% of tasks on Tau-Bench 3.0 Voice, up from 79.2% for the previous model. Developers can try both in Google AI Studio, and Live 1 is rolling out in the Gemini mobile app.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Meta releases Muse Video 2 and Muse Image 2",
+     "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+     "source": "Meta Newsroom",
+     "date": "2026-12-16",
+     "tldr": "Meta's new media models make video clips up to 30 seconds long with synced sound and improve image creation and editing.",
+     "summary_md": "Muse Video 2 can extend a clip while keeping its motion, lighting and sound, and can build multi-scene videos from a single request. Reference images or videos help keep characters and style consistent. The models are rolling out in Meta AI, Instagram, WhatsApp and Meta's ad tools, and developers can reach them through the Meta Model API. Outputs carry an invisible watermark that marks them as AI-made.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Physical Intelligence releases π1, a robot model that works about 10 times longer",
+     "url": "https://www.unite.ai/pi-1-puts-robot-actions-at-the-center-of-foundation-model-training/",
+     "source": "Unite.AI",
+     "date": "2026-12-16",
+     "tldr": "The startup's new robot foundation model trains on robot actions alongside images, video and language so it can carry out much longer jobs.",
+     "summary_md": "The company reports that π1 keeps a physical task going for 6 minutes 53 seconds on average, versus 39 seconds for π0.7. It completed 30.6 tasks per hour, versus 9.9 for the older model, across more than 10,000 test runs. Most showcase demos used task-specific fine-tuning, meaning extra training for that job. Partners can apply for beta access through an API.",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "fun",
+   "name": "Fun AI News",
+   "items": [
+    {
+     "kind": "news",
+     "title": "Shenzhen wetland uses 'facial recognition for birds' to spot new visitors",
+     "url": "https://theborneopost.com/2026/12/16/facial-recognition-for-birds-apec-host-city-takes-them-under-its-wing",
+     "source": "Borneo Post (Xinhua)",
+     "date": "2026-12-16",
+     "tldr": "An AI camera system at Shenzhen's Futian Mangrove reserve flagged two greater white-fronted geese, the first of their species ever recorded there.",
+     "summary_md": "High-definition cameras identify and count birds, and they alert staff when a species the reserve has never logged turns up. The reserve has recorded more than 270 species, and Shenzhen Bay averages about 40,000 birds a month. Staff say the system identifies birds standing still with 100% accuracy, while distance and light make moving birds harder.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Photoshop and Lightroom add a switch to turn off generative AI",
+     "url": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud",
+     "source": "Adobe Blog",
+     "date": "2026-12-16",
+     "tldr": "Adobe added a checkbox that turns off generative AI features such as Generative Fill while keeping helpful tools like Select Subject.",
+     "summary_md": "The setting is on by default and lives in each app's Preferences, starting with Photoshop 28.1, Lightroom Classic 16.1 and Lightroom 10.1. Turned-off tools show grayed out or hidden. Non-generative AI helpers, such as subject selection and masking, keep working. Illustrator and InDesign get the switch in January, with Premiere and After Effects to follow in spring.",
+     "image": null
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "cardiac",
+   "name": "AI in Cardiac Surgery, Robotics & AI Models",
+   "color": "#e11d48",
+   "items": [
+    {
+     "kind": "news",
+     "title": "PARAMOUNT: first randomized trial of AI plaque-guided chest-pain care meets its primary endpoint",
+     "url": "https://cleerly.com/press/paramount-first-randomized-trial",
+     "source": "Cleerly (press release, AHA Scientific Sessions 2026)",
+     "date": "2026-11-07",
+     "tldr": "In a 523-patient randomized trial, care guided by AI analysis of coronary CT plaque beat usual stress-test care on a combined 180-day outcome, though results are preliminary and not yet peer reviewed.",
+     "summary_md": "## What happened\nCleerly reported late-breaking results from PARAMOUNT at the AHA Scientific Sessions 2026. It calls it the first randomized trial of care guided by AI plaque analysis. The trial randomized 530 outpatients at 21 sites. All had chest symptoms, suspected coronary artery disease (CAD), LDL cholesterol of at least 100 mg/dL and no known CAD. The preliminary analysis covers 523 of them.\n\n## Why it matters\nMost cardiac imaging AI is judged on accuracy against expert reads. Few tools have been tested on whether they change patient care. PARAMOUNT asks that harder question: does acting on AI plaque measurements change treatment and outcomes compared with standard testing?\n\n## How it works\nPatients were assigned to one of two arms:\n- **AI-QCT arm:** coronary CT angiography analysed by AI. The software measured plaque amount and type and estimated whether plaque was limiting blood flow.\n- **Usual care arm:** functional stress testing.\n\nThe primary endpoint was a ranked composite at 180 days, scored as a win ratio. The AI-QCT arm won with a ratio of 2.00 (95% CI 1.37 to 2.56). In head-to-head patient pairings, the AI-QCT patient had the better result 46.7% of the time, against 23.4% for usual care. The largest contributor was diagnostic certainty about whether chest pain came from CAD. Use of lipid-lowering drugs rose from 31% to 75% with AI-QCT, against 32% to 47% with usual care. Among patients sent for invasive angiography, 38% in the AI-QCT arm did not go on to stenting or bypass, against 60% with usual care. That suggests fewer cath referrals in patients without significant blockages.\n\n## Caveats\n- This is a company press release. The release does not list the parts of the composite endpoint, and full results are expected in early 2027.\n- The trial was open-label, so patients and doctors knew their arm. That matters for softer outcomes like diagnostic certainty.\n- Six months is too short to show effects on heart attacks or deaths. The release reports no safety data.\n- Cleerly sponsored the trial and makes the software.\n\n## Key terms\n- **CCTA:** coronary CT angiography, a contrast CT scan of the heart's arteries.\n- **AI-QCT:** AI-based quantitative CT, software that measures plaque volume and type from CCTA.\n- **Win ratio:** a way to compare ranked composite outcomes by pairing patients across arms and counting who did better.\n- **Open-label:** a trial where participants and clinicians know the assigned treatment.\n- **Revascularization:** restoring blood flow with a stent (PCI) or bypass surgery (CABG).",
+     "image": null
+    },
+    {
+     "kind": "paper",
+     "title": "Artificial Intelligence in Cardiovascular Imaging: Clinical Applications, Validation, and Pathways to Translation",
+     "url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1995602/full",
+     "source": "Frontiers in Artificial Intelligence",
+     "date": "2026-11-28",
+     "tldr": "A narrative review of cardiovascular imaging AI from 2018 to August 2026 concludes that the evidence supports supervised AI assistance for selected tasks, but not yet better treatment decisions or patient outcomes.",
+     "authors": [
+      "Mahmoud Mohammed Ramadan",
+      "Nada A. Al-Sarraf",
+      "Abdul-Rahman F. Sheiko",
+      "Tala N. Almaliti",
+      "Malak F. M. Omaier",
+      "Abdolrazzagh S. Keramati"
+     ],
+     "summary_md": "## What happened\nA team led by Mahmoud Mohammed Ramadan published a structured narrative review of AI across cardiovascular imaging. It covers echocardiography, nuclear imaging (SPECT and PET) and CT, using evidence from 2018 through August 2026. The authors judge readiness against each tool's intended clinical use, not headline accuracy.\n\n## Why it matters\nMany imaging AI papers report a high AUC and stop there. This review asks what evidence is needed before a tool can safely influence a real clinical decision. That framing is useful for anyone designing validation studies or reading regulatory submissions.\n\n## How it works\nThe review groups evidence by task and asks whether that evidence fits the intended use. Examples from the abstract:\n- **Echo ejection fraction:** The PanEcho model had a mean absolute error of 4.2 percentage points in temporal internal testing and 4.5 at an independent external site.\n- **AI-first echo workflow:** In a blinded randomized non-inferiority trial, AI-first assessment was non-inferior to sonographer assessment. Cardiologists substantially revised the initial LVEF estimate in 16.8% of AI-first studies, against 27.2% otherwise.\n- **Nuclear imaging:** Externally tested SPECT and PET models can separate patients with and without obstructive CAD. But operating thresholds, referral bias, calibration and the cost of missed cases argue against using them as autonomous decision-makers.\n- **Incidental pulmonary embolism on CT:** Good retrospective sensitivity and specificity do not show how many alerts clinicians will get or whether treatment starts faster.\n\nThe authors also note that faster image acquisition or reporting is not the same as better patient outcomes.\n\n## Caveats\n- This is a narrative review, not a systematic review or meta-analysis, so study selection may be uneven.\n- At the time of writing, only the abstract and metadata were online. The final formatted article was still pending, so methods details could not be checked.\n- The review summarises other groups' results. It produces no new data.\n\n## Key terms\n- **Intended use:** the specific clinical job and setting a tool is meant for, which also defines what evidence it needs.\n- **Mean absolute error (MAE):** the average size of the gap between predicted and reference values.\n- **Non-inferiority trial:** a trial designed to show a new approach is not meaningfully worse than the standard.\n- **Calibration:** how well predicted risks match observed event rates.\n- **External validation:** testing a model on data from sites not used to build it.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Atlantic Health's Morristown Medical Center performs its first robotic cardiac surgery with da Vinci 5",
+     "url": "https://wrnjradio.com/atlantic-health-morristown-medical-center-performs-its-first-robotic-cardiac-surgery/",
+     "source": "WRNJ Radio",
+     "date": "2026-12-16",
+     "tldr": "A New Jersey hospital has started a robotic heart surgery program using Intuitive's da Vinci 5, offering selected patients small-incision surgery instead of opening the breastbone.",
+     "summary_md": "## What happened\nAtlantic Health's Morristown Medical Center in New Jersey performed its first robot-assisted cardiac operation. Cardiovascular surgeon Dr. Michael Simpson led the team. They used Intuitive's da Vinci 5, the company's newest surgical robot. The hospital presents the procedure as a minimally invasive alternative to open-heart surgery for selected heart conditions.\n\n## Why it matters\nRobotic cardiac surgery has mostly been done at a small number of high-volume academic centres. Large community health systems adding programmes shows the technology spreading. That raises practical questions about training, case volume and outcome tracking. It also sets the context for the FDA's current work on more autonomous and remotely operated surgical robots.\n\n## How it works\n- The surgeon sits at a console and controls robotic arms that hold the instruments and a camera. The arms go in through small incisions between the ribs instead of a cut through the breastbone (sternotomy).\n- The system gives a magnified, three-dimensional view of the operating field.\n- The surgeon keeps full control throughout. The robot translates hand movements and does not act on its own.\n- The hospital says possible benefits include smaller incisions, less pain after surgery, less blood loss, shorter stays and faster recovery.\n\n## Caveats\n- This is a short local news report based on hospital statements. It does not name the procedure performed or give any patient outcome data.\n- The benefits listed are general claims for robotic surgery, not results from this programme.\n- Robotic cardiac surgery suits only selected patients and conditions. Early cases in a new programme involve a learning curve.\n- The da Vinci system is a surgeon-controlled robot, not an AI system that makes clinical decisions.\n\n## Key terms\n- **Robot-assisted surgery:** surgery in which a surgeon controls robotic instruments from a console.\n- **Sternotomy:** cutting through the breastbone to open the chest, the standard approach for open-heart surgery.\n- **Minimally invasive cardiac surgery:** heart operations done through small incisions, often between the ribs.\n- **Learning curve:** the period in which a team's results improve as it gains experience with a new technique.",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "health-mgmt",
+   "name": "AI in Healthcare Management",
+   "color": "#0ea5e9",
+   "items": [
+    {
+     "kind": "news",
+     "title": "McKinsey: revenue-cycle AI is everywhere in US health systems, but the savings mostly aren't showing up yet",
+     "url": "https://www.beckershospitalreview.com/finance/revenue-cycle-management/why-revenue-cycle-ai-isnt-paying-off-yet-mckinsey/",
+     "source": "Becker's Hospital Review",
+     "date": "2026-12-16",
+     "tldr": "A McKinsey report says almost every US health system uses AI in billing and collections, but because tools were bought one task at a time and don't share data, few can show lower costs or more cash.",
+     "summary_md": "## What happened\nBecker's reported on a McKinsey report published Dec. 11 about AI in the hospital revenue cycle, meaning the whole chain from scheduling and insurance checks through coding, billing and collecting payment. Nearly every US health system now uses AI somewhere in this chain. Few can show that it has cut costs or brought in more cash.\n\n## Why it matters\nHospital margins are thin. The median nonprofit system had a 1.2% operating margin in fiscal 2025 (Moody's figure cited in the article), so billing efficiency matters. McKinsey estimates that an \"agentic-first\" setup could add 2% to 5% of net patient service revenue (NPSR). For a system with $5 billion in NPSR, that is $100 million to $250 million a year. These are projections, not measured results.\n\n## Key details\n- McKinsey surveyed 249 leaders at US care organizations on Sept. 17–28, 2026.\n- 47% said their revenue-cycle AI strategy is at least partly separate from their organization-wide AI strategy.\n- 83% were only somewhat or not at all confident they can maintain and improve AI models after deployment.\n- 43% named compliance worries as a barrier to wider use.\n- For fiscal 2027, half plan moderate AI funding, 26% minimal or ad hoc funding, and 24% substantial investment.\n- Systems usually spend 3% to 4% of NPSR on collections. McKinsey projects 2% to 2.5% within three years for systems rebuilt around AI agents.\n- One large system coded half of its emergency department charts with no human review and cut coding cost on those charts by 50% to 60%.\n- Suggested contract terms include vendor performance logs, error rates, pricing per resolved claim, and limits on exclusivity.\n- McKinsey says systems should expect to invest 0.5% to 1% of NPSR over three to five years.\n\n## Caveats\nThis is a consulting report summarized by a trade outlet, and the consultancy sells transformation work. The revenue gains are modelled scenarios. The coding example comes from one unnamed system with no published method or error audit. Survey answers reflect leaders' views, not measured outcomes.\n\n## Key terms\n- **Revenue cycle:** the administrative steps that turn a patient visit into a paid claim.\n- **Net patient service revenue (NPSR):** what a hospital actually collects for patient care after discounts and denials.\n- **Agentic AI:** software that carries out multi-step tasks (e.g., checking a claim, contacting a payer) with limited human input.\n- **Denial write-off:** money a hospital gives up when an insurer refuses a claim and it is not recovered.\n- **Medical coding:** translating clinical notes into standard billing codes.\n",
+     "image": null
+    },
+    {
+     "kind": "paper",
+     "title": "MedNav: Grounding LLM Agents in Executable Guideline Graphs for Surgical Procedure Coding",
+     "url": "https://arxiv.org/abs/2612.11687",
+     "source": "arXiv",
+     "date": "2026-12-07",
+     "tldr": "A Jefferson Health team boxes a language-model agent inside a graph of coding rules, so it assigns surgical billing codes with cited evidence, asks the surgeon when facts are missing, and breaks no billing rules.",
+     "summary_md": "## What happened\nResearchers at Jefferson Health in Philadelphia built MedNav, a system that assigns CPT procedure codes to operative notes. CPT codes are the US billing codes for procedures. They tested it on 1,965 neurosurgery notes with four open-weight language models: gpt-oss-120B, Qwen3-32B, MedGemma-27B and Nemotron-3.5-120B. MedNav beat both plain prompting and retrieval-augmented generation (RAG) on every model.\n\n## Why it matters\nSurgical coding is slow, needs experts, and errors cause claim denials or compliance problems. Plain language models often produce codes that break billing rules. Here, direct prompting broke rules on 10.7% to 39.3% of notes and RAG on 36.9% to 42.3%. MedNav broke none. Each code is also linked to quoted text from the note, which gives coders and auditors a trail to check.\n\n## How it works\n- Coding guidelines are compiled into a knowledge graph covering 199 code families and 1,144 CPT codes.\n- The language model can only move along this graph. It records facts and must quote the note for each one.\n- A deterministic (fixed-rule) program, not the model, picks the final codes. It enforces rules on bundling, add-on codes and unit limits.\n- If a deciding fact is missing, it asks the surgeon a targeted question, averaging 1.2 to 5.2 questions per note.\n- Micro-F1 (a combined accuracy score) rose from 47–50 with RAG to 51–75 with MedNav. Nemotron scored highest at 74.6.\n- When the questions were answered using the billed codes (a simulated \"oracle\"), every billed code was recovered for 50.7% to 71.2% of notes.\n\n## Caveats\nThis covers one hospital and one specialty. Other specialties would need their own rules compiled into the graph. The reference standard is the codes that were actually billed, which were not independently checked. The oracle answers came from those codes, not from real surgeons. The authors have not tested automation bias (people over-trusting the tool). They say deployment will still need local validation, coder review and a usability study.\n\n## Key terms\n- **CPT code:** a standard US code that describes a procedure for billing.\n- **Knowledge graph:** a network of linked facts or rules that software can follow step by step.\n- **Retrieval-augmented generation (RAG):** giving a model relevant documents to read before it answers.\n- **Micro-F1:** a single accuracy score that combines precision and recall over all predicted codes.\n- **Bundling rule:** a billing rule that says some procedures can't be billed separately when done together.\n",
+     "image": null,
+     "authors": [
+      "Amir Aghdam",
+      "Shawn Bonk",
+      "Mahdi Alizadeh"
+     ],
+     "pdf_url": "https://arxiv.org/pdf/2612.11687"
+    },
+    {
+     "kind": "news",
+     "title": "Coalition for Health AI releases playbooks on AI-enabled cyberattacks for healthcare organizations",
+     "url": "https://fiercehealthcare.com/ai-and-machine-learning/coalition-health-ai-develops-ai-cybersecurity-playbooks-healthcare-orgs",
+     "source": "Fierce Healthcare",
+     "date": "2026-12-17",
+     "tldr": "CHAI published two playbooks: one on defending hospitals against AI-powered attacks like deepfakes and phishing, and one on using frontier AI models and agents for the hospital's own security work.",
+     "summary_md": "## What happened\nThe Coalition for Health AI (CHAI), a US nonprofit that writes voluntary standards for AI in healthcare, released two cybersecurity playbooks on Dec. 17. A playbook is a practical guide with steps an organization can follow. Both came from CHAI's Health AI Cybersecurity Work Group, which has more than 100 industry members.\n\n## Why it matters\nHospitals are frequent ransomware and phishing targets, and outages can delay care. CHAI's CEO, Brian Anderson, said AI makes familiar attacks faster and cheaper to run. Most health-system AI governance so far has focused on clinical safety and bias. These documents bring security into that governance work. That matters as hospitals connect more AI tools and agents to their records systems.\n\n## Key details\n- **Defensive playbook (\"Defending Against AI-Enabled Threats\"):** eight sections on preventing, detecting, responding to and recovering from attacks. Topics include AI-written phishing emails, social engineering and deepfakes (fake audio or video of real people).\n- **Offensive playbook (\"AI-Enabled Cybersecurity\"):** shows how to use frontier AI models and agents in eight areas, including threat detection, governance and faster offensive security testing (simulated attacks on your own systems to find weak spots).\n- Ed Gaudet, CEO of the security firm Censinet and a work-group member, said AI security programs must keep changing to protect patient safety.\n- These add to CHAI's governance playbooks for health systems released in late May. They also add to PULSE, an August program that helps public health agencies adopt generative AI. OpenAI and Anthropic donated licences for 2,000 seats to that program.\n\n## Caveats\nThe article describes the playbooks' structure but not their specific recommendations, and it reports no evidence that following them reduces incidents. CHAI guidance is voluntary and not a regulation. Its members include vendors that sell AI and security products. Health systems would still need to map the advice onto existing duties such as the HIPAA Security Rule.\n\n## Key terms\n- **CHAI:** Coalition for Health AI, a nonprofit group of health systems, companies and others that writes voluntary AI guidance.\n- **Social engineering:** tricking people into revealing access or data, rather than breaking software.\n- **Deepfake:** AI-generated audio, image or video that imitates a real person.\n- **Offensive security testing:** authorized simulated attacks used to find weaknesses before criminals do.\n- **Frontier model:** one of the most capable general-purpose AI models available.\n",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "pharma-reg",
+   "name": "Pharmaceutical Regulation",
+   "color": "#8b5cf6",
+   "items": [
+    {
+     "kind": "guidance",
+     "title": "HMA/EMA AI and Data Forum report: trustworthy AI needs strong data foundations",
+     "url": "https://www.ema.europa.eu/en/documents/report/report-hma-ema-multistakeholder-ai-data-forum-build-trustworthy-ai-strong-data-foundations_en.pdf",
+     "source": "European Medicines Agency (EMA) / Heads of Medicines Agencies (HMA)",
+     "date": "2026-12-03",
+     "tldr": "The EU medicines regulators' report from their November AI and data forum says trustworthy AI depends on well-governed, shared-standard data, and outlines an AI guidance roadmap and a shared AI portal planned for 2027.",
+     "summary_md": "## What happened\nEMA published the report of the HMA/EMA AI and Data Forum, held 12–13 November 2026 in Amsterdam and online. More than 300 stakeholders took part. HMA (Heads of Medicines Agencies) is the network of national medicines regulators in the EU and EEA. The report sums up what regulators, patients, industry and academics discussed and what the network plans next.\n\n## Why it matters\nFor sponsors and regulatory professionals, the report shows where EU guidance on AI in medicines is going. The central message is that AI oversight will be built on data governance. Validation and checks should match the context of use and the level of risk. Human reviewers must have the time, skills and authority to challenge or stop an AI output.\n\n## Key details\n- Shared data standards were named as the way to cut manual work, including ISO IDMP (product identification), HL7 FHIR (health data exchange), OMOP (a common format for real-world data) and CDISC (clinical trial data).\n- The AI@MPA toolbox, a shared set of AI tools for regulators, is used by 31 agencies across the EU/EEA. It logged nearly 50,000 interactions in October 2026. Staff were reluctant to hand decisions to generative AI.\n- The clinical trials session covered seven use cases, including patient enrichment and digital twins as synthetic control arms. Guidance needs include validation, bias and lifecycle management. An ACT EU workshop is planned for 2027.\n- The report also discussed input on the AI-related GMP Annex 22 and the 2026 research priorities. Ten priority areas were set, led by accuracy, reliability, governance, explainability and trust.\n- Next steps: an AI guidance roadmap aligned with the proposed EU Biotech Act. AIDE, a shared AI and digital portal for the network, is expected in 2027. Measuring AI's benefits systematically is a focus for 2027–2028.\n- The 2030 goal is to submit information once and reuse it, with faster, more predictable reviews.\n\n## Caveats\nThis is a meeting report, not binding guidance. It records discussion and intentions and sets no new requirements. Timelines such as AIDE in 2027 are expectations. The usage figure for AI@MPA counts interactions, not measured time saved or review quality.\n\n## Key terms\n- **Context of use:** the specific purpose and setting in which an AI tool's output is relied on, which sets how much evidence is needed.\n- **Digital twin / synthetic control:** a modelled stand-in for patients that replaces or adds to a trial's control group.\n- **Annex 22:** a proposed EU GMP annex with expectations for AI models used in critical manufacturing applications.\n- **Interoperability:** the ability of different systems to exchange data and interpret it the same way.\n- **ACT EU:** Accelerating Clinical Trials in the EU, a joint programme of the European Commission, HMA and EMA.\n",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "PharmTech AI Pulse Check: model drift, supplier risk, and regulators' own use of AI in GMP",
+     "url": "https://www.pharmtech.com/view/ai-pulse-check-nvidias-turmoil-model-drift-and-regulators-own-ai",
+     "source": "Pharmaceutical Technology (PharmTech)",
+     "date": "2026-12-17",
+     "tldr": "Quality and regulatory experts said drug makers should manage AI models like validated equipment, plan for an AI supplier leaving the market, and ask regulators to disclose the AI they use when it drives questions on a dossier.",
+     "summary_md": "## What happened\nPharmTech's AI Pulse Check panel discussed how AI fits into GMP (good manufacturing practice) quality systems. Panelists Richard Jaenisch, Florin Muraru and Gourav Pandey covered model drift, supplier risk and new regulator programs. They also discussed what it means when regulators use AI to review company dossiers.\n\n## Why it matters\nMore manufacturers are using AI for tasks such as deviation triage, batch review or process monitoring. Inspectors will want to know who controls those models over time. EU regulators are drafting Annex 22 for AI in critical GMP applications. FDA and EMA also use AI internally now. So companies need clear answers on validation, monitoring and accountability, and on how to respond to AI-assisted questions from regulators.\n\n## Key details\n- **Model drift:** Pandey said a model should be treated like equipment or validated software. Quality owns validation, monitoring and drift detection. The process owner decides on deployment, and IT and cybersecurity own rollout and rollback. The key test is who notices drift first and who makes the go/no-go call.\n- **Supplier risk:** EU GMP Annex 11 already requires checking suppliers' business continuity. Panelists said this should cover a key AI vendor changing strategy, raising prices or leaving the market, since that could force revalidation.\n- **Regulators' own AI:** This may make dossier review stricter. Muraru argued that companies can ask regulators to disclose the model and version when AI drives their questions. The marketing authorization holder stays accountable either way.\n- **MHRA AdvanceGxP:** The UK service, announced in November 2026, will give early GxP advice on AI and robotics. Muraru noted it is advice, not new guidance, is not yet open, has limited capacity and is not a pre-inspection.\n- **FDA wording:** The FDA has started using the term \"Super Intelligence\" under an executive order. Panelists said existing guidance and submission requirements are unchanged.\n\n## Caveats\nThis is an expert panel discussion with opinions, not data. The article gives no figures and no reported inspection findings. Annex 22 is still a draft; its consultation ended in October 2025. Views on regulator disclosure are the panelists' own and not agency policy.\n\n## Key terms\n- **GMP / GxP:** good manufacturing practice, and the wider family of \"good practice\" quality rules for regulated pharma work.\n- **Model drift:** a model's performance worsening over time because the data it sees changes.\n- **Annex 11:** the EU GMP annex on computerised systems, covering validation and supplier management.\n- **Marketing authorization holder (MAH):** the company legally responsible for a licensed medicine.\n- **Revalidation:** repeating formal testing to show a changed system still works as intended.\n",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "UK backs £34.5M AI drug-discovery consortium with MHRA on its oversight council",
+     "url": "https://www.gov.uk/government/news/new-medicines-could-reach-patients-faster-as-prime-minister-puts-ai-to-work-on-drug-discovery",
+     "source": "GOV.UK (DSIT, Prime Minister's Office, UKRI)",
+     "date": "2026-12-17",
+     "tldr": "The UK government announced £34.5 million for a consortium building open datasets and AI models for drug discovery, aiming to shrink pre-clinical discovery to 100 days by 2030, with the MHRA on the oversight council.",
+     "summary_md": "## What happened\nOn 17 December 2026 the UK government announced a £34.5 million award through UK Research and Innovation (UKRI) under its \"Mission One.\" The money backs a UK-led consortium that will build open datasets, AI models and tools for drug discovery. A Mission One Council will oversee the work. Its first members come from Wellcome, EMBL-EBI, Boltz, Recursion and the MHRA, the UK medicines regulator.\n\n## Why it matters\nThe stated goal is to cut pre-clinical drug discovery, the lab and computer work before human trials, to within 100 days by 2030. Placing the regulator on the council from the start is notable. Evidence from AI-designed molecules, and the models behind them, will eventually reach the MHRA in trial and marketing applications. Early involvement could shape what documentation and validation the regulator expects.\n\n## Key details\n- Funding: £34.5 million from UKRI's Mission One. Mission One was first set out in the UK AI for Science Strategy in November 2025.\n- Focus: open data, AI models and tools for discovery, not clinical development.\n- The MHRA is represented by Professor Jacob George, its Chief Medical and Scientific Officer. The regulator says its role is to help regulation keep pace with AI-driven innovation while keeping safety standards.\n- UKRI will publish call details in January, and more council members are expected.\n- Issuing bodies include the Department for Science, Innovation and Technology, No 10, the Cabinet Office and UKRI.\n\n## Caveats\nThis is a funding announcement, not regulatory guidance, and it changes no MHRA requirements. The 100-day target is an aim, and the release gives no baseline or way of measuring it. Faster discovery does not shorten clinical trials or regulatory review, which take most of a drug's development time. Call details and consortium membership are not yet published.\n\n## Key terms\n- **Pre-clinical drug discovery:** finding and optimizing candidate molecules and testing them in the lab and animals before human trials.\n- **UKRI:** UK Research and Innovation, the government's main research funding body.\n- **MHRA:** Medicines and Healthcare products Regulatory Agency, the UK regulator for medicines and devices.\n- **Open dataset:** data released for anyone to use, often to train or benchmark AI models.\n- **EMBL-EBI:** the European Bioinformatics Institute, which runs major public biological databases.\n",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "devices",
+   "name": "Medical Devices",
+   "color": "#10b981",
+   "items": [
+    {
+     "kind": "news",
+     "title": "FDA AI device authorizations still rising, but growth slows to 9% as radiology share slips",
+     "url": "https://insights.citeline.com/medtech-insight/policy-and-regulation/approvals/fda-ai-device-authorizations-still-rising-but-growth-slows-to-9-as-radiology-share-slips-ATJLXY6LJ5C3LLFJL2QVA6X7CU/",
+     "source": "Medtech Insight (Citeline)",
+     "date": "2026-12-11",
+     "tldr": "The FDA's latest device list update shows 352 AI-enabled devices authorized in fiscal 2026, up about 9%, against about 32% growth the year before; radiology's share fell to 72.7%.",
+     "summary_md": "## What happened\nOn 9 December the FDA refreshed its public lists of digital health devices. The lists cover AI-enabled devices (now labelled \"super intelligence-enabled\" under a recent executive order), sensor-based devices and AR/VR devices. Medtech Insight analysed the update. The AI list now covers authorizations through 30 September 2026, the end of the federal fiscal year.\n\n## Why it matters\nThe FDA list is the main public record of which AI devices are on the US market. Growth trends show where companies are taking products to regulators. The falling radiology share suggests other specialties, including cardiology, are catching up. That matters to anyone planning a regulatory path for a cardiac imaging tool.\n\n## Key details\n- **AI devices:** 352 AI-enabled devices were authorized in fiscal 2026, about 9% more than in fiscal 2025. Growth the year before was about 32%.\n- **Radiology share:** fell to 72.7% of AI authorizations. The article says cardiovascular devices gained share but gives no figure.\n- **All digital health lists combined:** entries rose from 1,908 (data to 30 March) to 2,135. That is 221 new listings with decision dates between 30 March and 30 September, plus 6 older entries added or revised. Five products appear on more than one list, so the new listings cover 216 unique products.\n- **Cardiac entries:** The FDA list itself shows recent cardiovascular entries such as ECG-based tools from Tempus and Wellysis and Elucid's CT-based FFR software.\n- **LLM devices:** The FDA page says it will look at ways to tag devices that use large language models. It asks sponsors to mention that capability in public summaries.\n\n## Caveats\n- The headline totals mix AI, sensor and AR/VR devices. Keep them separate from the AI-only counts.\n- The FDA says the list is not comprehensive. It mainly finds devices by searching public summaries for AI-related terms, so some devices may be missed or added later.\n- The article is paywalled in part, and no cardiovascular share was given.\n\n## Key terms\n- **AI-enabled device list:** FDA's public inventory of authorized devices that use AI or machine learning.\n- **Fiscal year (FY):** the US federal year, running 1 October to 30 September.\n- **Authorization:** FDA marketing permission through 510(k) clearance, De Novo classification or PMA approval.\n- **Large language model (LLM):** a text-generating AI model trained on very large text collections.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "European Parliament adopts MDR/IVDR revision position, clearing the way for trilogues with AI-device changes",
+     "url": "https://euperspectives.eu/2026/12/old-medical-device-certificates-expire-in-2027-eu-rushes-new-rules/",
+     "source": "EU Perspectives",
+     "date": "2026-12-16",
+     "tldr": "The European Parliament voted 492 to 42 for its position on revising EU device rules, including ending routine five-year recertification and avoiding double regulation of AI devices under the MDR and the AI Act.",
+     "summary_md": "## What happened\nOn 16 December 2026 the European Parliament voted on its position for revising the EU Medical Device Regulation (MDR) and In Vitro Diagnostic Regulation (IVDR). The vote was 492 in favour, 42 against and 104 abstentions. EU health ministers had agreed the Council's position unanimously on 8 December. All three institutions now have a position, so the three-way negotiations (trilogues) can start. Medtech Insight reports that trilogues can begin in January 2027.\n\n## Why it matters\nAI devices sold in the EU face two overlapping rulebooks: the MDR/IVDR and the AI Act. Manufacturers and notified bodies have asked how the two fit together. The revision will shape how a cardiac imaging AI tool gets certified in Europe and how often it must be re-reviewed. Older certificates are also running out, so timing matters.\n\n## Key details\n- **Recertification:** Parliament would end automatic recertification every five years and move to risk-based monitoring.\n- **AI devices:** Parliament wants AI devices not to be regulated twice under the MDR and the AI Act. It asks the Commission to set tailored rules through delegated acts. The Commission agrees on a single combined procedure for high-risk AI devices.\n- **Children's and rare-disease devices:** new pathways, with conformity assessment fees cut by 50% for micro and small companies.\n- **Other changes:** regulatory sandboxes, unpublished studies counted as clinical data, and temporary authorisation in health emergencies.\n- **Points of conflict:** The Commission formally reserved its position. It opposes reviewing notified bodies every five years instead of two, and it opposes overlapping cybersecurity rules from the Cyber Resilience Act.\n- **Deadline pressure:** Devices certified under the old rules can stay on the market until 31 December 2027 or 2028, depending on risk class.\n\n## Caveats\n- This is a negotiating position, not law. Final text will come out of trilogues and may differ.\n- Some MEPs object to giving the Commission power over AI rules, and others want doctors to keep control of diagnosis.\n- The article does not say how software classification (Rule 11) would change.\n\n## Key terms\n- **MDR / IVDR:** the EU regulations governing medical devices and in vitro diagnostics.\n- **Trilogue:** closed negotiations between the Parliament, the Council and the Commission to agree final EU law.\n- **Notified body:** an independent organisation designated to certify that devices meet EU rules.\n- **Delegated act:** a rule the Commission adopts under powers granted by a law, to fill in details.\n- **AI Act:** the EU law setting requirements for AI systems, including high-risk medical AI.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "FDA clears Siemens Healthineers' Syngo.CT Coronary Cockpit for AI plaque analysis and PCI planning",
+     "url": "https://www.siemens-healthineers.com/en-us/press-room/press-releases/syngoct-coronary-cockpit-fda-clearance",
+     "source": "Siemens Healthineers (press release)",
+     "date": "2026-11-19",
+     "tldr": "The FDA has cleared Siemens Healthineers software that uses AI to segment coronary arteries on CT angiography, characterize plaque and help plan stent procedures.",
+     "summary_md": "## What happened\nSiemens Healthineers announced FDA clearance for Syngo.CT Coronary Cockpit. It is software for managing coronary artery disease (CAD) from coronary CT angiography (CCTA) scans. It runs inside the company's Syngo.via imaging platform. It joins a crowded field of plaque-analysis tools from companies such as Heartflow and Cleerly.\n\n## Why it matters\nCCTA is becoming the first test for many chest-pain patients, and the useful information now goes beyond \"is there a narrowing?\" The amount, type and spread of plaque helps doctors choose between medication and an intervention. A large scanner maker building plaque analysis and PCI (stent) planning into its own reading software could make these measurements more routine. This applies outside specialist centres that buy separate AI products.\n\n## How it works\n- AI segments (outlines) and labels the coronary arteries on the CT images, then displays them for review.\n- The software measures the amount and type of plaque, either across the whole coronary tree or within a single lesion.\n- It reports plaque composition, size and distribution to support risk assessment and the choice between intervention and medical therapy.\n- It supports planning of percutaneous coronary intervention (PCI), meaning catheter-based stenting.\n- Siemens says it accepts CCTA data from any CT scanner. It says image quality from its own dual-source and photon-counting scanners adds benefit.\n\nThe release also cites published work suggesting that CCTA on its Naeotom Alpha photon-counting scanner can cut referrals to invasive diagnostic angiography by more than 50%.\n\n## Caveats\n- The release gives no clearance number, validation data or accuracy figures for the AI itself.\n- It does not mention CT-derived fractional flow reserve (FFR-CT). That means it may not estimate the blood-flow impact of a narrowing the way some competitors do.\n- A 510(k)-type clearance shows the tool is substantially equivalent to existing devices. It does not show that it improves patient outcomes.\n- The 50% referral figure refers to the scanner pathway, not to this software.\n\n## Key terms\n- **CCTA:** a contrast-enhanced CT scan of the heart's arteries.\n- **Segmentation:** automatically outlining a structure, such as a vessel, in an image.\n- **Plaque morphology:** the makeup of artery-wall deposits, such as calcified versus soft (non-calcified) plaque.\n- **PCI:** percutaneous coronary intervention, opening a narrowed artery with a balloon and stent through a catheter.\n- **Photon-counting CT:** a newer CT detector type that gives sharper, more detailed images.",
+     "image": null
+    }
+   ]
+  }
+ ]
+}
