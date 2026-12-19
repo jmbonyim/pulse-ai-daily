@@ -1,0 +1,270 @@
+{
+ "date": "2026-12-19",
+ "generated": "2026-12-19T02:28:11-05:00",
+ "ai_news": [
+  {
+   "id": "agents",
+   "name": "AI Agents",
+   "items": [
+    {
+     "kind": "news",
+     "title": "Perplexity launches a coding agent that can switch AI models mid-task",
+     "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+     "source": "Perplexity (company blog)",
+     "date": "2026-12-17",
+     "tldr": "Perplexity for Engineering lets one coding task move between models from different companies, run on remote machines, and keep working after you close your laptop.",
+     "summary_md": "The tool can pair two models, one writing code and the other reviewing it. Its command-line version scored 60.2 on the Artificial Analysis Coding Agent Index, just ahead of GitHub Copilot Fusion (60.1) and Claude Code (58.2); that top setup used Gemini 4 Carbon to write and Claude Opus 5.5 to review. Long-running \"Teammates\" check in and must ask before consequential actions. It is available now in the Mac app and CLI for Pro and Max plans; the cost comparisons are Perplexity's own.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Grok Bot agent arrives on Apple CarPlay",
+     "url": "https://digitaltrends.com/cars/grok-bot-on-carplay-lets-you-call-your-ai-agent-without-grabbing-your-phone",
+     "source": "Digital Trends",
+     "date": "2026-12-18",
+     "tldr": "xAI's Grok Bot agent now runs on CarPlay, so drivers can hand it tasks like moving a meeting by voice.",
+     "summary_md": "In the demo, a driver asks the agent to push a 10 a.m. meeting back 30 minutes and a transcript appears on the dashboard. The agent keeps working after the request and you review results later. It needs Grok Bot version 1.32.0 and a paid plan starting at $30 per month. It is a separate app from the regular Grok chatbot, which has had CarPlay voice mode since May.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Professor speaks out after a former student's AI agent passed her class",
+     "url": "https://www.insidehighered.com/news/tech-innovation/artificial-intelligence/2026/12/18/professor-discusses-ai-agent-passed-her",
+     "source": "Inside Higher Ed",
+     "date": "2026-12-18",
+     "tldr": "An online-university professor responds to a viral New York Times essay in which a former student said he enrolled an AI agent in college.",
+     "summary_md": "Riley Walz wrote that he had an AI agent produce an essay for Amiee Flynn-Curran's anthropology class at Newlane University, set to sound casual. She had praised its \"human voice.\" Walz also said he read chatbot answers during an oral exam. Flynn-Curran calls the way he interviewed her unethical and says oral exams remain the school's main safeguard; Newlane may update its policies.",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "models",
+   "name": "New Models",
+   "items": [
+    {
+     "kind": "news",
+     "title": "Google releases Gemini Helium, replacing Hydrogen after about a month",
+     "url": "https://9to5google.com/2026/12/18/gemini-helium/",
+     "source": "9to5Google",
+     "date": "2026-12-18",
+     "tldr": "Gemini Helium is Google's new mid-priced model, scoring higher than Hydrogen on Google's benchmarks at the same price.",
+     "summary_md": "Google says Helium matches Hydrogen's top score while using over 40% fewer output tokens (the words a model writes back). On Zapier's AutomationBench it scored 52% against 44% for Hydrogen. Pricing stays at $1.50 per million input tokens and $7.50 per million output tokens, with a 1-million-token context window. It is rolling out in the Gemini app, Workspace and the Gemini API; all benchmark figures are Google's.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "OpenAI's GPT-Live-1.2 lets ChatGPT voice mode watch live video while it talks",
+     "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
+     "source": "The Decoder",
+     "date": "2026-12-18",
+     "tldr": "OpenAI's new voice model can listen, speak and look at your camera or screen at the same time, and hands harder questions to bigger models.",
+     "summary_md": "\"Full-duplex\" means the model can hear and speak at once, like a phone call, and now it also processes video frames. On OpenAI's own tests it scored 52.3 on ProactiveVideoQA against 37.7 for Google's Gemini Live Duplex 1. It becomes the default voice model for paid ChatGPT users, with a smaller version for free users, and is in the API. OpenAI notes it can miss quick movements, misread small text and wrongly claim a step is done.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Mistral releases open-weight Mistral 5 Nano and Flash, built with Nvidia",
+     "url": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
+     "source": "MarkTechPost",
+     "date": "2026-12-18",
+     "tldr": "Mistral's new open-weight models include a 95-billion-parameter Nano that fits on one Nvidia H100 or H200 GPU.",
+     "summary_md": "Both are mixture-of-experts models, which switch on only part of the network for each request: Nano uses 6.7B of 95.2B parameters and Flash uses 24.1B of 422.1B. Both read up to 1 million tokens. The license allows commercial use, but companies with over $1B in annual revenue need a separate deal. On coding-agent tests, Flash still trails DeepSeek V4.1 Flash (43 vs 49 on the Coding Agent Index).",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "fun",
+   "name": "Fun AI News",
+   "items": [
+    {
+     "kind": "news",
+     "title": "Suno's Spin lets you remix AI songs with sliders instead of prompts",
+     "url": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/",
+     "source": "TechCrunch",
+     "date": "2026-12-17",
+     "tldr": "Suno's new mobile feature swaps the text box for knobs and presets for mood, tempo, instruments and style.",
+     "summary_md": "You pick a starting mood, turn up intensity with a volume-style slider and drag a control around a grid to blend styles, with near-real-time previews. Suno says it helps people who can't put a sound into words. Spin is out on iOS and Android for all users, with its own usage allowance separate from song credits.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Shanghai startup grows 800 clusters of living neurons on a silicon wafer",
+     "url": "https://www.gadgetreview.com/shanghai-startup-brain-intelli-cultivates-800-living-neural-clusters-on-a-12-inch-silicon-wafer-pitching-organoid-computing-as-a-low-power-ai-alternative",
+     "source": "Gadget Review",
+     "date": "2026-12-17",
+     "tldr": "Brain Intelli says it kept 800 lab-grown neuron clusters alive and connected on one 12-inch chip wafer, pitching \"organoid computing\" as low-power AI hardware.",
+     "summary_md": "Tens of millions of tiny electrodes stimulate the tissue and record its activity. The company talks of 80,000 clusters per wafer and a seven-tonne machine someday, but those are plans. The pitch leans on the brain's roughly 20-watt power draw, which leaves out keeping the cells fed, warm and germ-free, and nobody has shown yet what tasks the system can actually compute.",
+     "image": null
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "cardiac",
+   "name": "AI in Cardiac Surgery, Robotics & AI Models",
+   "color": "#e11d48",
+   "items": [
+    {
+     "kind": "paper",
+     "title": "CARDIO: an echocardiography foundation model that learns heart structure and heart motion separately",
+     "url": "https://arxiv.org/abs/2612.29373",
+     "source": "arXiv (cs.CV)",
+     "date": "2026-12-17",
+     "tldr": "A self-supervised echo model trained on 536,000 unlabeled scans beat existing echo foundation models on seven tasks, including telling heart attack apart from takotsubo syndrome.",
+     "summary_md": "## What happened\nA team led by Tianbao Yang posted CARDIO, a foundation model for echocardiography (heart ultrasound). It was pretrained on 536,000 echocardiograms from about 15,000 patients. No diagnoses or written reports were used in pretraining. The authors tested it on seven downstream tasks.\n\n## Why it matters\nMost echo AI tools are trained for one narrow job with expensive expert labels. A foundation model learns general features once and is then adapted to many tasks with fewer labels. Echo is hard because the useful signal is both in the shape of the heart and in how the muscle moves over the cardiac cycle. CARDIO tries to capture both explicitly. For cardiovascular imaging researchers, it is a data point that careful training design can beat simply using more data.\n\n## How it works\n- Training is split into stages. One stage learns spatial structure from still frames: chamber shape, wall thickness, valves.\n- A separate stage learns temporal patterns: how the heart wall moves from frame to frame.\n- After pretraining, the model is fine-tuned on labeled tasks.\n- On separating acute myocardial infarction (AMI) from takotsubo syndrome, fine-tuned CARDIO reached a cross-validated AUROC of 0.851, against 0.817 for the best existing model.\n- On detecting atrial septal defect, it reached 0.819 against 0.809.\n- The authors say it beat models pretrained on much larger datasets that used weak text supervision.\n\n## Caveats\n- This is a preprint, not peer reviewed.\n- The abstract does not describe external validation at other hospitals or vendors.\n- Some gains are small (0.819 vs 0.809) and confidence intervals are not given in the abstract.\n- An AUROC around 0.85 is not yet good enough to diagnose AMI versus takotsubo on its own; angiography still decides.\n\n## Key terms\n- **Foundation model:** a large model trained on broad data, then adapted to many specific tasks.\n- **Self-supervised learning:** training on unlabeled data by making the model predict parts of the data itself.\n- **AUROC:** a 0-to-1 score of how well a test separates two groups; 0.5 is chance, 1.0 is perfect.\n- **Takotsubo syndrome:** stress-related weakening of the heart muscle that can mimic a heart attack.\n- **Atrial septal defect:** a hole in the wall between the heart's two upper chambers.",
+     "image": "https://arxiv.org/html/2612.29373v1/x1.png",
+     "authors": [
+      "Xiyuan Wei",
+      "Siqi Guo",
+      "Fahim Ahmed Zaman",
+      "Yuyi Chen",
+      "Xiaodong Wu",
+      "Kan Liu"
+     ],
+     "pdf_url": "https://arxiv.org/pdf/2612.29373"
+    },
+    {
+     "kind": "paper",
+     "title": "AI reads the routine CT from heart scans to estimate fitness and predict death risk in 36,471 patients",
+     "url": "https://www.eurekalert.org/news-releases/1155197",
+     "source": "European Heart Journal – Cardiovascular Imaging (via EurekAlert)",
+     "date": "2026-12-10",
+     "tldr": "A Cedars-Sinai-led AI measures fat, muscle and bone on the low-dose CT taken during heart perfusion scans; patients it scored as fit had 24% lower cardiovascular death risk.",
+     "summary_md": "## What happened\nResearchers led by Piotr Slomka at Cedars-Sinai built a fully automated \"body composition fitness score.\" It uses the CT scan that is routinely taken alongside myocardial perfusion imaging. The study was published in *European Heart Journal – Cardiovascular Imaging* (DOI 10.1093/ehjci/jeag308). It included 36,471 patients with a median age of 67 from Yale, Columbia, Calgary, Ottawa and 12 other hospitals.\n\n## Why it matters\nExercise capacity is one of the strongest predictors of survival in heart patients. But many cannot do a treadmill test. This score gets similar information from images that already exist, with no extra radiation or patient time. That makes it a form of \"opportunistic\" screening.\n\n## How it works\n- The AI segments the CT and measures fat under the skin, fat around the organs, fat between muscles, skeletal muscle and bone.\n- These measures are combined into one fitness score.\n- It was developed in Yale and Ottawa patients and tested in Calgary and Columbia patients.\n- In 9,918 SPECT patients, 4,168 did a treadmill test. \"Fit\" meant lasting at least seven minutes on a standard protocol. The score predicted fitness better than BMI or age.\n- In 26,553 PET patients from 12 hospitals, those scored \"fit\" had 24% lower risk of cardiovascular death and 30% lower risk of death from any cause over a median 4.3 years. These figures were adjusted for age, sex, BMI and medical history.\n\n## Caveats\n- The score predicts risk. It has not been shown that acting on it improves survival; the authors say that is the next step.\n- The press release does not give full accuracy statistics or say whether the design was retrospective.\n- All patients were referred for perfusion imaging, so results may not apply to the general population.\n\n## Key terms\n- **Myocardial perfusion imaging:** a nuclear scan (SPECT or PET) showing blood flow to the heart muscle.\n- **Attenuation-correction CT:** a low-dose CT taken with SPECT/PET to correct the nuclear images.\n- **Visceral fat:** fat packed around internal organs, linked to heart risk.\n- **Opportunistic screening:** extracting extra health information from scans done for another reason.\n- **Adjusted risk:** risk compared after statistically accounting for other factors.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Elucid grows Series D to $80M with GE HealthCare joining to push AI plaque and FFR-CT software",
+     "url": "https://hitconsultant.net/2026/12/15/elucid-upsizes-series-d-financing-80-million-ge-healthcare-iag-capital-partners/",
+     "source": "HIT Consultant",
+     "date": "2026-12-15",
+     "tldr": "Elucid, maker of FDA-cleared AI software that reads plaque and blood flow from coronary CT angiography, added GE HealthCare as an investor and integration partner.",
+     "summary_md": "## What happened\nBoston-based Elucid upsized its Series D funding round to $80 million. An earlier 2026 round raised $55 million. Total capital raised is now about $210 million. GE HealthCare and IAG Capital Partners joined as investors. GE HealthCare will also lead deeper integration of Elucid's software with imaging and device makers.\n\n## Why it matters\nCoronary CT angiography (CCTA) is becoming a first test for chest pain. Doctors now want more than \"how narrow is the artery.\" They want to know what the plaque is made of and whether it limits blood flow. A scanner maker backing a plaque-analysis company signals that these measurements may become part of routine CT workflows rather than separate add-ons.\n\n## Key details\n- **Plaque-IQ:** FDA-cleared and CE-marked. It measures plaque burden, characterizes plaque tissue, and flags lipid-rich necrotic core, a high-risk plaque type.\n- **FFR-IQ:** estimates fractional flow reserve from CT. It received 510(k) clearance K262015 on September 29, 2026.\n- Both rest on Elucid's \"CT-Virtual Histology\" approach, calibrated against tissue samples examined under a microscope.\n- Money will go to commercial rollout, evidence such as the international AI-PREDICT study, new regulatory submissions, and research into carotid and brain vessel uses.\n\n## Caveats\n- The company claims FFR-IQ has the highest reported accuracy among cleared FFR-CT tools, but the article gives no accuracy figures or sample sizes.\n- ELUCIDATE trial results were presented at TCT, not yet seen here in a peer-reviewed paper.\n- Terms of the GE HealthCare partnership were not disclosed.\n- Funding news is not evidence of better patient outcomes.\n\n## Key terms\n- **CCTA:** a CT scan with contrast dye that images the heart's arteries.\n- **Fractional flow reserve (FFR):** the ratio of blood pressure after a narrowing to before it; low values mean the narrowing limits flow.\n- **FFR-CT:** FFR estimated by computer from a CT scan instead of a pressure wire.\n- **Lipid-rich necrotic core:** a soft, fatty plaque center that is more likely to rupture.\n- **510(k):** an FDA pathway clearing a device as similar to one already on the market.",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "health-mgmt",
+   "name": "AI in Healthcare Management",
+   "color": "#0ea5e9",
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Seven ambient AI scribes tested on 153 rehabilitation sessions: many 'hallucinations' were actually true",
+     "url": "https://www.medrxiv.org/content/10.64898/2026.12.11.26370272v1",
+     "source": "medRxiv",
+     "date": "2026-12-15",
+     "tldr": "A University of Pittsburgh-led team compared seven ambient AI systems against therapist notes and recordings, and found standard note-similarity metrics badly misjudge them.",
+     "summary_md": "## What happened\nResearchers posted a preprint evaluating seven ambient AI documentation systems in adult rehabilitation (physical and occupational therapy). They used 153 full-length recorded sessions, each with a note the therapist wrote. Yanshan Wang is the corresponding author.\n\n## Why it matters\nHealth systems are buying ambient scribes quickly, and most evaluations compare AI notes with clinician notes or count time saved. This study shows that the clinician note is not a perfect gold standard. Some \"errors\" are the AI being right, and some \"misses\" are things no microphone could hear. That changes how a hospital should run a scribe pilot.\n\n## How it works\n- Each AI note was scored on reliability, word overlap, meaning similarity, coverage of clinical concepts, factual accuracy and grounding in the recording.\n- Notes were broken into \"atomic claims,\" single facts that can be checked.\n- Each claim was checked three ways: against the transcript, the therapist note and the AI note.\n\nResults:\n- The system with the highest text similarity recovered only 13.8% of the therapist's claims.\n- The best system for factual recovery recovered 56.7%.\n- 78.8% of AI claims that would normally be called hallucinations were supported by the recording.\n- 31.7% of therapist claims that the AI missed were not observable in the recording at all.\n\n## Caveats\n- Preprint, not peer reviewed.\n- Rehabilitation sessions involve a lot of physical, non-verbal work, so findings may differ in other specialties.\n- Systems are not named in the abstract, and no time-saving or satisfaction data are reported.\n- Two authors disclose equity in companies, and the data cannot be shared because they contain patient information.\n\n## Key terms\n- **Ambient AI scribe:** software that listens to a visit and drafts the clinical note.\n- **Hallucination:** content an AI produces that is not supported by its source.\n- **Atomic claim:** one small, checkable fact pulled out of a longer text.\n- **Source grounding:** whether each statement can be traced back to the original evidence.\n- **Preprint:** a paper shared before peer review.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Two community health centers put Artera AI voice agents on their phone lines",
+     "url": "https://www.unite.ai/community-health-centers-adopt-artera-voice-ai-for-patient-access/",
+     "source": "Unite.AI",
+     "date": "2026-12-02",
+     "tldr": "Federally qualified health centers in Texas and California now use AI agents to answer, route and act on patient calls in English and Spanish.",
+     "summary_md": "## What happened\nArtera announced that Project Vida Health Center in El Paso, Texas, and United Health Centers of the San Joaquin Valley in California have deployed its AI voice agents. Both are federally qualified health centers (FQHCs) that serve many low-income and uninsured patients.\n\n## Why it matters\nPhone lines are a major bottleneck in primary care. Safety-net clinics often have the fewest staff to answer them and serve many patients who prefer Spanish. If agents can handle routine calls reliably, staff can focus on complex cases. These deployments are an early real-world test outside large, well-funded health systems.\n\n## Key details\n- **Project Vida:** agents verify a caller's identity, route English and Spanish calls, process refill requests and log calls in the electronic health record (EHR). Scheduling was added after launch. More than 4,000 calls were handled in the first month.\n- **United Health Centers:** serves more than 200,000 patients. Agents answer common questions, route calls, book, reschedule and cancel appointments, and file refill requests as chart cases.\n- United plans to extend agents to referrals, results messages and post-visit follow-up. These are not live yet.\n\n## Caveats\n- The figures come from Artera's announcement and were not independently checked.\n- \"Calls handled\" does not tell us how many were fully resolved, transferred, or abandoned.\n- No data on errors, patient satisfaction or staff time saved were reported.\n- The article was drafted by an AI research agent and reviewed by Unite.AI editors.\n\n## Key terms\n- **FQHC:** a US community health center that receives federal funds to serve underserved areas.\n- **AI voice agent:** software that talks with callers and takes actions such as booking.\n- **EHR:** the electronic health record where patient care is documented.\n- **Call routing:** sending a call to the right team based on its purpose.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Ellipsis Health raises $70M to expand Sage, its voice AI care manager",
+     "url": "https://www.fiercehealthcare.com/finance/ellipsis-health-raises-70m-series-b-backed-cvs-health-ventures-and-salesforce-expand-ai",
+     "source": "Fierce Healthcare",
+     "date": "2026-12-17",
+     "tldr": "CVS Health Ventures and Salesforce co-led a $70M round for Ellipsis Health, whose AI agent calls patients for care management and post-discharge follow-up.",
+     "summary_md": "## What happened\nEllipsis Health raised a $70 million Series B. CVS Health Ventures and Salesforce co-led, with Khosla Ventures, Nemours Children's Hospital and others joining. Its product, Sage, is a voice AI \"care manager\" that reaches out to patients with complex medical, behavioral and social needs.\n\n## Why it matters\nCare management (regular check-ins with high-risk patients) reduces readmissions but is labor-intensive. Payers and health systems are testing whether AI can make many of those calls. Investment from a payer-linked fund and a major software vendor shows demand from both sides of US healthcare.\n\n## Key details\n- Named customers include CVS Aetna and Duke Health.\n- Executives say the company grew eightfold in the past 12 months.\n- In November it bought Kouper Health, which builds AI agents embedded in clinical workflows, to bring Sage deeper into EHRs.\n- Funds will expand Sage into care management, post-discharge follow-up, patient access and chronic disease support.\n- Planned new agents would help clinicians spot at-risk patients, stratify risk and support medication titration (gradual dose adjustment). The CEO says clinicians keep the final judgment.\n\n## Caveats\n- Growth and capability claims come from the company and were not verified.\n- No revenue, valuation, outcome or safety data were disclosed.\n- The clinical agents are plans; no timeline or regulatory status was given. Medication titration support could cross into regulated medical device territory.\n- CVS Health Ventures is both an investor and linked to a named customer.\n\n## Key terms\n- **Care management:** proactive support for high-risk patients between visits.\n- **Series B:** a company's second major venture funding round.\n- **Risk stratification:** sorting patients by their likelihood of a bad outcome.\n- **Medication titration:** stepwise adjusting of a drug dose to reach a target.",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "pharma-reg",
+   "name": "Pharmaceutical Regulation",
+   "color": "#8b5cf6",
+   "items": [
+    {
+     "kind": "news",
+     "title": "Anthropic's Claude Conjectures and Lilly's deal with Edison Scientific push AI agents deeper into drug discovery",
+     "url": "https://www.fiercebiotech.com/research/anthropic-lilly-doubling-down-ai-powered-scientific-discovery",
+     "source": "Fierce Biotech",
+     "date": "2026-12-18",
+     "tldr": "Anthropic released an open catalog of AI-generated, unvalidated biology leads with up to $100M in research funding, while Eli Lilly signed on with Edison Scientific to deploy 'scientific agents.'",
+     "summary_md": "## What happened\nTwo agent-driven discovery moves landed the same day. Anthropic published Claude Conjectures, an open database of hundreds of AI-generated candidate discoveries, with up to $100 million in funding for researchers who pursue them. Separately, Eli Lilly began working with Edison Scientific to build and deploy \"scientific agents\" in its drug discovery research.\n\n## Why it matters\nRegulators and sponsors are moving from asking \"can AI help?\" to \"how do we trust AI-generated hypotheses and evidence?\" Agent-generated leads will eventually feed into target selection and preclinical packages. Knowing how they were produced and checked will matter for credibility assessments like those in FDA's draft AI guidance.\n\n## Key details\n- Conjectures draw on public genomic data and protein structures. They span bacteria, viruses, fungi, plants and animals, including human disease.\n- Examples include possible new genetic codes, overlooked genes, gene editors and a possible new family of smell receptors.\n- One Claude agent proposes a conjecture, other agents check it against the literature and try to reproduce it, and Anthropic scientists review those that replicate.\n- A method Anthropic calls \"genome gazing\" had Claude scan 64,000 letters of raw DNA for notable patterns without specialist software.\n- Edison's lead model, Kosmos, is designed to work on a company's private data. Lilly's deal terms were not disclosed.\n\n## Caveats\n- None of the conjectures has been confirmed in the lab; they need experiments.\n- How the $100 million will be allocated is not explained in the article.\n- Lilly has many AI partnerships; a new one is not evidence of faster approvals.\n- Agent-to-agent checking can repeat the same blind spots; human review remains essential.\n\n## Key terms\n- **AI agent:** an AI system that plans and carries out multi-step tasks with tools.\n- **Conjecture:** a proposed finding that has not yet been proven.\n- **Reproducibility check:** re-running an analysis to see if the same result appears.\n- **Preclinical:** research done before testing a drug in people.\n- **Model credibility:** how much trust a regulator can place in an AI output for a given decision.",
+     "image": null
+    },
+    {
+     "kind": "paper",
+     "title": "Fine-tuned small LLM helps pharmacists screen hospital records for adverse drug reactions",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/42959829",
+     "source": "Exploratory Research in Clinical and Social Pharmacy",
+     "date": "2026-10-20",
+     "tldr": "A 'trigger first, LLM second' pipeline in 7,950 Chinese inpatients cut false alarms from 16 to 7 after local fine-tuning, while pharmacists kept the final say.",
+     "summary_md": "## What happened\nResearchers in China tested a two-step system for finding adverse drug reactions (ADRs) in hospital inpatients. An electronic trigger first flagged suspicious cases. A small open large language model (LLM), Qwen3-4B-Instruct, then classified each flagged case. They compared the base model with a version fine-tuned on local data. The paper appears in the December 2026 issue.\n\n## Why it matters\nHospital pharmacovigilance depends on pharmacists reading charts, which does not scale. Regulators increasingly expect active surveillance. A cheap, local model that narrows the pile without missing true reactions could make this feasible, and keeping data on-site helps with privacy rules.\n\n## How it works\n- 7,950 exposure episodes from 7,950 unique inpatients were reviewed. Two pharmacists built a blinded reference standard: 28 were true ADRs.\n- The trigger flagged 167 candidates (2.1%) and caught all 28 (sensitivity 100%, specificity 98.25%).\n- The LLM then reviewed those candidates. A LoRA fine-tune used 410 separate cases involving other drugs.\n- Base vs fine-tuned model: sensitivity 82.1% vs 92.9%; specificity 88.5% vs 95.0%; positive predictive value 59.0% vs 78.8%; F1 68.7% vs 85.3%.\n- Fine-tuning fixed 9 false positives and added none (16 down to 7, P = 0.0039).\n\n## Caveats\n- Only 28 true ADRs, so the sensitivity gain was not statistically significant (P = 0.25).\n- Single country, institution-specific trigger and one drug-exposure setting; results may not transfer.\n- Even the fine-tuned model missed about 1 in 14 true reactions, which is why the authors say it must not be used to rule cases out on its own.\n\n## Key terms\n- **Adverse drug reaction (ADR):** a harmful, unintended response to a medicine.\n- **Pharmacovigilance:** monitoring medicines for safety problems after use.\n- **Trigger tool:** a rule (for example, an antidote order) that flags charts for review.\n- **LoRA fine-tuning:** a light way to adapt an AI model by training a small add-on.\n- **Positive predictive value:** the share of flagged cases that are truly positive.",
+     "image": null,
+     "authors": [
+      "Canhui Liao",
+      "Xinjun Lai",
+      "Wenge Chen",
+      "Jianxiong He",
+      "Xiaoxia Yu"
+     ]
+    },
+    {
+     "kind": "guidance",
+     "title": "EU medicines network workplan sets dates for AI guidance, tools and pharmacovigilance upgrades through 2028",
+     "url": "https://www.ema.europa.eu/en/documents/other/network-data-steering-group-workplan-2026-2028-data-artificial-intelligence-medicines-regulation_en.pdf",
+     "source": "HMA/EMA Network Data Steering Group",
+     "date": null,
+     "tldr": "The joint HMA/EMA plan lists what EU regulators will deliver on data and AI each quarter, from an AI glossary to AI assistants for assessors and new signal-detection methods.",
+     "summary_md": "## What happened\nThe Heads of Medicines Agencies (HMA) and the European Medicines Agency (EMA) run a joint Network Data Steering Group. Its 2026–2028 workplan (version 2.0, February 2026) sets out quarterly deliverables across six workstreams on data and AI in medicines regulation. As 2026 closes, it is a useful checklist of what EU regulators promised for this year and next.\n\n## Why it matters\nSponsors need to know when formal guidance on AI in clinical development and pharmacovigilance will arrive. They also need to know how assessors themselves will use AI on their dossiers. The plan answers both, which helps companies time their own AI governance work.\n\n## Key details\n- **2026 commitments:** Guiding Principles for Good AI Practice (Q1); AI research priorities and a roadmap for further AI guidance (Q2); an AI glossary, \"SPC Reader\" and \"SPC Search\" tools, routine use of an AI Tools Framework, and an AI training strategy (Q4).\n- **2027:** AI assistants for assessors and a wider Scientific Explorer (Q2), plus an AI sandbox hackathon. EU principles for large language models revised (Q3).\n- **2028:** AI Tools Framework revised (Q1); AI research priorities revised (Q4).\n- **Ongoing:** guidance on AI across the medicine lifecycle, including clinical development and pharmacovigilance, through the CHMP Methodology Working Party, and yearly AI Observatory reports.\n- **Pharmacovigilance:** new EudraVigilance signal-detection capabilities (Q2 2026) and a review of methods to improve signal detection (Q4 2026).\n\n## Caveats\n- A workplan is not guidance; it creates no legal obligations.\n- Dates can slip, and this note does not confirm which 2026 items were delivered on time.\n- Many items concern regulators' internal use of AI rather than rules for industry.\n\n## Key terms\n- **HMA/EMA:** the network of national EU medicines agencies and the central EU agency.\n- **SPC:** Summary of Product Characteristics, the official prescribing information in the EU.\n- **EudraVigilance:** the EU database of suspected adverse reaction reports.\n- **Signal detection:** finding new possible safety problems in reporting data.\n- **CHMP:** EMA's committee that assesses human medicines.",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "devices",
+   "name": "Medical Devices",
+   "color": "#10b981",
+   "items": [
+    {
+     "kind": "news",
+     "title": "CapsoVision says its AI-assisted colon capsule met pivotal-study goals; 510(k) planned for early 2027",
+     "url": "https://www.biopharmawatch.com/news/CV/capsovision-capsocam-colon-study-results",
+     "source": "BioPharmaWatch (CapsoVision release)",
+     "date": "2026-12-14",
+     "tldr": "A swallowable camera system with AI that flags and sizes polyps met its co-primary endpoints in an 801-person US study, according to the company, which gave no numbers.",
+     "summary_md": "## What happened\nCapsoVision announced topline results from a prospective pivotal study of its next-generation CapsoCam Colon system. It is a pill-sized camera that photographs the colon, paired with AI-assisted video review. The company says the co-primary effectiveness endpoints met expectations. It plans a 510(k) submission to the FDA in the first quarter of 2027.\n\n## Why it matters\nMany people avoid colonoscopy. A capsule could widen screening, but reading hours of capsule video is slow and tiring for physicians. AI that highlights and measures polyps aims to make reading faster and more consistent. If cleared, it would be another AI-enabled device in a screening pathway.\n\n## How it works\n- 801 people were enrolled at 11 US sites. Colonoscopy served as the reference standard.\n- 678 had usable colonoscopy data and an uninterrupted capsule study. Of those, 558 were evaluable.\n- The AI assists the physician by flagging likely polyps, estimating their size and speeding up video review. A physician still makes the read.\n\n## Caveats\n- No sensitivity, specificity or size-accuracy figures were released.\n- The analysis is preliminary; the final analysis may differ materially.\n- The company does not currently plan to publish full results, and FDA has not reviewed the data.\n- About 30% of enrolled participants were not evaluable, which could affect real-world usability.\n- The device is investigational and not for sale in the US.\n\n## Key terms\n- **Capsule endoscopy:** swallowing a pill camera that takes pictures as it passes through the gut.\n- **Pivotal study:** the main study used to support a regulatory submission.\n- **Co-primary endpoints:** two main outcomes that must both be met.\n- **Reference standard:** the best available test used to judge a new one.\n- **510(k):** an FDA clearance route based on similarity to an existing device.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Neuropacs' FDA De Novo AI tool for telling Parkinson's from look-alike diseases joins IXICO's trial imaging platform",
+     "url": "https://www.medicaldevice-network.com/news/ixico-neuropacs-parkinsons-imaging-tool/",
+     "source": "Medical Device Network",
+     "date": "2026-12-16",
+     "tldr": "IXICO will offer Neuropacs' AIDP algorithm, which uses one diffusion MRI to separate Parkinson's disease from PSP and MSA-P, to companies running Parkinson's drug trials.",
+     "summary_md": "## What happened\nNeuropacs and IXICO formed a technology partnership. Neuropacs' AIDP algorithm will be added to IXICO's IXI platform, which manages imaging for clinical trials. IXICO's Parkinson's clients can then use it as an imaging biomarker. The FDA granted AIDP De Novo classification earlier in 2026 as a diagnostic aid for parkinsonian syndromes.\n\n## Why it matters\nParkinson's disease is often confused with progressive supranuclear palsy (PSP) and the parkinsonian type of multiple system atrophy (MSA-P), especially early. Misdiagnosed patients in a trial can dilute a drug's apparent effect. An authorized AI device used for trial enrichment is an example of a medical device supporting drug development, where device and drug regulation meet.\n\n## How it works\n- The patient has a single, non-invasive diffusion MRI scan with no radiotracers.\n- It runs on standard 3 Tesla scanners from GE, Philips or Siemens.\n- A free-water imaging model measures how water moves in brain tissue, which changes with neurodegeneration.\n- A machine learning classifier turns these measures into a report that helps separate Parkinson's from PSP and MSA-P.\n- It is a prescription device, so a clinician interprets the result.\n\n## Caveats\n- The article gives no accuracy, sensitivity or specificity figures, and no validation study details.\n- The exact De Novo date is not given.\n- Performance in trial populations, which may differ from the authorization population, still needs checking.\n- Statements from company leaders are promotional.\n\n## Key terms\n- **De Novo:** FDA pathway for new, low-to-moderate-risk devices with no existing equivalent.\n- **Diffusion MRI:** MRI that tracks how water molecules move, revealing tissue microstructure.\n- **PSP / MSA-P:** rare neurodegenerative diseases that can look like Parkinson's.\n- **Imaging biomarker:** an image measurement that reflects a disease process.\n- **Trial enrichment:** selecting participants most likely to have the target disease.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Former FDA chief Robert Califf argues autonomous clinical AI should be regulated as a product, not as a doctor",
+     "url": "https://fortune.com/2026/12/17/ai-doctor-fallacy-medical-boards-fda-califf-vakili",
+     "source": "Fortune (opinion)",
+     "date": "2026-12-17",
+     "tldr": "Califf and UpDoc CEO Sharif Vakili push back on state medical boards' draft plan to treat AI that acts without clinician review as practicing medicine.",
+     "summary_md": "## What happened\nRobert Califf, a former FDA commissioner, and Sharif Vakili, CEO of UpDoc and a Stanford clinical assistant professor, wrote an opinion piece in Fortune. They respond to draft recommendations from the Federation of State Medical Boards (FSMB). That draft would treat AI that acts on a patient without clinician review as the practice of medicine.\n\n## Why it matters\nWho oversees autonomous clinical AI decides which rules apply. If it is \"practicing medicine,\" state boards that license doctors would be involved. If it is a product, the FDA's device framework applies: intended use, evidence of safety and effectiveness, and post-market monitoring. Device makers building more autonomous software need to know which path they face.\n\n## Key details\n- The authors agree with parts of the FSMB draft: no licensing of AI, independent evidence before autonomous action, and accountability for companies that build and deploy tools.\n- They reject its premise, saying performing a clinical task is not the same as taking on a clinician's role and duty.\n- They propose clear lanes: companies answer for products, health systems for how they deploy them, the FDA for device safety and effectiveness, and medical boards for clinicians.\n- They suggest FDA-style questions: what is the tool meant to do, can it do so safely, and how will failures be found and handled?\n- The FSMB is taking comments until February and plans to vote in April.\n\n## Caveats\n- This is opinion, not policy.\n- Califf advises UpDoc and Atman Health, both participants in an ARPA-H program on clinical AI, which is a disclosed interest.\n- Much autonomous clinical AI may fall outside FDA device oversight, so \"regulate it as a product\" may leave gaps.\n\n## Key terms\n- **Autonomous clinical AI:** software that makes or carries out care decisions without a clinician checking each one.\n- **FSMB:** the national group of US state medical licensing boards.\n- **Intended use:** the purpose a maker claims for a device, which drives FDA review.\n- **Post-market surveillance:** monitoring a device's real-world performance after it is sold.",
+     "image": null
+    }
+   ]
+  }
+ ]
+}
