@@ -1,0 +1,293 @@
+{
+ "date": "2026-12-31",
+ "generated": "2026-12-31T07:29:23+00:00",
+ "ai_news": [
+  {
+   "id": "agents",
+   "name": "AI Agents",
+   "items": [
+    {
+     "kind": "news",
+     "title": "Seoul district offices start hanging up on AI assistants that phone on residents' behalf",
+     "url": "https://www.khan.co.kr/en/article/202612271505007",
+     "source": "The Kyunghyang Shinmun",
+     "date": "2026-12-27",
+     "tldr": "Several Seoul district offices and the city's 120 call centre now end calls once they learn the caller is an AI agent, and the national interior ministry is drafting interim rules.",
+     "summary_md": "Consumer AI assistants that can place phone calls are now ringing Korean public offices to ask about benefits for their users. Jungnang District ends such calls as soon as it confirms the caller is an AI and asks the resident to call in person; Dongdaemun uses a three-step script from December 28 that exempts people who rely on assistive communication tools and bars sharing personal data with the bot. Seoul's 120 Dasan call centre has refused AI calls since December 8. The Ministry of the Interior and Safety says interim national guidelines are due by the end of December, with possible law changes next year.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Zomato's parent built an AI agent, Aspida, to do routine app testing",
+     "url": "https://openthemagazine.com/business/ai-is-testing-zomatos-app-what-happens-to-indias-software-testers",
+     "source": "Open Magazine",
+     "date": "2026-12-27",
+     "tldr": "Eternal says its testing agent cut engineer time on 15 rounds of basic checks by 70%, with a second AI model acting as a supervisor.",
+     "summary_md": "Eternal, which runs Zomato, Blinkit and District, described Aspida in a December 24 engineering post. The agent clicks through the apps like a tester and records what it sees; a second model reviews its screenshots and can send it back to look again, but cannot touch the app itself. Across 45 runs it captured 2,227 screenshots with just one duplicate. Eternal warns the 70% time saving applied to basic check rounds, not to a whole software release.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Exploited flaw in ByteDance's UI-TARS desktop agent lets anyone on the network run commands",
+     "url": "https://www.unite.ai/pluto-security-details-exploited-command-execution-flaw-in-ui-tars/",
+     "source": "Unite.AI",
+     "date": "2026-12-28",
+     "tldr": "UI-TARS-desktop's tool servers listen on every network interface without a password, so attackers can run shell commands on the machine; the npm package was never patched.",
+     "summary_md": "Pluto Security found that the MCP tool servers (MCP is a standard way for agents to call tools) shipped with ByteDance's UI-TARS-desktop agent bind to all network interfaces in HTTP mode and ask for no authentication. The bug, CVE-2026-81735, carries the maximum CVSS 4.0 score of 10 and is listed as exploited in the wild. ByteDance fixed the source code in July but never published a fixed npm release, and archived the repository in November. A second DNS-rebinding issue remains unpatched, so Pluto advises running the servers over stdio and treating any previously exposed machine as compromised.",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "models",
+   "name": "New Models",
+   "items": [
+    {
+     "kind": "news",
+     "title": "Alibaba's Qwen-Image-3.5 is built for long chains of image edits",
+     "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+     "source": "The Decoder",
+     "date": "2026-12-30",
+     "tldr": "Alibaba says its new hosted image model keeps untouched parts of a picture intact through more than 100 successive edits, at lower API prices than its predecessor.",
+     "summary_md": "Qwen-Image-3.5 accepts up to 10 reference images, outputs images with transparent backgrounds directly, and renders text in dozens of languages. Reported international API prices are about $0.012 per 1K image and $0.024 per 2K image, which Alibaba frames as up to 60% cheaper than Qwen-Image-3.0. It is available only through Alibaba's cloud APIs; no weights were released and the performance claims have not been independently tested.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Alibaba releases Qwen-Audio-4 voice models, partly trained on its own chips",
+     "url": "https://www.businessupturn.com/technology/alibaba-releases-qwen-audio-4-voice-models-and-runs-part-of-the-training-on-its-own-chips/",
+     "source": "Business Upturn",
+     "date": "2026-12-30",
+     "tldr": "Three new speech models cover live two-way conversation, text-to-speech in 138 languages and speech recognition in 153 languages; live calls start at about 2.7 US cents a minute.",
+     "summary_md": "The family has a full-duplex Live model (it can listen and talk at the same time), a TTS model and an ASR model. Alibaba says the Live model beat GPT-Live-1.2 on five of six measures and that average recognition errors across 16 major languages fell 42.2% versus the last generation; all figures are company-reported. Part of the post-training ran on T-Head's Zhenwu 810 chip, a sign that Chinese labs are shifting some work off Nvidia hardware.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "DeepSeek's open-weight V4.1 Flash tops a hacking benchmark that 13 frontier models refused to attempt",
+     "url": "https://thenextweb.com/news/deepseek-hacking-benchmark-cyberwarbench-23-cents",
+     "source": "The Next Web",
+     "date": "2026-12-22",
+     "tldr": "On Thoughtful Lab's CyberWarBench, DeepSeek V4.1 Flash 1214 scored highest as an attacker, breaking into one test network for 23 cents of compute.",
+     "summary_md": "DeepSeek averaged 33.43 out of 100 as an attacker, ahead of Alibaba's Qwen4 Max at 28.22. Thirteen frontier models, including OpenAI and Anthropic ones, refused the attack tasks, so the ranking only covers models willing to try. The test networks were small (under 15 Linux machines, no Windows), the lab sells cyber-defence AI, and the results have not been independently checked.",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "fun",
+   "name": "Fun AI News",
+   "items": [
+    {
+     "kind": "news",
+     "title": "An anonymous GitHub post claims an AI-assisted proof of part of the Langlands program",
+     "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+     "source": "The Decoder",
+     "date": "2026-12-29",
+     "tldr": "Someone posted roughly 18 million lines of machine-checkable code claiming a big piece of mathematics' 'grand unified theory', and an MIT mathematician has found no errors so far.",
+     "summary_md": "The Langlands program links questions about whole numbers to patterns of symmetry in geometry. The anonymous repository, close to 100 GB, claims those links hold far more broadly than previously proven. MIT's Andrew Sutherland is checking it with AI help and had found nothing wrong when the story ran. Who wrote it, and with which AI, is still unconfirmed.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Nintendo patent application describes tiny AI models that shrink game files without losing data",
+     "url": "https://www.pcguide.com/news/nintendos-new-patent-reveals-how-ai-could-help-reduce-game-file-sizes/",
+     "source": "PC Guide",
+     "date": "2026-12-24",
+     "tldr": "Instead of one big compressor, Nintendo's idea trains a small neural network for each part of a file to predict the next bytes, then rebuilds the file exactly.",
+     "summary_md": "The application is titled \"Lossless Neural Compression With Hardware-Efficient Separable Tensor Transform Networks.\" Better predictions mean fewer bits to store, and the method is meant to run on low-power hardware. Nintendo has not said it will use it on Switch 2, so smaller downloads and faster loading remain speculation for now.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "She asked her AI assistant for five bananas and got five bunches",
+     "url": "https://artificiallyintimidating.com/p/ai-brief-december-30-2026",
+     "source": "AI Brief (Artificially Intimidating)",
+     "date": "2026-12-30",
+     "tldr": "A roundup of Los Angeles Times reporting on parents who hand meal plans, carpools and teacher emails to AI agents, with some very human mix-ups.",
+     "summary_md": "One mom lets Claude plan meals and fill an Instacart cart after she approves it; her request for five bananas became five bunches. Another parent's assistant emailed a teacher and signed her name, so it now has to ask first. A third bot booked a soccer game for a son who doesn't play soccer.",
+     "image": null
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "cardiac",
+   "name": "AI in Cardiac Surgery, Robotics & AI Models",
+   "color": "#e11d48",
+   "items": [
+    {
+     "kind": "news",
+     "title": "Oxford-led AI spots artery inflammation on routine calcium-score CT and predicts heart attacks years ahead",
+     "url": "https://www.euronews.com/2026/12/30/oxford-researchers-ai-tool-heart-attack-risk",
+     "source": "Euronews",
+     "date": "2026-12-30",
+     "tldr": "In 19,110 patients followed for a median 6.7 years, an AI reading of the fat around coronary arteries on non-contrast CT flagged risk that calcium scores missed.",
+     "summary_md": "## What happened\nAn international team led by the University of Oxford, spanning 27 institutions in the UK, Europe, the US and Australia, reported an AI model in *JAMA Cardiology* (November 2026). Euronews covered it on December 30. The model reads the fat that surrounds the coronary arteries for signs of inflammation. It does this on ordinary non-contrast CT scans, the low-dose scans already used to measure coronary calcium.\n\n## Why it matters\nCalcium scoring only sees hardened plaque. Soft, inflamed plaque can cause heart attacks before calcium shows up. In this cohort of 19,110 patients scanned between 2010 and 2021, there were 536 cardiovascular deaths and 1,727 major cardiovascular events. More than half of those events happened in people with little or no coronary calcium. A tool that adds inflammation risk to a scan people already get, with no dye, no extra scan and no extra radiation, could reclassify many patients now labelled low risk.\n\n## How it works\nThe approach builds on the group's earlier CaRi-Heart method, which measures inflammation-related changes in perivascular fat (fat right next to the artery wall) on contrast-enhanced CT angiography. Inflamed arteries change the nearby fat, and the AI looks for those signs. The new model reads them on non-contrast images instead, so it can run on calcium-score scans already taken. The news report does not describe the network design; the study linked the model's output to later deaths and events.\n\n## Caveats\nThis summary comes from a news report, not the full paper, so hazard ratios and calibration details are not given here. The authors say more research is needed before the tool is used to screen people without symptoms. The article does not say the model is cleared for clinical use. NICE recommended the existing contrast-based CaRi-Heart for NHS use in England on December 2. Code and data sharing are not mentioned.\n\n## Key terms\n- **Non-contrast CT**: a CT scan done without iodine dye, often used for calcium scoring.\n- **Coronary artery calcium (CAC) score**: a number that sums visible calcium in the heart arteries.\n- **Perivascular fat**: the fat tissue that wraps around an artery and reacts to inflammation inside it.\n- **Major cardiovascular event**: a composite outcome such as heart attack, heart failure or cardiovascular death.\n- **CaRi-Heart**: Oxford's earlier inflammation-risk tool that needs contrast CT angiography.",
+     "image": null
+    },
+    {
+     "kind": "paper",
+     "title": "AI-derived FFR from routine coronary angiograms matched pressure-wire results in a Bulgarian real-world study",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13876685",
+     "source": "European Heart Journal – Digital Health (Suppl.)",
+     "date": "2026-12-16",
+     "tldr": "In 56 intermediate narrowings, AI-calculated FFR from standard angiogram views agreed with invasive FFR with 92% accuracy and an AUC of 0.91.",
+     "summary_md": "## What happened\nCardiologists at University Hospital Alexandrovska in Sofia published a conference abstract testing an AI tool that estimates fractional flow reserve (FFR) from routine angiogram images. They looked back at consecutive patients who had both angiography and an invasive pressure-wire FFR between January 2025 and April 2026: 52 patients with 56 intermediate lesions.\n\n## Why it matters\nMany narrowings in heart arteries look \"in-between\" on an angiogram. Guidelines recommend measuring FFR to decide whether to stent, but pressure wires add time, cost and some risk, so they are often skipped. An AI estimate from images already taken could make physiology-guided decisions routine. Here, mean FFR was 0.84 by wire and 0.83 by AI, with no significant difference. For detecting ischaemia (FFR of 0.80 or less), sensitivity was 89%, specificity 94%, positive predictive value 85% and negative predictive value 96%. In the tricky 0.75–0.85 grey zone, sensitivity stayed at 88% and specificity at 92%.\n\n## How it works\nThe AI analysed standard angiographic projections offline, after the procedure, with no extra catheter work. It reconstructs the vessel and estimates the pressure drop across the narrowing. Results were compared against the wire measurement, and patients were followed for 6 months and 1 year.\n\n## Caveats\nThis is a short abstract from one centre, with a small, retrospective sample. The algorithm is not described in detail and no correlation coefficient is reported. Only four patients were readmitted during follow-up, so the study says little about outcomes. Offline analysis is not the same as a live decision in the cath lab.\n\n## Key terms\n- **Fractional flow reserve (FFR)**: the ratio of pressure after a narrowing to pressure before it; 0.80 or less usually means the narrowing limits blood flow.\n- **Intermediate stenosis**: a narrowing that looks moderate, often 40–70%, where the need for a stent is unclear.\n- **Pressure wire**: a thin wire threaded into the artery to measure FFR directly.\n- **AUC**: a 0–1 score of how well a test separates positives from negatives; 0.5 is chance.\n- **Negative predictive value**: the share of negative results that are truly negative.",
+     "image": null,
+     "authors": [
+      "K Dyankov",
+      "V Dimitrova",
+      "K Karamfiloff"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Review: machine learning and LLMs for cardiac surgery risk scores beat EuroSCORE II only modestly, and calibration is the weak spot",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13898916",
+     "source": "Current Opinion in Anaesthesiology",
+     "date": "2026-12-21",
+     "tldr": "ML models edge out STS and EuroSCORE II on discrimination, but are often miscalibrated and rarely externally tested; LLMs work best as a checked helper that calls validated calculators.",
+     "summary_md": "## What happened\nSeung Hyun Kim, Shlok Panchal and Louise Y. Sun reviewed recent work on AI for predicting risk before and after heart surgery. They compared machine learning (ML) and large language models (LLMs) with the standard STS risk calculator and EuroSCORE II.\n\n## Why it matters\nRisk scores guide consent, the choice between surgery and catheter procedures, and quality benchmarking. The review finds that AI gains are real but small. One meta-analysis of 39 studies put ML at an AUROC of 0.88 versus 0.81 for logistic regression. A UK registry of more than 220,000 patients found boosted-tree models at 0.834 versus 0.818 for EuroSCORE II. An XGBoost model on STS variables moved the c-statistic from 0.795 to 0.808. Larger jumps came from models that update with data from during and after surgery: one raised 30-day mortality AUROC from 0.70 to 0.82.\n\n## How it works\nMost models are gradient-boosted trees or neural networks trained on registry variables. LLMs were used differently: pulling registry fields out of operative notes (a fine-tuned model reached an F1 of 0.842), estimating mortality from free text, or matching Heart Team decisions. GPT-4 agreed with Heart Teams about 77% of the time in one study, and guided prompting reached 94% in another. Pooled concordance was 0.73.\n\n## Caveats\nThis is a narrative review, not a formal meta-analysis. Many included models were poorly calibrated, meaning their predicted percentages did not match real outcome rates. Performance often fell over time and across hospitals. No included LLM study reported calibration. LLMs are sensitive to prompt wording and can hallucinate. The authors recommend judging models by calibration, transportability and net benefit, and using LLMs to call validated calculators rather than make up risk numbers.\n\n## Key terms\n- **EuroSCORE II / STS score**: widely used calculators of a patient's chance of dying after heart surgery.\n- **AUROC / c-statistic**: how well a model ranks patients who have the outcome above those who do not (0.5 is chance, 1 is perfect).\n- **Calibration**: whether predicted risks match observed rates, e.g., 10% predicted means about 10 in 100 die.\n- **Transportability**: whether a model keeps working at new hospitals or in new years.\n- **Heart Team**: surgeons, cardiologists and others who jointly choose a patient's treatment.",
+     "image": null,
+     "authors": [
+      "Seung Hyun Kim",
+      "Shlok Panchal",
+      "Louise Y. Sun"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "health-mgmt",
+   "name": "AI in Healthcare Management",
+   "color": "#0ea5e9",
+   "items": [
+    {
+     "kind": "news",
+     "title": "Orlando Health restores Epic in phases after an attack driven by an autonomous AI hacking tool",
+     "url": "https://www.healthcareitnews.com/news/orlando-health-restoring-systems-after-ai-powered-cyberattack",
+     "source": "Healthcare IT News",
+     "date": "2026-12-28",
+     "tldr": "The Florida-based system shut down its systems on December 20 after attackers used Artex, an open-source autonomous penetration-testing tool, and is still rebuilding scheduling and billing.",
+     "summary_md": "## What happened\nOrlando Health, which runs hospitals in Florida, Alabama and Puerto Rico, took its operational systems offline on December 20 to stop an intrusion. On December 24 it confirmed the attackers used Artex, an open-source tool that uses AI agents to carry out penetration testing on its own. Its Epic electronic health record went down, some appointments were cancelled and some surgeries postponed.\n\n## Why it matters\nThis is one of the first large US hospital outages publicly tied to an autonomous AI attack tool. An FBI alert last month said criminals have used Artex since at least August 2026 across sectors including healthcare, and that it can go from first foothold to privileged access in under three hours. That compresses the time a hospital security team has to notice and respond. For operations leaders, it shows how one intrusion cascades into scheduling, surgery, billing and pharmacy refills.\n\n## Key details\n- As of December 28, patient census data had been reloaded into Epic. Census reconciliation was finished at five hospitals and under way at six more.\n- Patients can see some records in MyChart, but scheduling, bill payment and refill requests are still unavailable.\n- Outside consultants must confirm the network is clean before the next restoration phase.\n- Orlando Health believes the incident is contained. It has not said whether patient data was accessed or taken.\n- It warned patients and staff about holiday phishing and said IT will never text staff to reset passwords.\n\n## Caveats\nDetails come from the health system's own updates as relayed by the outlet. How the attackers got in, and whether data was stolen, is still unknown. \"AI-powered\" describes the tool; it does not mean the defence failed because of AI.\n\n## Key terms\n- **Penetration testing**: simulated attacks used to find security holes; here the same tooling was used for real attacks.\n- **Autonomous agent**: AI software that plans and takes multi-step actions without a person directing each step.\n- **Census reconciliation**: matching the EHR's list of admitted patients and beds to reality after downtime.\n- **Privileged access**: administrator-level control over systems.\n- **Phishing**: fake messages that trick people into giving up passwords or data.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Vizient Southern States offers members Swift's SMS-based AI nurse-scheduling copilot",
+     "url": "https://www.einpresswire.com/article/964345956",
+     "source": "EIN Presswire (company release)",
+     "date": "2026-12-23",
+     "tldr": "From January 1, 2027, hospitals in the Vizient Southern States collaborative can license an agentic scheduling assistant that staff use by text message, at preferred rates.",
+     "summary_md": "## What happened\nVizient Southern States (VSS), a member collaborative of healthcare organizations, announced a partnership with Swift Workforce AI. Starting January 1, 2027, VSS members get access to Swift's AI Scheduling Copilot at preferred prices. Contract length, pricing and the number of members were not disclosed.\n\n## Why it matters\nNurse scheduling eats managers' time and drives burnout and turnover. Group purchasing deals like this are how AI tools spread from one early-adopter system to many hospitals at once, often without each hospital running its own evaluation. Swift, formerly vFlok, earlier rolled the tool out at Wellstar Health System.\n\n## Key details\n- Staff and managers interact through plain-language SMS rather than a separate app.\n- The copilot connects to existing scheduling software, automates checks and approvals, and writes changes back to the official schedule.\n- The release says people keep final decisions.\n- Swift claims more than 10,000 users, about a 90% average cut in managers' scheduling burden, more than 30% more schedule flexibility for frontline staff, and a 4x return on investment.\n\n## Caveats\nAll performance numbers are Swift's own customer data and have not been independently checked. The release has no outcome study, no detail on how \"burden\" was measured, and no information on safeguards such as labour-rule checks or bias in shift offers. Hospitals should ask for data from sites like their own.\n\n## Key terms\n- **Agentic AI**: software that can take actions, like approving a shift swap, not just answer questions.\n- **Schedule of record**: the official schedule in the hospital's staffing system.\n- **Group purchasing organization / collaborative**: a body that negotiates prices on behalf of many hospitals.\n- **Copilot**: an assistant that drafts or performs tasks while a human supervises.\n- **ROI (return on investment)**: money saved or earned for each dollar spent.",
+     "image": null
+    },
+    {
+     "kind": "paper",
+     "title": "Montreal model predicts hospital admission at ED triage with AUC 0.86, but works worse for older patients",
+     "url": "https://medinform.jmir.org/2026/1/e98273",
+     "source": "JMIR Medical Informatics",
+     "date": "2026-11-10",
+     "tldr": "Using 526,145 adult ED visits at two McGill hospitals, an XGBoost model flagged likely admissions at triage and explained each prediction with SHAP.",
+     "summary_md": "## What happened\nKalash Dave, Antony Robert, W. Alton Russell and David L. Buckeridge trained models to predict, at triage, whether an emergency department (ED) patient will be admitted. They used 526,145 adult visits from 2015 to 2022 at the Montreal General and Royal Victoria hospitals. About 17.4% of visits ended in admission.\n\n## Why it matters\nIf bed managers know early which ED patients will need a bed, they can start the admission paperwork and free beds sooner. That cuts boarding, the time admitted patients wait in the ED. The study is from a publicly funded Canadian system, so it speaks directly to Canadian hospital operations.\n\n## How it works\nThe team compared logistic regression, decision trees, random forests, neural networks and three boosted-tree methods. XGBoost did best, with an AUC of 0.861 versus 0.839 for logistic regression. At a 0.5 cut-off it caught 67% of admissions, correctly ruled out 86% of non-admissions, and half of its alerts were true admissions. The authors suggest a higher cut-off (0.70–0.75) if staff want fewer false alarms, at the cost of missing more admissions. SHAP values showed age, triage acuity score (CTAS), how the patient arrived (for example, by ambulance) and number of past hospital stays mattered most.\n\n## Caveats\nThe data are retrospective and from two urban hospitals in one network. Only structured data were used, not nurses' notes. Accuracy and calibration were weaker for patients 65 and older, the group that fills most beds. The model tended to overestimate risk at the high end. It has not been tested live in the ED workflow.\n\n## Key terms\n- **Triage**: the first quick assessment that sets how urgently an ED patient is seen.\n- **CTAS**: the Canadian Triage and Acuity Scale, a 1–5 urgency rating.\n- **XGBoost**: a fast, accurate machine learning method that combines many small decision trees.\n- **SHAP**: a method that shows how much each input pushed a single prediction up or down.\n- **Boarding**: when an admitted patient waits in the ED because no ward bed is ready.",
+     "image": null,
+     "authors": [
+      "Kalash Dave",
+      "Antony Robert",
+      "W Alton Russell",
+      "David L Buckeridge"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pharma-reg",
+   "name": "Pharmaceutical Regulation",
+   "color": "#8b5cf6",
+   "items": [
+    {
+     "kind": "guidance",
+     "title": "FDA's draft guidance on AI credibility for drug submissions is still the US rulebook to follow",
+     "url": "https://www.fda.gov/media/184830/download",
+     "source": "U.S. Food and Drug Administration",
+     "date": "2025-01-07",
+     "tldr": "FDA's draft asks sponsors to define an AI model's context of use, rate its risk by influence and consequence, and prove credibility in seven steps; nearly two years on, it remains a draft.",
+     "summary_md": "## What happened\nIn January 2025 FDA issued draft guidance titled \"Considerations for the Use of Artificial Intelligence to Support Regulatory Decision-Making for Drug and Biological Products.\" As of the latest public checks in late 2026, it has not been finalized, and FDA has not committed to a date. It is still the main US reference for sponsors using AI to generate evidence about a drug's safety, effectiveness or quality.\n\n## Why it matters\nYear-end is when teams plan 2027 submissions. Any AI model whose output feeds a regulatory decision, from trial data to pharmacovigilance to manufacturing checks, will be judged against this framework. It also sits alongside the January 2026 FDA–EMA joint principles for good AI practice and the ICH M15 guideline that FDA finalized in June 2026.\n\n## Key details\n- **Scope**: nonclinical, clinical, post-marketing and manufacturing uses. Drug discovery and back-office efficiency tools are out of scope.\n- **Seven steps**: define the question; define the context of use (the model's exact role); assess model risk; plan the credibility assessment; carry it out; document results and deviations; decide whether the model is adequate.\n- **Model risk** combines *model influence* (how much the decision rests on the AI) and *decision consequence* (how bad a wrong decision would be).\n- **Examples**: an AI that decides which trial participants can skip 24-hour monitoring is high risk; an AI that checks vial fill volume, backed up by release testing, is medium risk.\n- **Lifecycle**: sponsors should monitor for drift and route manufacturing model changes through change control.\n- FDA strongly encourages early meetings through existing programs.\n\n## Caveats\nDraft guidance is nonbinding and may change, especially on generative and vendor-supplied models. The docket had about 123 comments by September 2026.\n\n## Key terms\n- **Context of use (COU)**: a precise statement of what the model does and how its output is used.\n- **Credibility**: trust in a model's output for a given COU, earned through evidence.\n- **Model drift**: performance changes as real-world data shift.\n- **Draft guidance**: FDA's current thinking, published for comment and not yet final.\n- **ICH M15**: an international guideline on model-informed drug development.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "PharmTech's 2026 regulatory year in review: joint FDA–EMA AI principles, Annex 22 and FDA's Elsa 4.0",
+     "url": "https://www.pharmtech.com/view/regulatory-roundup-december-2026-the-year-in-review",
+     "source": "PharmTech",
+     "date": "2026-12-30",
+     "tldr": "A recap of how drug regulators handled AI in 2026, from ten shared FDA–EMA principles to EU GMP Annex 22 comments and FDA's own AI platform.",
+     "summary_md": "## What happened\nPharmTech's December roundup (by Susan Haigney) pulled together the year's main regulatory moves on AI in medicines. It is a useful one-page map for planning 2027 compliance work.\n\n## Why it matters\nRegulators spent 2026 moving from talking about AI to writing rules and using AI themselves. For sponsors, that means questions about AI will come from both sides of the review table. Knowing which documents are final, which are drafts and which are only principles helps teams decide where to invest validation effort.\n\n## Key details\n- **January**: FDA and EMA published 10 joint guiding principles for good AI practice across the medicine lifecycle. They are meant to anchor future AI-specific guidance in both regions.\n- **February**: the HMA–EMA focus group described planned guidance on AI in clinical development and pharmacovigilance. It also discussed revising draft GMP Annex 22 on AI in manufacturing, which drew about 1,300 public comments. Regulators hoped to finalize it by year-end; the roundup does not confirm that happened. They also warned that very detailed AI rules may not be workable.\n- **May**: FDA launched Elsa 4.0, its internal AI assistant, and merged more than 40 application and submission data systems into one platform called HALO. New features include custom agents, document generation, data analysis and OCR. FDA said Elsa does not train on industry-submitted data.\n- **December 3**: HMA and EMA released a report on building trustworthy AI on strong data foundations.\n\n## Caveats\nThis is a trade-press summary. Final legal text, effective dates and the status of Annex 22 should be checked against the agencies' own documents.\n\n## Key terms\n- **HMA**: Heads of Medicines Agencies, the network of EU national regulators.\n- **GMP Annex 22**: a proposed EU rule on how AI may be used in drug manufacturing quality systems.\n- **Pharmacovigilance**: monitoring medicines for side effects after approval.\n- **Elsa**: FDA's in-house generative AI assistant for reviewers.\n- **OCR**: optical character recognition, turning images of text into machine-readable text.",
+     "image": null
+    },
+    {
+     "kind": "paper",
+     "title": "Small medical LLMs agree with experts on adverse-event causality only about two-thirds of the time",
+     "url": "https://link.springer.com/article/10.1007/s11095-026-04121-4",
+     "source": "Pharmaceutical Research",
+     "date": null,
+     "tldr": "Testing three small open models on 150 FAERS and VAERS reports, the best set-up matched expert Naranjo classifications in 63% of cases and did far worse with WHO-UMC.",
+     "summary_md": "## What happened\nHeckmann, Papoutsi, Barbieri and colleagues tested whether small, open biomedical LLMs can judge causality in individual case safety reports (ICSRs). They used 150 reports: 140 from FDA's FAERS database across six drug classes and 10 myocarditis or pericarditis reports after COVID-19 vaccination from VAERS. Two human experts set the reference answers and agreed on every case.\n\n## Why it matters\nCausality assessment, deciding how likely a drug caused a reported event, is slow expert work. Pharmacovigilance teams and regulators are eager to automate it. This study gives a sober baseline for small models that a company could run on its own servers.\n\n## How it works\nThe team tried TinyLlama 1.1B, Medicine LLaMA-3 8B and MedLLaMA v20. Each was prompted either with chain-of-thought (reason step by step) or decomposition (answer each sub-question separately). Models applied two standard scales: the Naranjo questionnaire and the WHO-UMC system. The best combination, Medicine LLaMA-3 8B with Naranjo and chain-of-thought, agreed with experts on 63.3% of final categories (Gwet's AC1 0.644). It matched the exact Naranjo score in only 36 of 150 cases. With WHO-UMC, agreement fell to about 23–25%.\n\n## Caveats\nModels were used off the shelf with default settings. They had no access to current product labels, which hurt judgments about whether an event was already known. Recall was low, and errors included echoing the prompt and drifting from instructions. The VAERS subset was only 10 cases. FAERS and VAERS reports are often incomplete. Larger or retrieval-augmented models might do better.\n\n## Key terms\n- **ICSR**: a single report of a suspected side effect in one patient.\n- **FAERS / VAERS**: FDA's adverse event reporting systems for drugs and for vaccines.\n- **Naranjo scale**: a 10-question score that rates how likely a drug caused an event.\n- **WHO-UMC system**: WHO's category-based causality scale (certain, probable, possible, and so on).\n- **Gwet's AC1**: an agreement statistic that corrects for chance, robust when categories are unbalanced.",
+     "image": null,
+     "authors": [
+      "N.S. Heckmann",
+      "D.G. Papoutsi",
+      "M.A. Barbieri"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "devices",
+   "name": "Medical Devices",
+   "color": "#10b981",
+   "items": [
+    {
+     "kind": "paper",
+     "title": "Of 1,357 FDA-cleared AI devices, only 3 were tested on patient outcomes",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13489462/",
+     "source": "PLOS Digital Health",
+     "date": "2026-08-19",
+     "tldr": "An evidence census found 2.5% of cleared AI devices linked to a registered prospective trial and 0.2% studied on outcomes like death or readmission.",
+     "summary_md": "## What happened\nRawan Abulibdeh, Leo Anthony Celi and colleagues mapped the published evidence behind every AI/ML device FDA had cleared up to December 5, 2025. They used FDA's database and the ACR AI Central catalogue, then searched ClinicalTrials.gov and PubMed for linked studies.\n\n## Why it matters\nClearance tells you a device is safe and performs as claimed for its labelled use. It does not show that patients do better. Of 1,357 devices, 34 (2.5%) were linked to registered prospective trials. Only 12 (0.9%) had posted trial results, 12 had peer-reviewed publications, and just 3 (0.2%) measured patient-centred outcomes such as mortality, morbidity or readmissions. Hospitals buying AI and regulators in other countries that rely on FDA decisions should keep that gap in mind.\n\n## How it works\nThis was an evidence-mapping exercise, not a meta-analysis. For each device, the team looked for registered trials and publications, then sorted them by design and outcome type. Sixty-two percent of studies found were observational, and 32 of the 34 trials were industry-funded. Trial groups were often small and similar, with few subgroup analyses and frequent exclusion of pregnant people, children and non-English speakers. The authors blame structural factors such as the 510(k) predicate pathway and speed incentives, and propose a three-phase evidence framework.\n\n## Caveats\nPublic registries miss private or unregistered studies, so the counts may be low. There is no comparison with non-AI devices. FDA class and pathway were not extracted for every device. Devices cleared after the cutoff are not included, and FDA's newer post-market and PCCP expectations are not assessed.\n\n## Key terms\n- **510(k)**: FDA's clearance route for devices shown to be \"substantially equivalent\" to an existing device.\n- **Predicate device**: the already-cleared device a 510(k) is compared against.\n- **Patient-centred outcome**: a result patients feel, such as survival or avoiding readmission.\n- **Prospective trial**: a study that enrols patients and follows them forward in time.\n- **Evidence mapping**: a structured count of what studies exist, without pooling their results.",
+     "image": null,
+     "authors": [
+      "Rawan Abulibdeh",
+      "Sebastián Andrés Cajas Ordóñez",
+      "Leo Anthony Celi",
+      "Rahul Gorijavolu",
+      "Nura Izath",
+      "Torleif Markussen Lunde"
+     ]
+    },
+    {
+     "kind": "guidance",
+     "title": "Rwanda FDA's revised SaMD guideline sets AI-specific drift and bias checks and a reliance route",
+     "url": "https://rwandafda.gov.rw/monitoring-tool/documents-management/uploads/1/Guidelines/1767694227_Guidelines%20for%20Review%20and%20Approval%20of%20Software%20as%20Medical%20Devices%20(SaMD)_December%202025.pdf",
+     "source": "Rwanda Food and Drugs Authority",
+     "date": "2025-12-11",
+     "tldr": "Rwanda's guideline classifies medical software in four risk classes, asks adaptive AI to report drift and subgroup bias regularly, and offers a faster path for products already approved by trusted regulators.",
+     "summary_md": "## What happened\nRwanda FDA's \"Guidelines for Review and Approval of Software as Medical Devices (SaMD)\" were first issued in June 2025 and revised effective December 11, 2025. They cover standalone medical software, including locked algorithms and adaptive AI/ML models.\n\n## Why it matters\nRwanda hosts the African Medicines Agency, and its rules are a model other African regulators may follow. This is one of the more detailed AI-aware device texts on the continent. For companies, the reliance route can shorten entry for products already cleared elsewhere.\n\n## Key details\n- **Risk classes I–IV**, based on IMDRF guidance: class depends on how serious the condition is and whether the software treats or diagnoses, drives management, or only informs it. Class IV is highest.\n- **Adaptive AI** must describe learning limits and retraining frequency.\n- **Post-market**: drift checks against baseline metrics, quarterly subgroup bias audits, version history with rollback criteria, and stability reports every six months (quarterly for classes III and IV).\n- High-risk systems should be explainable and address AI threats such as data poisoning.\n- **Changes**: major changes need prior approval in the IRIMS portal; moderate ones may need notice; minor ones are logged and reported in periodic safety reports.\n- **Timelines**: incomplete files flagged within 30 working days; new applications processed within nine months; registration lasts five years.\n- **Adverse events**: serious events within 10 calendar days.\n- **Reliance**: an abridged route for WHO-prequalified products or those approved by FDA, EMA, MHRA, Health Canada, PMDA or other IMDRF members, if the version is identical.\n\n## Caveats\nFee amounts were not in the portion reviewed. The document number is still a placeholder. How strictly the bias and drift reporting will be enforced is not yet clear.\n\n## Key terms\n- **SaMD**: software that is itself a medical device, not part of hardware.\n- **IMDRF**: the International Medical Device Regulators Forum, which writes shared frameworks.\n- **Model drift**: performance changes over time as real-world data shift.\n- **Reliance pathway**: a regulator uses another trusted regulator's review to speed its own decision.\n- **Data poisoning**: tampering with training data to make a model misbehave.",
+     "image": null
+    },
+    {
+     "kind": "guidance",
+     "title": "Health Canada tells Class III and IV device applicants to trim submissions and own any AI-written summaries",
+     "url": "https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/application-information/guidance-documents/expectations-information-submitted-class-iii-iv-licence-notice-industry.html",
+     "source": "Health Canada",
+     "date": "2026-07-16",
+     "tldr": "Health Canada says bloated licence applications slow review, and that applicants using AI to draft summaries are responsible for making sure they match the data.",
+     "summary_md": "## What happened\nHealth Canada's Medical Devices Directorate issued a notice to industry on what it expects in Class III and IV medical device licence applications, the two highest-risk classes. It says the volume of material in these applications has risen sharply and that unneeded content slows review.\n\n## Why it matters\nGenerative AI makes it easy to produce long summaries and explanations. This notice puts responsibility for AI-generated submission text squarely on the applicant. For AI device makers and for anyone using AI to write regulatory documents, accuracy and traceability now matter as much as completeness.\n\n## Key details\n- Submit only what is needed to support the application. Health Canada may ask for clarification when the relevance of material is unclear.\n- The Medical Devices Regulations require summaries of studies and evidence. These should be clear, concise and accurate, and should point reviewers to what they need.\n- If applicants use AI to generate summaries or explanatory material, they must ensure the content is accurate and consistent with the supporting data.\n- Questions go to the Medical Devices Directorate.\n- The notice sits alongside Health Canada's separate pre-market guidance for machine learning-enabled medical devices.\n\n## Caveats\nThe notice is short. It sets no format limits, no specific AI disclosure requirement, and no figures on review delays. It also does not say how reviewers will check for AI-generated errors. Treat it as a signal of expectations rather than a detailed rule.\n\n## Key terms\n- **Class III / IV device**: in Canada, moderate-high and high-risk devices that need a full licence review.\n- **Notice to industry**: an official communication explaining how a regulator applies existing rules.\n- **Medical Devices Regulations**: the Canadian law that governs device licensing.\n- **Machine learning-enabled medical device (MLMD)**: a device whose function relies on a trained model.\n- **Generative AI**: AI that writes new text, images or other content from prompts.",
+     "image": null
+    }
+   ]
+  }
+ ]
+}
