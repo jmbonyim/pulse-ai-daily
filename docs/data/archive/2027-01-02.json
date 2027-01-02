@@ -1,0 +1,288 @@
+{
+ "date": "2027-01-02",
+ "generated": "2027-01-02T02:25:31-05:00",
+ "ai_news": [
+  {
+   "id": "agents",
+   "name": "AI Agents",
+   "items": [
+    {
+     "kind": "news",
+     "title": "2026 was the year cybercriminals started running AI agents as a workforce, Malwarebytes says",
+     "url": "https://malwarebytes.com/blog/ai/2026/12/2026-the-year-cybercriminals-hired-an-ai-workforce",
+     "source": "Malwarebytes",
+     "date": "2026-12-28",
+     "tldr": "Europe's cyber-emergency team says attackers now let AI agents drive whole attacks, and it expected more over the holidays.",
+     "summary_md": "Malwarebytes' year-end review quotes CERT-EU, the EU institutions' cyber-emergency team. Since October it has handled a growing number of incidents in which AI ran the attack itself, not just helped write phishing emails. The piece names several free 'agentic' attack frameworks, including ARTEX, CyberStrikeAI and PentAGI. ARTEX's original code was taken down in October, but copies still circulate. CERT-EU expected more AI-driven and supply-chain attacks during the holidays, when fewer staff are on duty.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Car dealers meet AI haggling bots that never get tired",
+     "url": "https://pymnts.com/news/artificial-intelligence/2026/car-dealers-learn-ai-agents-drive-hard-bargains",
+     "source": "PYMNTS",
+     "date": "2026-12-30",
+     "tldr": "Buyers are sending AI agents to email and text dozens of dealers at once, and dealers say the bots are hard to wear down.",
+     "summary_md": "Citing a Wall Street Journal report, PYMNTS describes AI agents such as CarEdge's that contact many dealers at once under alias names. They keep pushing until dealers put prices and fees in writing, and they skip the usual in-person tactics. A BMW dealership manager in New Jersey says more bots are contacting his staff. The US dealers' association says buyers want a simpler, more transparent process. The article gives no measured savings figures.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "vLLM-Router schedules a coding agent's whole session, not single requests, and cuts waiting time",
+     "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
+     "source": "vLLM blog",
+     "date": "2026-12-28",
+     "tldr": "Treating each multi-turn agent session as one 'program' cut time to first token by about 5.6 seconds in the team's tests.",
+     "summary_md": "Coding agents send long, mostly repeated prompts with pauses while tools run. Serving each request on its own wastes work and cache memory. The vLLM-Router team now groups an agent's turns under one program ID, keeps them on the same server, and reuses earlier tokenization and cache. In one test with 128 sessions on 16 GPUs, engine queue time fell from 19.6 to 8.5 seconds and time to first token fell by 5.58 seconds. Total throughput barely changed. The results come from single runs of an experimental build, so the team cautions against reading too much into each feature.",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "models",
+   "name": "New Models",
+   "items": [
+    {
+     "kind": "news",
+     "title": "Arcee releases Neo-Flash-Base, a 426-billion-parameter open base model that reuses its middle layers three times",
+     "url": "https://mlq.ai/news/arcee-releases-426b-parameter-neo-flash-open-base-model-trained-in-19-days/",
+     "source": "MLQ.ai",
+     "date": "2027-01-01",
+     "tldr": "A US startup released two large open-weight base models with 512K-token context, meant for fine-tuning rather than chat.",
+     "summary_md": "Arcee's Neo-Flash-Base has 426 billion parameters but uses only about 7 billion per pass, because it is a mixture-of-experts model (only a few 'expert' sub-networks run for each word). Its middle 24 layers run three times with shared weights, a trick Arcee says improves quality for the same size. It was trained on about 18 trillion tokens in roughly 19 days on 2,016 Nvidia GB300 chips. A smaller sibling, Neo-Lite-Base (206 billion parameters), saw 65 trillion tokens. All benchmark claims are Arcee's own, and chat-tuned versions are still to come.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Ant Group's LLaDA 3.0 Air Preview mixes diffusion drafting with normal decoding for 3x faster output",
+     "url": "https://www.orcarouter.ai/blog/llada-3-0-air-preview-release",
+     "source": "OrcaRouter",
+     "date": "2026-12-30",
+     "tldr": "An MIT-licensed 125-billion-parameter vision-language model drafts several words at once, then checks them.",
+     "summary_md": "inclusionAI, part of Ant Group, posted LLaDA 3.0 Air Preview on Hugging Face on December 30. It reads images and text and has a 262K-token context. It uses 'block diffusion' to guess several tokens in parallel, then verifies them with ordinary word-by-word decoding; the team reports a 3.27x speed-up over its own normal decoding. Scores such as 86 on GPQA Diamond are the lab's own and it trails its base model on several tests. There is no hosted API yet, and serving needs an unmerged software fork.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "China Telecom's open Xing4.1-Flash lands mid-table on Artificial Analysis",
+     "url": "https://artificialanalysis.ai/models/xing4-1-flash",
+     "source": "Artificial Analysis",
+     "date": "2026-12-30",
+     "tldr": "A 285-billion-parameter open-weight text model under Apache 2.0 scores 33 on the Intelligence Index, ninth of 22 in its class.",
+     "summary_md": "China Telecom's AI unit released Xing4.1-Flash with open weights on Hugging Face under the permissive Apache 2.0 license. It is a mixture-of-experts model with 17 billion active parameters and a 1-million-token context, and it handles text only. The independent benchmarking site Artificial Analysis gives it 33 on its Intelligence Index, just above the median of 30 for large open models. No public API, price or speed figures are listed yet.",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "fun",
+   "name": "Fun AI News",
+   "items": [
+    {
+     "kind": "news",
+     "title": "Spotify's biggest AI 'artists' lost about two-thirds of their listeners in six months",
+     "url": "https://www.techradar.com/audio/spotify/like-nails-on-a-chalkboard-the-biggest-ai-artists-on-spotify-have-lost-two-thirds-of-their-listeners-in-the-last-6-months",
+     "source": "TechRadar",
+     "date": "2026-12-30",
+     "tldr": "Unofficial figures show 18 top AI music acts fell from 14.3 million to 4.9 million monthly listeners between June and December.",
+     "summary_md": "The numbers come from Soulless Music, a site that campaigns for human-made music, so TechRadar treats them as unofficial. Acts like Breaking Rust and Cain Walker saw steep drops. The most popular AI act, whose hit is an AI cover of a Stromae song, fell less, from 16 million to 12.7 million. The tracker's theory: AI covers of songs people already love hold up better than new songs by invented artists. Part of the drop may just be a quieter Spotify overall.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "'Step Into 2027': the AI New Year video where you torch a giant stone 2026",
+     "url": "https://stupiddope.com/2027/01/step-into-2027-burn-2026-explained/",
+     "source": "Stupid Dope",
+     "date": "2027-01-01",
+     "tldr": "A six-second AI template turns one photo into a clip of you walking away from a burning '2026' as a light-bulb '2027' switches on.",
+     "summary_md": "The trend started with tutorial accounts in late November, and a French version in a red velvet gown became the reference clip. On December 24 its 'Goodbye 2026' family ranked first on one trend chart, with about 844 new videos a day using its sound. The top AI version passed 12 million views that day. The article notes the view counts come from different trackers and are lower bounds.",
+     "image": null
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "cardiac",
+   "name": "AI in Cardiac Surgery, Robotics & AI Models",
+   "color": "#e11d48",
+   "items": [
+    {
+     "kind": "paper",
+     "title": "AI reading routine echo videos spotted blocked coronary arteries better than risk scores across four cohorts",
+     "url": "https://www.alphaxiv.org/abs/10.64898/2026.12.24.26371435",
+     "source": "medRxiv (preprint)",
+     "date": "2026-12-27",
+     "tldr": "A video AI trained on 12,231 patients reached an AUROC of 0.85–0.88 for obstructive coronary disease in 16,459 test patients.",
+     "summary_md": "## What happened\nA multisite team led from Columbia posted a preprint on medRxiv describing \"AI-echo\", a video model that reads every standard echocardiogram clip and estimates whether a patient has obstructive coronary artery disease (CAD). It was trained on 12,231 patients at one site and tested on an internal cohort plus three outside sites, 16,459 patients in total.\n\n## Why it matters\nEcho is cheap, common and radiation-free, but it normally shows coronary blockages only indirectly, through wall-motion problems. If routine echo videos carry a reliable CAD signal, they could help decide who needs CT angiography or a cath lab, and flag disease in people whose echo looks normal.\n\n## How it works\nEach patient had an echo within a year before coronary CT angiography or invasive angiography, which served as the reference. Obstructive CAD meant at least 70% narrowing of a major artery, or 50% of the left main. The AI's area under the ROC curve was 0.85–0.88 across the four test cohorts. A model built from risk factors, ejection fraction and wall motion scored 0.72–0.77, and the PREVENT risk score scored 0.65–0.70. In outpatients with normal pumping and no wall-motion abnormality, the AI still reached 0.83–0.87. Its score also rose steadily from normal arteries to full blockage.\n\n## Caveats\nThis is a preprint and not yet peer reviewed. Patients were selected because they went on to angiography, so they were already suspected of disease; performance in a general echo lab could be lower. The summary does not describe how the model was calibrated or how it behaves across scanner vendors.\n\n## Key terms\n- **Echocardiogram (echo):** ultrasound video of the beating heart.\n- **Obstructive CAD:** coronary narrowing severe enough to limit blood flow.\n- **AUROC:** a 0.5–1.0 score of how well a test ranks sick above healthy patients.\n- **Regional wall motion abnormality:** a heart-wall segment that moves poorly, often from low blood supply.\n- **Preprint:** a paper shared before peer review.",
+     "image": null,
+     "authors": [
+      "Xin Dai",
+      "John I. Jackson",
+      "Jose James",
+      "Adarsha Bhattarai",
+      "Andrei-Valentin Brincus",
+      "Andra Radoi"
+     ],
+     "pdf_url": "https://www.medrxiv.org/content/10.64898/2026.12.24.26371435v1.full.pdf"
+    },
+    {
+     "kind": "paper",
+     "title": "Systematic review: AI that combines ECG and chest X-ray is promising but rests on only five small studies",
+     "url": "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.2027603/full",
+     "source": "Frontiers in Artificial Intelligence",
+     "date": "2026-12-31",
+     "tldr": "Across 54 studies, ECG- and X-ray-based heart AI often reports near-perfect accuracy without outside testing; combining both helps modestly.",
+     "summary_md": "## What happened\nResearchers from Manipal (India) and Turin reviewed 54 studies published from 2015 to 2026 that used AI to assess heart disease from ECG images, chest X-rays (CXR), or both. Thirty-five used ECG, 14 used CXR and only five combined the two.\n\n## Why it matters\nECGs and chest X-rays are the two cheapest, most widely available heart tests. If AI can pull more out of them, it could help triage patients where echo or CT is scarce. The review asks whether the evidence supports that yet.\n\n## How it works\nThe authors followed PRISMA 2020, searched Scopus, Web of Science and IEEE Xplore, and scored each study on five quality criteria. In the multimodal studies, combining ECG and CXR raised AUROC for aortic dissection to 0.882, from 0.837 with ECG alone and 0.806 with CXR alone. For aortic stenosis the combined score was 0.812 versus 0.775 and 0.755. One study found patients flagged high-risk by both tests had 2.37 times the hazard of major cardiac events.\n\n## Caveats\nNearly half the ECG studies reused the same small public dataset, and many reported near-perfect accuracy without external validation, which usually signals overfitting. About a third reported explainability, and none tested whether those explanations helped clinicians. The abstract and results disagree slightly on how many studies fused both signals in one model. Paired ECG–CXR data from the same patients are scarce.\n\n## Key terms\n- **Multimodal AI:** a model that learns from more than one type of data at once.\n- **External validation:** testing a model on data from a different hospital or population.\n- **Overfitting:** when a model memorises its training data and fails on new data.\n- **PRISMA:** a standard checklist for reporting systematic reviews.\n- **Hazard ratio:** how much more often an event happens in one group over time.",
+     "image": null,
+     "authors": [
+      "Rovian Pinto",
+      "Anjan Gudigar",
+      "U. Raghavendra",
+      "Jimcymol James",
+      "Jyothi Samanth",
+      "Mukund A. Prabhu"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Review: where AI in coronary CT angiography stands on stenosis, plaque, fat inflammation and CT-FFR",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13860765",
+     "source": "Journal of Clinical Medicine",
+     "date": "2026-11-30",
+     "tldr": "AI tools for coronary CT now match experts on narrowing and add prognostic value, but proof they improve outcomes is thin.",
+     "summary_md": "## What happened\nTwo Bulgarian cardiologists published a narrative review of how AI is being built into coronary CT angiography (CCTA), the 3D X-ray scan of the heart's arteries. It pulls together evidence on four jobs: grading narrowing, measuring plaque, reading inflammation in the fat around arteries, and estimating blood-flow limitation (CT-FFR).\n\n## Why it matters\nCCTA is becoming a first-line test for chest pain, and reading it well takes time and skill. AI could standardise reads and extract risk information humans cannot see. For anyone building CCTA segmentation or plaque models, the review maps which claims have solid evidence.\n\n## How it works\nIn a 27-hospital study of 527 patients, a deep-learning tool detected at least 50% narrowing with a per-vessel AUC of 0.83 against invasive angiography. AI-measured plaque volume in 2,404 patients predicted death or heart attack better than calcium scoring. In the ORFAN study of 40,091 patients, a risk model combining pericoronary fat attenuation, plaque features and clinical data was linked to cardiac death. For CT-FFR, the PLATFORM trial found lower costs, while FORECAST (1,400 patients) found no cost saving at nine months.\n\n## Caveats\nThis is a narrative, not a systematic, review, so study selection may be uneven. Many cited models lack external validation and depend on scanner and reconstruction settings. The authors stress that prospective evidence that AI-guided care improves hard outcomes is limited.\n\n## Key terms\n- **CCTA:** contrast CT scan that images the coronary arteries.\n- **CT-FFR:** a simulation that estimates how much a narrowing limits blood flow.\n- **Pericoronary adipose tissue (PCAT) attenuation:** a CT marker of inflammation around an artery.\n- **Percent atheroma volume:** the share of the artery wall taken up by plaque.\n- **Narrative review:** an expert summary without a fixed, reproducible search method.",
+     "image": null,
+     "authors": [
+      "Panayot Panayotov",
+      "Niya Mileva"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "health-mgmt",
+   "name": "AI in Healthcare Management",
+   "color": "#0ea5e9",
+   "items": [
+    {
+     "kind": "news",
+     "title": "Healthcare IT News picks its top 10 health-AI stories of 2026",
+     "url": "https://www.healthcareitnews.com/news/top-10-healthcare-ai-stories-2026-fast-moving-all-fronts",
+     "source": "Healthcare IT News",
+     "date": "2026-12-31",
+     "tldr": "Epic's AI charting, scribe time savings, nurse protests and shadow-AI breaches defined hospital AI in 2026.",
+     "summary_md": "## What happened\nHealthcare IT News executive editor Mike Miliard listed the ten health-AI stories that drew the most attention in 2026. They range from product launches to labour protests and security failures.\n\n## Why it matters\nThe list is a quick map of where hospital AI actually moved this year: from pilots to EHR-embedded tools, and from enthusiasm to governance and security worries. It shows what health-system leaders will carry into 2027 planning.\n\n## Key details\n- **Epic AI Charting** became available to EHR customers in February, followed by agentic tools.\n- An April *JAMA* study from Mass General Brigham and UCSF found heavy scribe users cut daily charting by 13–16 minutes.\n- Nurses protested hospital contracts with Palantir over data transparency, automated staffing and surveillance.\n- A Johns Hopkins breach was linked to staff using unsanctioned consumer AI (\"shadow AI\"); over 40% of surveyed healthcare workers said they had seen or suspected patient data going into such tools.\n- Mayo Clinic Platform's John Halamka argued AI-assisted practice may soon be the standard of care.\n- California signed three clinical-AI guardrail bills and vetoed two others.\n- The year closed with a \"vulnpocalypse\" of AI-discovered software flaws being exploited.\n\n## Caveats\nThis is an editorial ranking based on one outlet's coverage and readership, not a systematic survey. Several items are opinion pieces, and the figures come from the underlying stories rather than new analysis.\n\n## Key terms\n- **Ambient AI scribe:** software that listens to a visit and drafts the clinical note.\n- **Shadow AI:** staff using AI tools the organisation has not approved.\n- **Agentic AI:** AI that takes multi-step actions, not just answers questions.\n- **EHR:** electronic health record.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Becker's: the nine Epic launches of 2026, from Agent Factory to real-time prior authorization",
+     "url": "https://www.beckershospitalreview.com/healthcare-information-technology/ehrs/what-did-epic-actually-launch-in-2026/",
+     "source": "Becker's Hospital Review",
+     "date": "2026-12-28",
+     "tldr": "Epic spent 2026 building AI charting, an agent-building platform and outcome-prediction models trained on 172 million patient records.",
+     "summary_md": "## What happened\nBecker's Hospital Review summarised nine products Epic, the dominant US EHR vendor, launched or highlighted in 2026. Most are AI tools or plumbing that lets AI reach into clinical and billing workflows.\n\n## Why it matters\nBecause most large US hospitals run Epic, its roadmap largely sets what AI clinicians and administrators will actually use. Several tools go live in 2027, so health systems need governance and validation plans now.\n\n## Key details\n- **Curiosity models** predict patient outcomes; the latest version was trained on de-identified records from 172 million patients in Epic's Cosmos database, with health-system use starting early 2027.\n- **Agent Factory** lets hospitals build, monitor and evaluate AI agents; 25 health systems joined its second build-a-thon. An ECU Health agent saves 20 staff hours a week.\n- **Agent Factory Connectors** will let outside apps plug into Epic's agents, with developer connectors due from March 2027.\n- **Real-time prior authorization checks** use a payer data interface; Ochsner, Denver Health and Summit Health went first, with UnitedHealthcare and Aetna among payers.\n- **AI Charting** drafts notes and queues orders during visits.\n- Duplicate-order checks prevent more than 21,000 repeat scans a year.\n\n## Caveats\nThe article relies largely on Epic's own announcements and figures. Time savings and accuracy claims (such as one asthma example being right \"more than 8 out of 10 times\") have not been independently evaluated.\n\n## Key terms\n- **Prior authorization:** insurer approval required before certain care.\n- **Cosmos:** Epic's pooled, de-identified dataset from many health systems.\n- **AI agent:** software that carries out multi-step tasks on its own.\n- **De-identified data:** records stripped of details that identify a person.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "2026 in health cybersecurity: AI hacking tools put hospital defences under strain",
+     "url": "https://www.healthcareitnews.com/news/2026-cybersecurity-ai-puts-healthcares-defenses-test",
+     "source": "Healthcare IT News",
+     "date": "2026-12-29",
+     "tldr": "More than 100,000 software flaws were published in 2026, double last year, as autonomous AI attack tools reached health systems.",
+     "summary_md": "## What happened\nHealthcare IT News senior editor Andrea Fox reviewed a year in which AI sped up both finding and exploiting software weaknesses in healthcare. The piece tracks major attacks and the defensive advice experts now give hospitals.\n\n## Why it matters\nHospital operations, from scheduling to the EHR, stop when systems go down. As AI makes attacks cheaper and faster, cybersecurity becomes a core part of health-system AI governance, not a separate IT issue.\n\n## Key details\n- Attackers wiped more than 200,000 devices at Stryker in March, and a May attack on Medtronic exposed data on more than 3.8 million people.\n- The FBI warned about ARTEX, an open-source autonomous penetration-testing tool used by attackers.\n- Epic said it used advanced AI models to find flaws in its own software and warned customers to expect more security fixes than usual.\n- More than 100,000 CVEs (publicly listed software flaws) were published by mid-November, versus 48,244 the year before.\n- South Carolina's AnMed was hit by malware with a 72-hour ransom deadline.\n- Advice includes network segmentation, isolated backups, multi-factor sign-in, red-team drills, governing shadow AI, and cutting off AI agents that drift from security policy.\n\n## Caveats\nThis is a year-in-review, not an investigation; several incidents are reported second-hand and some attributions are preliminary. It does not quantify how many health-sector attacks were truly AI-driven.\n\n## Key terms\n- **CVE:** a publicly catalogued software vulnerability.\n- **Ransomware:** malware that locks data until a payment is made.\n- **Network segmentation:** splitting a network so one breach cannot reach everything.\n- **Red-team exercise:** a simulated attack to test defences.",
+     "image": null
+    }
+   ]
+  },
+  {
+   "id": "pharma-reg",
+   "name": "Pharmaceutical Regulation",
+   "color": "#8b5cf6",
+   "items": [
+    {
+     "kind": "news",
+     "title": "The EU's new pharmaceutical law is in force, and regulatory sandboxes apply from day one",
+     "url": "https://hlc.com/en/publications/eu-pharma-law-package-entered-into-force-what-can-innovators-do-now",
+     "source": "Hogan Lovells",
+     "date": "2026-12-23",
+     "tldr": "The EU's overhauled medicines rules took effect on 23 December 2026, opening supervised 'sandboxes' for novel products immediately.",
+     "summary_md": "## What happened\nRegulation (EU) 2026/2648 and Directive (EU) 2026/2649, the full recast of EU pharmaceutical law, entered into force on 23 December 2026. Lawyers at Hogan Lovells Cadwalader summarised what applies now and what comes later.\n\n## Why it matters\nThe sandbox provisions are the EU's main legal route for testing new kinds of medicines and methods under temporary, tailored rules. They are the likely home for products or processes built with emerging technologies, including AI-heavy development, that do not fit existing requirements.\n\n## Key details\n- Articles 116–119 create regulatory sandboxes: controlled frameworks, supervised by national authorities, that can allow targeted technical adaptations during development, authorisation and launch.\n- The European Commission can set them up case by case, and EMA can recommend them; eligibility details will come in implementing acts.\n- Also immediate: critical-medicines measures and EMA's international cooperation powers.\n- 24 June 2027: shortage and supply-disruption duties start.\n- 24 December 2027: Member States can begin requesting product launches.\n- 24 December 2028: the new law applies in full.\n- The firm advises companies to talk to EMA early about sandbox recommendations.\n\n## Caveats\nThe text does not mention AI directly; \"digitalisation\" and \"emerging technologies\" are the closest terms, so AI's place in sandboxes depends on future implementing acts. This is a law-firm briefing, not official EMA guidance.\n\n## Key terms\n- **Regulatory sandbox:** a supervised space where some rules are temporarily adapted to test something new.\n- **Regulation vs directive:** a regulation applies directly in all EU states; a directive must be written into national law.\n- **Implementing act:** detailed EU rules that put a law into practice.\n- **EMA:** the European Medicines Agency.",
+     "image": null
+    },
+    {
+     "kind": "paper",
+     "title": "Eli Lilly: GPT-4o platform cut one safety-signal review from 395 to 145 minutes, with humans checking",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13416901/",
+     "source": "Clinical Pharmacology & Therapeutics",
+     "date": "2026-07-29",
+     "tldr": "An LLM tool pulled risk factors and dechallenge data from 1,115 case reports with 84–100% accuracy, but F1 scores varied widely.",
+     "summary_md": "## What happened\nLilly's drug-safety team tested a proprietary platform, built on GPT-4o, that reads the free-text narratives of individual case safety reports (ICSRs) during signal assessment. A human verified every output.\n\n## Why it matters\nSignal assessment — deciding whether a possible side effect is real — means reading hundreds of case narratives by hand. Regulators such as FDA and EMA expect companies to show how AI is controlled in pharmacovigilance, so documented, human-checked examples like this inform what \"good practice\" looks like.\n\n## How it works\nThe team replayed five past signal assessments for three blinded products, covering 1,115 ICSRs. The tool extracted patient risk factors and \"dechallenge/rechallenge\" information. Human reviewers' calls were the reference. Accuracy for risk factors was 94–100% and for dechallenge/rechallenge about 84–100%. F1 scores, which balance missed and false finds, ranged from 0.44 to 1.00. In one dysphonia review of 69 reports, time fell from 395 to 145 minutes, about 63% less.\n\n## Caveats\nThe time saving comes from one reviewer's rough timing, which the authors call exploratory. Some case elements had few true positives, so performance on rare findings is unclear. Prompts may not transfer to newer models or other companies' writing styles. All authors are Lilly employees and shareholders, and Lilly funded the study.\n\n## Key terms\n- **ICSR:** a single report of a suspected side effect in one patient.\n- **Safety signal:** early evidence that a drug may cause a new or changed risk.\n- **Dechallenge/rechallenge:** whether a reaction stops when the drug stops, and returns when restarted.\n- **F1 score:** a 0–1 measure combining precision and recall.\n- **Human-in-the-loop:** a person reviews and owns each AI output.",
+     "image": null,
+     "authors": [
+      "Jeffrey Warner",
+      "Luis Henrique De Souza Teodoro",
+      "Anaclara Prada Jardim",
+      "Claudia Albera"
+     ]
+    },
+    {
+     "kind": "paper",
+     "title": "Review: AI can widen US drug-safety surveillance for psychiatric medicines, but causality must stay with humans",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13757871/",
+     "source": "Cureus",
+     "date": "2026-10-13",
+     "tldr": "A narrative review argues NLP on clinical notes could catch psychiatric side effects that spontaneous reports miss.",
+     "summary_md": "## What happened\nA team of US-based authors reviewed how AI could strengthen pharmacovigilance for neuropsychiatric drugs, using examples from FDA's spontaneous-report database (FAERS) and its Sentinel claims network.\n\n## Why it matters\nPsychiatric side effects such as suicidal thoughts or sexual dysfunction are subjective, stigmatised and easy to confuse with the illness, so they are badly under-reported. For regulators weighing AI tools in drug safety, the review sets out where AI could add evidence and where it should not decide.\n\n## How it works\nThe authors cite a median under-reporting of adverse reactions of 94% across therapeutic areas. FAERS reviewed 962 esketamine cases in the drug's first year, with very high disproportionality for dissociation — but the review warns such signals are inflated by required reporting and media attention. Sentinel adds patient counts but records few symptoms. Natural-language processing of clinical notes, such as the ADEPt pipeline applied to about 264,000 patients with accuracy around 0.83, could fill the gap. They also note 32% of novel drugs approved in 2001–2010 later had a post-market safety event.\n\n## Caveats\nThis is a narrative review in an open-access journal with purposive source selection and no formal bias assessment. Most AI evidence it cites is retrospective and from single institutions. The under-reporting figure is not specific to psychiatric drugs.\n\n## Key terms\n- **FAERS:** FDA's database of voluntarily reported side effects.\n- **Sentinel:** FDA's system for studying drug safety in insurance and health records.\n- **Disproportionality analysis:** checking whether a drug–event pair is reported more often than expected.\n- **Reporting odds ratio (ROR):** one measure of that disproportion.\n- **NLP:** software that extracts meaning from free text.",
+     "image": null,
+     "authors": [
+      "Rebecca A Omachonu",
+      "Sandra A Uzuh",
+      "Kehinde Akinola",
+      "Kelvin Ovabor",
+      "Augustine Odibo"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "devices",
+   "name": "Medical Devices",
+   "color": "#10b981",
+   "items": [
+    {
+     "kind": "guidance",
+     "title": "FDA panel will vote on WRClear, AI that would sign off normal screening mammograms without a radiologist",
+     "url": "https://public-inspection.federalregister.gov/2026-26039.pdf",
+     "source": "Federal Register / FDA",
+     "date": "2026-12-22",
+     "tldr": "On 25 January 2027, FDA advisers will weigh Whiterabbit.ai's PMA for software that autonomously finalises non-suspicious mammogram reports.",
+     "summary_md": "## What happened\nFDA published notice of a Radiological Devices Panel meeting on 25 January 2027 to discuss and vote on a premarket approval (PMA) application for WRClear, from Whiterabbit.ai. The American College of Radiology (ACR) said on 29 December it will testify.\n\n## Why it matters\nThis would be a first for breast imaging in the US: software that decides on its own that a screening mammogram is not suspicious and issues the final report. The panel's view will shape how FDA treats autonomous AI in high-volume screening and how it fits with mammography quality law.\n\n## Key details\n- WRClear identifies non-suspicious screening mammograms, then generates and finalises the report, including breast-density category.\n- For other cases it acts as a detection aid, marking and characterising suspicious areas for the physician.\n- The meeting is hybrid, 9 a.m.–6 p.m. ET, at FDA's White Oak campus and online.\n- Comments received by 15 January 2027 go to panel members; the docket (FDA-2026-N-15491) closes 25 January.\n- ACR wants rigorous clinical evidence, physician-led oversight, and protection of mammography standards under MQSA.\n\n## Caveats\nA panel vote is advisory; FDA makes the final decision. The notice does not include performance data, so the evidence will only be visible when briefing documents are posted.\n\n## Key terms\n- **PMA:** FDA's strictest device pathway, requiring proof of safety and effectiveness.\n- **Autonomous AI:** software that acts without a clinician reviewing each case.\n- **Advisory panel:** outside experts who advise FDA on a decision.\n- **MQSA:** the US law setting quality standards for mammography.\n- **Breast density:** how much fibrous and glandular tissue a breast has, which affects cancer risk and detection.",
+     "image": null
+    },
+    {
+     "kind": "news",
+     "title": "Ocasio-Cortez and Markey draft bill would stop AI devices claiming equivalence to non-AI predicates",
+     "url": "https://www.mddionline.com/regulatory-quality/aoc-markey-target-fda-s-510-k-loophole-with-new-draft-bill",
+     "source": "MD+DI",
+     "date": "2026-12-28",
+     "tldr": "The discussion draft would also bar predicates recalled for safety and force generative-AI devices to cite other generative-AI devices.",
+     "summary_md": "## What happened\nRep. Alexandria Ocasio-Cortez and Sen. Ed Markey circulated a discussion draft, the \"FDA 510(k) Modernization Act\", that would tighten how devices show \"substantial equivalence\" to older products.\n\n## Why it matters\nMost AI devices reach the US market through 510(k) clearance by comparing themselves to an older device. If AI devices could no longer lean on non-AI predicates, many future submissions would need new evidence or a De Novo request, changing timelines and costs for AI device makers.\n\n## Key details\n- FDA could not clear a device using a predicate recalled for a safety problem, unless the new device fixes that problem.\n- AI-enabled devices could not claim equivalence to non-AI predicates.\n- Generative-AI devices could be cleared only by citing another generative-AI device already on the market.\n- The lawmakers cite data that 44% of devices in the most serious (Class I) recalls used a predicate that had itself faced a Class I recall, and more than a third of AI devices trace back to non-AI predicates.\n- It is a discussion draft; the sponsors want feedback before formal introduction.\n\n## Caveats\nThe draft has no co-sponsors listed and no committee action yet, so its chances are uncertain. The article does not include industry or FDA reactions, and details could change.\n\n## Key terms\n- **510(k):** FDA clearance based on showing a device is substantially equivalent to a legally marketed one.\n- **Predicate device:** the older device used for comparison.\n- **De Novo:** an FDA pathway for new low-to-moderate-risk devices without a predicate.\n- **Class I recall:** FDA's most serious recall, where use may cause serious harm or death.",
+     "image": null
+    },
+    {
+     "kind": "guidance",
+     "title": "FDA approves Galleri, a machine-learning blood test for many cancers, with a change control plan",
+     "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf26/P260005b.pdf",
+     "source": "FDA (PMA P260005)",
+     "date": "2026-12-15",
+     "tldr": "The first approved multi-cancer detection test uses supervised machine-learning classifiers and found 35% of cancers over 12 months.",
+     "summary_md": "## What happened\nFDA approved GRAIL's Galleri through the premarket approval pathway on 15 December 2026. It is the first FDA-approved test that screens for multiple cancer types from a single blood draw, for adults 50 and older not already being checked for suspected cancer.\n\n## Why it matters\nGalleri is one of the highest-profile AI-based diagnostics yet approved. Its review documents show how FDA handled machine-learning classifiers, a post-approval study, and a predetermined change control plan (PCCP) in a screening product used by healthy people.\n\n## How it works\nThe test sequences cell-free DNA and looks for cancer-specific methylation patterns. FDA's summary says its classification models were built with supervised machine learning: one classifier calls \"cancer signal detected\", and others predict the likely organ of origin. In PATHFINDER 2 (about 35,000 adults), it found 35% of cancers over 12 months; 77% of positive results were confirmed cancers and the false-positive rate was 0.15%. In NHS-Galleri (over 140,000 UK adults) it found 31.6%.\n\n## Caveats\nSensitivity is low, so a negative result does not rule out cancer, and the test must be used alongside standard screening. FDA requires a post-approval study because it is unclear whether 12-month sensitivity reflects true sensitivity or whether the test reduces cancer deaths. The approved PCCP covers only adding identical instruments and swapping a lab buffer, not retraining the classifiers.\n\n## Key terms\n- **Cell-free DNA:** DNA fragments floating in blood, some shed by tumours.\n- **Methylation:** chemical tags on DNA that differ between cancer and normal cells.\n- **PCCP:** a pre-approved plan describing changes a maker may make without a new submission.\n- **Positive predictive value:** the share of positive results that are truly disease.\n- **Post-approval study:** research FDA requires after approval to answer open questions.",
+     "image": null
+    }
+   ]
+  }
+ ]
+}
